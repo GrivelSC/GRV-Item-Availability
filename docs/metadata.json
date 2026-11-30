@@ -1,12 +1,12 @@
 {
-  "refreshed_at": "2026-11-30T10:27:18.507152",
+  "refreshed_at": "2026-11-30T11:04:40.357696",
   "refreshed_by": "scheduled",
   "sku_count_verrayes": 328,
   "sku_count_usa3pl": 328,
   "override_count": 0,
   "dtc_pass": "ok",
   "manufacturing_pass": "ok",
-  "manufacturing_wo_count": 1972,
+  "manufacturing_wo_count": 940,
   "sop_pass": "ok",
   "sop_row_counts": {
     "q13": 1018,
