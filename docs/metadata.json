@@ -1,18 +1,18 @@
 {
-  "refreshed_at": "2026-12-02T11:08:16.122010",
+  "refreshed_at": "2026-12-03T11:03:43.683781",
   "refreshed_by": "scheduled",
   "sku_count_verrayes": 328,
   "sku_count_usa3pl": 328,
   "override_count": 0,
   "dtc_pass": "ok",
   "manufacturing_pass": "ok",
-  "manufacturing_wo_count": 567,
+  "manufacturing_wo_count": 542,
   "sop_pass": "ok",
   "sop_row_counts": {
-    "q13": 1042,
-    "q13b": 74,
-    "q14": 300,
-    "q15": 314,
+    "q13": 1046,
+    "q13b": 76,
+    "q14": 390,
+    "q15": 354,
     "q17": 27
   },
   "bom_pass": "ok",
@@ -21,7 +21,7 @@
     "sub1_realised": 302,
     "sub1_book": 299,
     "sub3_realised": 258,
-    "sub3_book": 211
+    "sub3_book": 209
   },
   "unsellable_netted": {
     "items": 24,
