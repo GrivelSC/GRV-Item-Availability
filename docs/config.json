@@ -4800,5 +4800,8182 @@
       "embargo_date": "4/30/2027"
     }
   ],
-  "overrides_list": []
+  "overrides_list": [],
+  "shared_split": [
+    {
+      "component_id": "738",
+      "fg_id": "1116",
+      "share": 0.5
+    },
+    {
+      "component_id": "738",
+      "fg_id": "6978",
+      "share": 0.5
+    },
+    {
+      "component_id": "739",
+      "fg_id": "1116",
+      "share": 0.5
+    },
+    {
+      "component_id": "739",
+      "fg_id": "6978",
+      "share": 0.5
+    },
+    {
+      "component_id": "740",
+      "fg_id": "1116",
+      "share": 0.5
+    },
+    {
+      "component_id": "740",
+      "fg_id": "6978",
+      "share": 0.5
+    },
+    {
+      "component_id": "683",
+      "fg_id": "1165",
+      "share": 0.762
+    },
+    {
+      "component_id": "683",
+      "fg_id": "1167",
+      "share": 0.238
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "1165",
+      "share": 0.0986
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "1167",
+      "share": 0.0308
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7006",
+      "share": 0.0702
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7007",
+      "share": 0.0448
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7008",
+      "share": 0.2198
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7009",
+      "share": 0.1742
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7010",
+      "share": 0.0314
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7011",
+      "share": 0.0441
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7012",
+      "share": 0.0933
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7013",
+      "share": 0.0867
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7019",
+      "share": 0.0323
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7020",
+      "share": 0.0376
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7021",
+      "share": 0.019
+    },
+    {
+      "component_id": "6020",
+      "fg_id": "7022",
+      "share": 0.0172
+    },
+    {
+      "component_id": "6740",
+      "fg_id": "1167",
+      "share": 0.0909
+    },
+    {
+      "component_id": "6740",
+      "fg_id": "6787",
+      "share": 0.9091
+    },
+    {
+      "component_id": "6751",
+      "fg_id": "6781",
+      "share": 0.9672
+    },
+    {
+      "component_id": "6751",
+      "fg_id": "6802",
+      "share": 0.0091
+    },
+    {
+      "component_id": "6751",
+      "fg_id": "6804",
+      "share": 0.0237
+    },
+    {
+      "component_id": "6743",
+      "fg_id": "6785",
+      "share": 0.86
+    },
+    {
+      "component_id": "6743",
+      "fg_id": "6803",
+      "share": 0.0683
+    },
+    {
+      "component_id": "6743",
+      "fg_id": "6805",
+      "share": 0.0717
+    },
+    {
+      "component_id": "6757",
+      "fg_id": "6793",
+      "share": 0.213
+    },
+    {
+      "component_id": "6757",
+      "fg_id": "7010",
+      "share": 0.0967
+    },
+    {
+      "component_id": "6757",
+      "fg_id": "7011",
+      "share": 0.1358
+    },
+    {
+      "component_id": "6757",
+      "fg_id": "7012",
+      "share": 0.2875
+    },
+    {
+      "component_id": "6757",
+      "fg_id": "7013",
+      "share": 0.267
+    },
+    {
+      "component_id": "6754",
+      "fg_id": "6794",
+      "share": 0.1745
+    },
+    {
+      "component_id": "6754",
+      "fg_id": "7006",
+      "share": 0.1139
+    },
+    {
+      "component_id": "6754",
+      "fg_id": "7007",
+      "share": 0.0727
+    },
+    {
+      "component_id": "6754",
+      "fg_id": "7008",
+      "share": 0.3564
+    },
+    {
+      "component_id": "6754",
+      "fg_id": "7009",
+      "share": 0.2825
+    },
+    {
+      "component_id": "6753",
+      "fg_id": "6795",
+      "share": 0.1237
+    },
+    {
+      "component_id": "6753",
+      "fg_id": "7006",
+      "share": 0.1209
+    },
+    {
+      "component_id": "6753",
+      "fg_id": "7007",
+      "share": 0.0771
+    },
+    {
+      "component_id": "6753",
+      "fg_id": "7008",
+      "share": 0.3783
+    },
+    {
+      "component_id": "6753",
+      "fg_id": "7009",
+      "share": 0.2999
+    },
+    {
+      "component_id": "6758",
+      "fg_id": "6796",
+      "share": 0.1585
+    },
+    {
+      "component_id": "6758",
+      "fg_id": "7000",
+      "share": 0.0629
+    },
+    {
+      "component_id": "6758",
+      "fg_id": "7001",
+      "share": 0.0733
+    },
+    {
+      "component_id": "6758",
+      "fg_id": "7002",
+      "share": 0.2365
+    },
+    {
+      "component_id": "6758",
+      "fg_id": "7003",
+      "share": 0.194
+    },
+    {
+      "component_id": "6758",
+      "fg_id": "7004",
+      "share": 0.1743
+    },
+    {
+      "component_id": "6758",
+      "fg_id": "7005",
+      "share": 0.1005
+    },
+    {
+      "component_id": "6759",
+      "fg_id": "6797",
+      "share": 0.2334
+    },
+    {
+      "component_id": "6759",
+      "fg_id": "6970",
+      "share": 0.0184
+    },
+    {
+      "component_id": "6759",
+      "fg_id": "6971",
+      "share": 0.0195
+    },
+    {
+      "component_id": "6759",
+      "fg_id": "7000",
+      "share": 0.0545
+    },
+    {
+      "component_id": "6759",
+      "fg_id": "7001",
+      "share": 0.0635
+    },
+    {
+      "component_id": "6759",
+      "fg_id": "7002",
+      "share": 0.2048
+    },
+    {
+      "component_id": "6759",
+      "fg_id": "7003",
+      "share": 0.168
+    },
+    {
+      "component_id": "6759",
+      "fg_id": "7004",
+      "share": 0.1509
+    },
+    {
+      "component_id": "6759",
+      "fg_id": "7005",
+      "share": 0.0871
+    },
+    {
+      "component_id": "8089",
+      "fg_id": "6800",
+      "share": 0.3256
+    },
+    {
+      "component_id": "8089",
+      "fg_id": "6802",
+      "share": 0.1765
+    },
+    {
+      "component_id": "8089",
+      "fg_id": "6803",
+      "share": 0.4979
+    },
+    {
+      "component_id": "8090",
+      "fg_id": "6801",
+      "share": 0.615
+    },
+    {
+      "component_id": "8090",
+      "fg_id": "6804",
+      "share": 0.1798
+    },
+    {
+      "component_id": "8090",
+      "fg_id": "6805",
+      "share": 0.2051
+    },
+    {
+      "component_id": "2248",
+      "fg_id": "6812",
+      "share": 0.4252
+    },
+    {
+      "component_id": "2248",
+      "fg_id": "6813",
+      "share": 0.3865
+    },
+    {
+      "component_id": "2248",
+      "fg_id": "6814",
+      "share": 0.1883
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6812",
+      "share": 0.1935
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6813",
+      "share": 0.1759
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6814",
+      "share": 0.0857
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6903",
+      "share": 0.2067
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6906",
+      "share": 0.0567
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6911",
+      "share": 0.214
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6949",
+      "share": 0.0134
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6950",
+      "share": 0.0322
+    },
+    {
+      "component_id": "835",
+      "fg_id": "6951",
+      "share": 0.022
+    },
+    {
+      "component_id": "7501",
+      "fg_id": "6812",
+      "share": 0.5391
+    },
+    {
+      "component_id": "7501",
+      "fg_id": "6823",
+      "share": 0.0563
+    },
+    {
+      "component_id": "7501",
+      "fg_id": "6824",
+      "share": 0.1568
+    },
+    {
+      "component_id": "7501",
+      "fg_id": "6825",
+      "share": 0.2478
+    },
+    {
+      "component_id": "468",
+      "fg_id": "6812",
+      "share": 0.2344
+    },
+    {
+      "component_id": "468",
+      "fg_id": "6813",
+      "share": 0.2131
+    },
+    {
+      "component_id": "468",
+      "fg_id": "6814",
+      "share": 0.1038
+    },
+    {
+      "component_id": "468",
+      "fg_id": "6823",
+      "share": 0.0245
+    },
+    {
+      "component_id": "468",
+      "fg_id": "6824",
+      "share": 0.0682
+    },
+    {
+      "component_id": "468",
+      "fg_id": "6825",
+      "share": 0.1077
+    },
+    {
+      "component_id": "468",
+      "fg_id": "6826",
+      "share": 0.1071
+    },
+    {
+      "component_id": "468",
+      "fg_id": "6884",
+      "share": 0.1412
+    },
+    {
+      "component_id": "470",
+      "fg_id": "6812",
+      "share": 0.1956
+    },
+    {
+      "component_id": "470",
+      "fg_id": "6813",
+      "share": 0.1778
+    },
+    {
+      "component_id": "470",
+      "fg_id": "6814",
+      "share": 0.0866
+    },
+    {
+      "component_id": "470",
+      "fg_id": "6823",
+      "share": 0.0204
+    },
+    {
+      "component_id": "470",
+      "fg_id": "6824",
+      "share": 0.0569
+    },
+    {
+      "component_id": "470",
+      "fg_id": "6825",
+      "share": 0.0899
+    },
+    {
+      "component_id": "470",
+      "fg_id": "6826",
+      "share": 0.0894
+    },
+    {
+      "component_id": "470",
+      "fg_id": "6884",
+      "share": 0.1178
+    },
+    {
+      "component_id": "470",
+      "fg_id": "6893",
+      "share": 0.1656
+    },
+    {
+      "component_id": "5063",
+      "fg_id": "6812",
+      "share": 0.2344
+    },
+    {
+      "component_id": "5063",
+      "fg_id": "6813",
+      "share": 0.2131
+    },
+    {
+      "component_id": "5063",
+      "fg_id": "6814",
+      "share": 0.1038
+    },
+    {
+      "component_id": "5063",
+      "fg_id": "6823",
+      "share": 0.0245
+    },
+    {
+      "component_id": "5063",
+      "fg_id": "6824",
+      "share": 0.0682
+    },
+    {
+      "component_id": "5063",
+      "fg_id": "6825",
+      "share": 0.1077
+    },
+    {
+      "component_id": "5063",
+      "fg_id": "6826",
+      "share": 0.1071
+    },
+    {
+      "component_id": "5063",
+      "fg_id": "6884",
+      "share": 0.1412
+    },
+    {
+      "component_id": "7445",
+      "fg_id": "6812",
+      "share": 0.2126
+    },
+    {
+      "component_id": "7445",
+      "fg_id": "6813",
+      "share": 0.2283
+    },
+    {
+      "component_id": "7445",
+      "fg_id": "6814",
+      "share": 0.1112
+    },
+    {
+      "component_id": "7445",
+      "fg_id": "6823",
+      "share": 0.0222
+    },
+    {
+      "component_id": "7445",
+      "fg_id": "6824",
+      "share": 0.0618
+    },
+    {
+      "component_id": "7445",
+      "fg_id": "6825",
+      "share": 0.0977
+    },
+    {
+      "component_id": "7445",
+      "fg_id": "6826",
+      "share": 0.1148
+    },
+    {
+      "component_id": "7445",
+      "fg_id": "6884",
+      "share": 0.1513
+    },
+    {
+      "component_id": "7532",
+      "fg_id": "6812",
+      "share": 0.2344
+    },
+    {
+      "component_id": "7532",
+      "fg_id": "6813",
+      "share": 0.2131
+    },
+    {
+      "component_id": "7532",
+      "fg_id": "6814",
+      "share": 0.1038
+    },
+    {
+      "component_id": "7532",
+      "fg_id": "6823",
+      "share": 0.0245
+    },
+    {
+      "component_id": "7532",
+      "fg_id": "6824",
+      "share": 0.0682
+    },
+    {
+      "component_id": "7532",
+      "fg_id": "6825",
+      "share": 0.1077
+    },
+    {
+      "component_id": "7532",
+      "fg_id": "6826",
+      "share": 0.1071
+    },
+    {
+      "component_id": "7532",
+      "fg_id": "6884",
+      "share": 0.1412
+    },
+    {
+      "component_id": "563",
+      "fg_id": "6812",
+      "share": 0.4252
+    },
+    {
+      "component_id": "563",
+      "fg_id": "6813",
+      "share": 0.3865
+    },
+    {
+      "component_id": "563",
+      "fg_id": "6814",
+      "share": 0.1883
+    },
+    {
+      "component_id": "2246",
+      "fg_id": "6812",
+      "share": 0.4252
+    },
+    {
+      "component_id": "2246",
+      "fg_id": "6813",
+      "share": 0.3865
+    },
+    {
+      "component_id": "2246",
+      "fg_id": "6814",
+      "share": 0.1883
+    },
+    {
+      "component_id": "2247",
+      "fg_id": "6812",
+      "share": 0.4252
+    },
+    {
+      "component_id": "2247",
+      "fg_id": "6813",
+      "share": 0.3865
+    },
+    {
+      "component_id": "2247",
+      "fg_id": "6814",
+      "share": 0.1883
+    },
+    {
+      "component_id": "2257",
+      "fg_id": "6812",
+      "share": 0.4252
+    },
+    {
+      "component_id": "2257",
+      "fg_id": "6813",
+      "share": 0.3865
+    },
+    {
+      "component_id": "2257",
+      "fg_id": "6814",
+      "share": 0.1883
+    },
+    {
+      "component_id": "7502",
+      "fg_id": "6813",
+      "share": 0.3769
+    },
+    {
+      "component_id": "7502",
+      "fg_id": "6814",
+      "share": 0.1836
+    },
+    {
+      "component_id": "7502",
+      "fg_id": "6826",
+      "share": 0.1895
+    },
+    {
+      "component_id": "7502",
+      "fg_id": "6884",
+      "share": 0.2499
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6815",
+      "share": 0.06
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6816",
+      "share": 0.1365
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6817",
+      "share": 0.1282
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6818",
+      "share": 0.0716
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6831",
+      "share": 0.0211
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6832",
+      "share": 0.0582
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6833",
+      "share": 0.0829
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6834",
+      "share": 0.0428
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6835",
+      "share": 0.0228
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6836",
+      "share": 0.0319
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6837",
+      "share": 0.0343
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6838",
+      "share": 0.0211
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6847",
+      "share": 0.0437
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6848",
+      "share": 0.0703
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6849",
+      "share": 0.0319
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6850",
+      "share": 0.0591
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6851",
+      "share": 0.0224
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6852",
+      "share": 0.0269
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6853",
+      "share": 0.0168
+    },
+    {
+      "component_id": "2288",
+      "fg_id": "6854",
+      "share": 0.0176
+    },
+    {
+      "component_id": "2294",
+      "fg_id": "6815",
+      "share": 0.1513
+    },
+    {
+      "component_id": "2294",
+      "fg_id": "6816",
+      "share": 0.3444
+    },
+    {
+      "component_id": "2294",
+      "fg_id": "6817",
+      "share": 0.3235
+    },
+    {
+      "component_id": "2294",
+      "fg_id": "6818",
+      "share": 0.1807
+    },
+    {
+      "component_id": "2315",
+      "fg_id": "6815",
+      "share": 0.1513
+    },
+    {
+      "component_id": "2315",
+      "fg_id": "6816",
+      "share": 0.3444
+    },
+    {
+      "component_id": "2315",
+      "fg_id": "6817",
+      "share": 0.3235
+    },
+    {
+      "component_id": "2315",
+      "fg_id": "6818",
+      "share": 0.1807
+    },
+    {
+      "component_id": "7478",
+      "fg_id": "6819",
+      "share": 0.3877
+    },
+    {
+      "component_id": "7478",
+      "fg_id": "6823",
+      "share": 0.3159
+    },
+    {
+      "component_id": "7478",
+      "fg_id": "6827",
+      "share": 0.2963
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6819",
+      "share": 0.0371
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6820",
+      "share": 0.127
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6821",
+      "share": 0.1637
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6822",
+      "share": 0.0465
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6823",
+      "share": 0.0302
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6824",
+      "share": 0.0841
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6825",
+      "share": 0.1329
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6826",
+      "share": 0.1322
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6827",
+      "share": 0.0283
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6828",
+      "share": 0.0804
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6829",
+      "share": 0.0915
+    },
+    {
+      "component_id": "2174",
+      "fg_id": "6830",
+      "share": 0.0461
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6819",
+      "share": 0.0309
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6820",
+      "share": 0.1059
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6821",
+      "share": 0.1365
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6822",
+      "share": 0.0388
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6823",
+      "share": 0.0252
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6824",
+      "share": 0.0701
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6825",
+      "share": 0.1108
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6826",
+      "share": 0.1102
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6827",
+      "share": 0.0236
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6828",
+      "share": 0.067
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6829",
+      "share": 0.0763
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6830",
+      "share": 0.0384
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6857",
+      "share": 0.039
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6858",
+      "share": 0.0376
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6859",
+      "share": 0.0172
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6860",
+      "share": 0.0284
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6861",
+      "share": 0.0287
+    },
+    {
+      "component_id": "426",
+      "fg_id": "6862",
+      "share": 0.0154
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6819",
+      "share": 0.0371
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6820",
+      "share": 0.127
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6821",
+      "share": 0.1637
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6822",
+      "share": 0.0465
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6823",
+      "share": 0.0302
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6824",
+      "share": 0.0841
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6825",
+      "share": 0.1329
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6826",
+      "share": 0.1322
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6827",
+      "share": 0.0283
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6828",
+      "share": 0.0804
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6829",
+      "share": 0.0915
+    },
+    {
+      "component_id": "2172",
+      "fg_id": "6830",
+      "share": 0.0461
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6819",
+      "share": 0.0371
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6820",
+      "share": 0.127
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6821",
+      "share": 0.1637
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6822",
+      "share": 0.0465
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6823",
+      "share": 0.0302
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6824",
+      "share": 0.0841
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6825",
+      "share": 0.1329
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6826",
+      "share": 0.1322
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6827",
+      "share": 0.0283
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6828",
+      "share": 0.0804
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6829",
+      "share": 0.0915
+    },
+    {
+      "component_id": "2173",
+      "fg_id": "6830",
+      "share": 0.0461
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6819",
+      "share": 0.0284
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6820",
+      "share": 0.0974
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6821",
+      "share": 0.1256
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6822",
+      "share": 0.0357
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6823",
+      "share": 0.0232
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6824",
+      "share": 0.0645
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6825",
+      "share": 0.1019
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6826",
+      "share": 0.1013
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6827",
+      "share": 0.0217
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6828",
+      "share": 0.0616
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6829",
+      "share": 0.0702
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6830",
+      "share": 0.0353
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6831",
+      "share": 0.0156
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6832",
+      "share": 0.0431
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6833",
+      "share": 0.0613
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6834",
+      "share": 0.0317
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6835",
+      "share": 0.0168
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6836",
+      "share": 0.0236
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6837",
+      "share": 0.0254
+    },
+    {
+      "component_id": "7353",
+      "fg_id": "6838",
+      "share": 0.0156
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6819",
+      "share": 0.0284
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6820",
+      "share": 0.0974
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6821",
+      "share": 0.1256
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6822",
+      "share": 0.0357
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6823",
+      "share": 0.0232
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6824",
+      "share": 0.0645
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6825",
+      "share": 0.1019
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6826",
+      "share": 0.1013
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6827",
+      "share": 0.0217
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6828",
+      "share": 0.0616
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6829",
+      "share": 0.0702
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6830",
+      "share": 0.0353
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6831",
+      "share": 0.0156
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6832",
+      "share": 0.0431
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6833",
+      "share": 0.0613
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6834",
+      "share": 0.0317
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6835",
+      "share": 0.0168
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6836",
+      "share": 0.0236
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6837",
+      "share": 0.0254
+    },
+    {
+      "component_id": "7470",
+      "fg_id": "6838",
+      "share": 0.0156
+    },
+    {
+      "component_id": "7514",
+      "fg_id": "6819",
+      "share": 0.3877
+    },
+    {
+      "component_id": "7514",
+      "fg_id": "6823",
+      "share": 0.3159
+    },
+    {
+      "component_id": "7514",
+      "fg_id": "6827",
+      "share": 0.2963
+    },
+    {
+      "component_id": "7479",
+      "fg_id": "6820",
+      "share": 0.4358
+    },
+    {
+      "component_id": "7479",
+      "fg_id": "6824",
+      "share": 0.2885
+    },
+    {
+      "component_id": "7479",
+      "fg_id": "6828",
+      "share": 0.2757
+    },
+    {
+      "component_id": "7515",
+      "fg_id": "6820",
+      "share": 0.4358
+    },
+    {
+      "component_id": "7515",
+      "fg_id": "6824",
+      "share": 0.2885
+    },
+    {
+      "component_id": "7515",
+      "fg_id": "6828",
+      "share": 0.2757
+    },
+    {
+      "component_id": "7480",
+      "fg_id": "6821",
+      "share": 0.4219
+    },
+    {
+      "component_id": "7480",
+      "fg_id": "6825",
+      "share": 0.3424
+    },
+    {
+      "component_id": "7480",
+      "fg_id": "6829",
+      "share": 0.2357
+    },
+    {
+      "component_id": "7516",
+      "fg_id": "6821",
+      "share": 0.4219
+    },
+    {
+      "component_id": "7516",
+      "fg_id": "6825",
+      "share": 0.3424
+    },
+    {
+      "component_id": "7516",
+      "fg_id": "6829",
+      "share": 0.2357
+    },
+    {
+      "component_id": "7481",
+      "fg_id": "6822",
+      "share": 0.2071
+    },
+    {
+      "component_id": "7481",
+      "fg_id": "6826",
+      "share": 0.588
+    },
+    {
+      "component_id": "7481",
+      "fg_id": "6830",
+      "share": 0.2049
+    },
+    {
+      "component_id": "7517",
+      "fg_id": "6822",
+      "share": 0.2071
+    },
+    {
+      "component_id": "7517",
+      "fg_id": "6826",
+      "share": 0.588
+    },
+    {
+      "component_id": "7517",
+      "fg_id": "6830",
+      "share": 0.2049
+    },
+    {
+      "component_id": "7693",
+      "fg_id": "6827",
+      "share": 0.0822
+    },
+    {
+      "component_id": "7693",
+      "fg_id": "6828",
+      "share": 0.2331
+    },
+    {
+      "component_id": "7693",
+      "fg_id": "6829",
+      "share": 0.2653
+    },
+    {
+      "component_id": "7693",
+      "fg_id": "6830",
+      "share": 0.1336
+    },
+    {
+      "component_id": "7693",
+      "fg_id": "6890",
+      "share": 0.2859
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6827",
+      "share": 0.0535
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6828",
+      "share": 0.1518
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6829",
+      "share": 0.1728
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6830",
+      "share": 0.087
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6835",
+      "share": 0.0415
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6836",
+      "share": 0.0582
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6837",
+      "share": 0.0625
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6838",
+      "share": 0.0384
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6889",
+      "share": 0.1482
+    },
+    {
+      "component_id": "463",
+      "fg_id": "6890",
+      "share": 0.1862
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6827",
+      "share": 0.0535
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6828",
+      "share": 0.1518
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6829",
+      "share": 0.1728
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6830",
+      "share": 0.087
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6835",
+      "share": 0.0415
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6836",
+      "share": 0.0582
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6837",
+      "share": 0.0625
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6838",
+      "share": 0.0384
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6889",
+      "share": 0.1482
+    },
+    {
+      "component_id": "464",
+      "fg_id": "6890",
+      "share": 0.1862
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6827",
+      "share": 0.0535
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6828",
+      "share": 0.1518
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6829",
+      "share": 0.1728
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6830",
+      "share": 0.087
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6835",
+      "share": 0.0415
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6836",
+      "share": 0.0582
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6837",
+      "share": 0.0625
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6838",
+      "share": 0.0384
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6889",
+      "share": 0.1482
+    },
+    {
+      "component_id": "465",
+      "fg_id": "6890",
+      "share": 0.1862
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6827",
+      "share": 0.0535
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6828",
+      "share": 0.1518
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6829",
+      "share": 0.1728
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6830",
+      "share": 0.087
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6835",
+      "share": 0.0415
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6836",
+      "share": 0.0582
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6837",
+      "share": 0.0625
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6838",
+      "share": 0.0384
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6889",
+      "share": 0.1482
+    },
+    {
+      "component_id": "466",
+      "fg_id": "6890",
+      "share": 0.1862
+    },
+    {
+      "component_id": "7682",
+      "fg_id": "6827",
+      "share": 0.0822
+    },
+    {
+      "component_id": "7682",
+      "fg_id": "6828",
+      "share": 0.2331
+    },
+    {
+      "component_id": "7682",
+      "fg_id": "6829",
+      "share": 0.2653
+    },
+    {
+      "component_id": "7682",
+      "fg_id": "6830",
+      "share": 0.1336
+    },
+    {
+      "component_id": "7682",
+      "fg_id": "6890",
+      "share": 0.2859
+    },
+    {
+      "component_id": "7474",
+      "fg_id": "6831",
+      "share": 0.4808
+    },
+    {
+      "component_id": "7474",
+      "fg_id": "6835",
+      "share": 0.5192
+    },
+    {
+      "component_id": "7510",
+      "fg_id": "6831",
+      "share": 0.4808
+    },
+    {
+      "component_id": "7510",
+      "fg_id": "6835",
+      "share": 0.5192
+    },
+    {
+      "component_id": "7475",
+      "fg_id": "6832",
+      "share": 0.6456
+    },
+    {
+      "component_id": "7475",
+      "fg_id": "6836",
+      "share": 0.3544
+    },
+    {
+      "component_id": "7511",
+      "fg_id": "6832",
+      "share": 0.6456
+    },
+    {
+      "component_id": "7511",
+      "fg_id": "6836",
+      "share": 0.3544
+    },
+    {
+      "component_id": "7476",
+      "fg_id": "6833",
+      "share": 0.7075
+    },
+    {
+      "component_id": "7476",
+      "fg_id": "6837",
+      "share": 0.2925
+    },
+    {
+      "component_id": "7512",
+      "fg_id": "6833",
+      "share": 0.7075
+    },
+    {
+      "component_id": "7512",
+      "fg_id": "6837",
+      "share": 0.2925
+    },
+    {
+      "component_id": "7477",
+      "fg_id": "6834",
+      "share": 0.67
+    },
+    {
+      "component_id": "7477",
+      "fg_id": "6838",
+      "share": 0.33
+    },
+    {
+      "component_id": "7513",
+      "fg_id": "6834",
+      "share": 0.67
+    },
+    {
+      "component_id": "7513",
+      "fg_id": "6838",
+      "share": 0.33
+    },
+    {
+      "component_id": "7692",
+      "fg_id": "6835",
+      "share": 0.1189
+    },
+    {
+      "component_id": "7692",
+      "fg_id": "6836",
+      "share": 0.1669
+    },
+    {
+      "component_id": "7692",
+      "fg_id": "6837",
+      "share": 0.1791
+    },
+    {
+      "component_id": "7692",
+      "fg_id": "6838",
+      "share": 0.1101
+    },
+    {
+      "component_id": "7692",
+      "fg_id": "6889",
+      "share": 0.425
+    },
+    {
+      "component_id": "7681",
+      "fg_id": "6835",
+      "share": 0.1189
+    },
+    {
+      "component_id": "7681",
+      "fg_id": "6836",
+      "share": 0.1669
+    },
+    {
+      "component_id": "7681",
+      "fg_id": "6837",
+      "share": 0.1791
+    },
+    {
+      "component_id": "7681",
+      "fg_id": "6838",
+      "share": 0.1101
+    },
+    {
+      "component_id": "7681",
+      "fg_id": "6889",
+      "share": 0.425
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6839",
+      "share": 0.0664
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6840",
+      "share": 0.1
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6841",
+      "share": 0.0566
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6842",
+      "share": 0.0803
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6843",
+      "share": 0.0331
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6844",
+      "share": 0.0276
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6845",
+      "share": 0.0139
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6846",
+      "share": 0.0118
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6847",
+      "share": 0.0924
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6848",
+      "share": 0.1487
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6849",
+      "share": 0.0675
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6850",
+      "share": 0.1249
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6851",
+      "share": 0.0473
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6852",
+      "share": 0.0568
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6853",
+      "share": 0.0355
+    },
+    {
+      "component_id": "2338",
+      "fg_id": "6854",
+      "share": 0.0372
+    },
+    {
+      "component_id": "7518",
+      "fg_id": "6839",
+      "share": 0.0901
+    },
+    {
+      "component_id": "7518",
+      "fg_id": "6840",
+      "share": 0.1358
+    },
+    {
+      "component_id": "7518",
+      "fg_id": "6841",
+      "share": 0.0768
+    },
+    {
+      "component_id": "7518",
+      "fg_id": "6842",
+      "share": 0.1091
+    },
+    {
+      "component_id": "7518",
+      "fg_id": "6847",
+      "share": 0.1254
+    },
+    {
+      "component_id": "7518",
+      "fg_id": "6848",
+      "share": 0.2018
+    },
+    {
+      "component_id": "7518",
+      "fg_id": "6849",
+      "share": 0.0916
+    },
+    {
+      "component_id": "7518",
+      "fg_id": "6850",
+      "share": 0.1695
+    },
+    {
+      "component_id": "7519",
+      "fg_id": "6839",
+      "share": 0.6676
+    },
+    {
+      "component_id": "7519",
+      "fg_id": "6843",
+      "share": 0.3324
+    },
+    {
+      "component_id": "7520",
+      "fg_id": "6840",
+      "share": 0.7837
+    },
+    {
+      "component_id": "7520",
+      "fg_id": "6844",
+      "share": 0.2163
+    },
+    {
+      "component_id": "7521",
+      "fg_id": "6841",
+      "share": 0.8023
+    },
+    {
+      "component_id": "7521",
+      "fg_id": "6845",
+      "share": 0.1977
+    },
+    {
+      "component_id": "7522",
+      "fg_id": "6842",
+      "share": 0.8724
+    },
+    {
+      "component_id": "7522",
+      "fg_id": "6846",
+      "share": 0.1276
+    },
+    {
+      "component_id": "7523",
+      "fg_id": "6843",
+      "share": 0.1256
+    },
+    {
+      "component_id": "7523",
+      "fg_id": "6844",
+      "share": 0.1049
+    },
+    {
+      "component_id": "7523",
+      "fg_id": "6845",
+      "share": 0.053
+    },
+    {
+      "component_id": "7523",
+      "fg_id": "6846",
+      "share": 0.0447
+    },
+    {
+      "component_id": "7523",
+      "fg_id": "6851",
+      "share": 0.1796
+    },
+    {
+      "component_id": "7523",
+      "fg_id": "6852",
+      "share": 0.216
+    },
+    {
+      "component_id": "7523",
+      "fg_id": "6853",
+      "share": 0.135
+    },
+    {
+      "component_id": "7523",
+      "fg_id": "6854",
+      "share": 0.1412
+    },
+    {
+      "component_id": "7524",
+      "fg_id": "6847",
+      "share": 0.6614
+    },
+    {
+      "component_id": "7524",
+      "fg_id": "6851",
+      "share": 0.3386
+    },
+    {
+      "component_id": "7525",
+      "fg_id": "6848",
+      "share": 0.7234
+    },
+    {
+      "component_id": "7525",
+      "fg_id": "6852",
+      "share": 0.2766
+    },
+    {
+      "component_id": "7569",
+      "fg_id": "6849",
+      "share": 0.6552
+    },
+    {
+      "component_id": "7569",
+      "fg_id": "6853",
+      "share": 0.3448
+    },
+    {
+      "component_id": "7570",
+      "fg_id": "6850",
+      "share": 0.7707
+    },
+    {
+      "component_id": "7570",
+      "fg_id": "6854",
+      "share": 0.2293
+    },
+    {
+      "component_id": "585",
+      "fg_id": "6857",
+      "share": 0.1869
+    },
+    {
+      "component_id": "585",
+      "fg_id": "6858",
+      "share": 0.18
+    },
+    {
+      "component_id": "585",
+      "fg_id": "6860",
+      "share": 0.1361
+    },
+    {
+      "component_id": "585",
+      "fg_id": "6861",
+      "share": 0.1376
+    },
+    {
+      "component_id": "585",
+      "fg_id": "6863",
+      "share": 0.1171
+    },
+    {
+      "component_id": "585",
+      "fg_id": "6865",
+      "share": 0.0728
+    },
+    {
+      "component_id": "585",
+      "fg_id": "6868",
+      "share": 0.0359
+    },
+    {
+      "component_id": "585",
+      "fg_id": "6874",
+      "share": 0.1336
+    },
+    {
+      "component_id": "586",
+      "fg_id": "6857",
+      "share": 0.4345
+    },
+    {
+      "component_id": "586",
+      "fg_id": "6860",
+      "share": 0.3163
+    },
+    {
+      "component_id": "586",
+      "fg_id": "6882",
+      "share": 0.2491
+    },
+    {
+      "component_id": "7500",
+      "fg_id": "6857",
+      "share": 0.4162
+    },
+    {
+      "component_id": "7500",
+      "fg_id": "6858",
+      "share": 0.4007
+    },
+    {
+      "component_id": "7500",
+      "fg_id": "6859",
+      "share": 0.1831
+    },
+    {
+      "component_id": "2417",
+      "fg_id": "6857",
+      "share": 0.2347
+    },
+    {
+      "component_id": "2417",
+      "fg_id": "6858",
+      "share": 0.2259
+    },
+    {
+      "component_id": "2417",
+      "fg_id": "6859",
+      "share": 0.1033
+    },
+    {
+      "component_id": "2417",
+      "fg_id": "6860",
+      "share": 0.1708
+    },
+    {
+      "component_id": "2417",
+      "fg_id": "6861",
+      "share": 0.1727
+    },
+    {
+      "component_id": "2417",
+      "fg_id": "6862",
+      "share": 0.0926
+    },
+    {
+      "component_id": "2414",
+      "fg_id": "6857",
+      "share": 0.2347
+    },
+    {
+      "component_id": "2414",
+      "fg_id": "6858",
+      "share": 0.2259
+    },
+    {
+      "component_id": "2414",
+      "fg_id": "6859",
+      "share": 0.1033
+    },
+    {
+      "component_id": "2414",
+      "fg_id": "6860",
+      "share": 0.1708
+    },
+    {
+      "component_id": "2414",
+      "fg_id": "6861",
+      "share": 0.1727
+    },
+    {
+      "component_id": "2414",
+      "fg_id": "6862",
+      "share": 0.0926
+    },
+    {
+      "component_id": "2415",
+      "fg_id": "6857",
+      "share": 0.2347
+    },
+    {
+      "component_id": "2415",
+      "fg_id": "6858",
+      "share": 0.2259
+    },
+    {
+      "component_id": "2415",
+      "fg_id": "6859",
+      "share": 0.1033
+    },
+    {
+      "component_id": "2415",
+      "fg_id": "6860",
+      "share": 0.1708
+    },
+    {
+      "component_id": "2415",
+      "fg_id": "6861",
+      "share": 0.1727
+    },
+    {
+      "component_id": "2415",
+      "fg_id": "6862",
+      "share": 0.0926
+    },
+    {
+      "component_id": "2416",
+      "fg_id": "6857",
+      "share": 0.2347
+    },
+    {
+      "component_id": "2416",
+      "fg_id": "6858",
+      "share": 0.2259
+    },
+    {
+      "component_id": "2416",
+      "fg_id": "6859",
+      "share": 0.1033
+    },
+    {
+      "component_id": "2416",
+      "fg_id": "6860",
+      "share": 0.1708
+    },
+    {
+      "component_id": "2416",
+      "fg_id": "6861",
+      "share": 0.1727
+    },
+    {
+      "component_id": "2416",
+      "fg_id": "6862",
+      "share": 0.0926
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6857",
+      "share": 0.1301
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6858",
+      "share": 0.1252
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6859",
+      "share": 0.0572
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6860",
+      "share": 0.0947
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6861",
+      "share": 0.0957
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6862",
+      "share": 0.0513
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6863",
+      "share": 0.0815
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6864",
+      "share": 0.1727
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6865",
+      "share": 0.0506
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6866",
+      "share": 0.0527
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6867",
+      "share": 0.0277
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6868",
+      "share": 0.025
+    },
+    {
+      "component_id": "2419",
+      "fg_id": "6869",
+      "share": 0.0354
+    },
+    {
+      "component_id": "7527",
+      "fg_id": "6857",
+      "share": 0.4162
+    },
+    {
+      "component_id": "7527",
+      "fg_id": "6858",
+      "share": 0.4007
+    },
+    {
+      "component_id": "7527",
+      "fg_id": "6859",
+      "share": 0.1831
+    },
+    {
+      "component_id": "589",
+      "fg_id": "6858",
+      "share": 0.4262
+    },
+    {
+      "component_id": "589",
+      "fg_id": "6861",
+      "share": 0.3259
+    },
+    {
+      "component_id": "589",
+      "fg_id": "6881",
+      "share": 0.2479
+    },
+    {
+      "component_id": "591",
+      "fg_id": "6859",
+      "share": 0.1446
+    },
+    {
+      "component_id": "591",
+      "fg_id": "6862",
+      "share": 0.1297
+    },
+    {
+      "component_id": "591",
+      "fg_id": "6864",
+      "share": 0.2182
+    },
+    {
+      "component_id": "591",
+      "fg_id": "6866",
+      "share": 0.1332
+    },
+    {
+      "component_id": "591",
+      "fg_id": "6867",
+      "share": 0.0701
+    },
+    {
+      "component_id": "591",
+      "fg_id": "6875",
+      "share": 0.1332
+    },
+    {
+      "component_id": "591",
+      "fg_id": "6876",
+      "share": 0.1709
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6859",
+      "share": 0.0671
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6862",
+      "share": 0.0602
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6863",
+      "share": 0.0956
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6864",
+      "share": 0.1013
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6865",
+      "share": 0.0594
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6866",
+      "share": 0.0618
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6867",
+      "share": 0.0325
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6868",
+      "share": 0.0293
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6869",
+      "share": 0.0415
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6874",
+      "share": 0.109
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6875",
+      "share": 0.0618
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6876",
+      "share": 0.0793
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6877",
+      "share": 0.1074
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6878",
+      "share": 0.0566
+    },
+    {
+      "component_id": "592",
+      "fg_id": "6879",
+      "share": 0.037
+    },
+    {
+      "component_id": "6035",
+      "fg_id": "6859",
+      "share": 0.2554
+    },
+    {
+      "component_id": "6035",
+      "fg_id": "6864",
+      "share": 0.3854
+    },
+    {
+      "component_id": "6035",
+      "fg_id": "6867",
+      "share": 0.1238
+    },
+    {
+      "component_id": "6035",
+      "fg_id": "6875",
+      "share": 0.2353
+    },
+    {
+      "component_id": "7686",
+      "fg_id": "6860",
+      "share": 0.3917
+    },
+    {
+      "component_id": "7686",
+      "fg_id": "6861",
+      "share": 0.396
+    },
+    {
+      "component_id": "7686",
+      "fg_id": "6862",
+      "share": 0.2123
+    },
+    {
+      "component_id": "8101",
+      "fg_id": "6860",
+      "share": 0.3917
+    },
+    {
+      "component_id": "8101",
+      "fg_id": "6861",
+      "share": 0.396
+    },
+    {
+      "component_id": "8101",
+      "fg_id": "6862",
+      "share": 0.2123
+    },
+    {
+      "component_id": "593",
+      "fg_id": "6862",
+      "share": 0.299
+    },
+    {
+      "component_id": "593",
+      "fg_id": "6866",
+      "share": 0.3071
+    },
+    {
+      "component_id": "593",
+      "fg_id": "6876",
+      "share": 0.3939
+    },
+    {
+      "component_id": "7689",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "7689",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "520",
+      "fg_id": "6863",
+      "share": 0.401
+    },
+    {
+      "component_id": "520",
+      "fg_id": "6864",
+      "share": 0.4249
+    },
+    {
+      "component_id": "520",
+      "fg_id": "6917",
+      "share": 0.1741
+    },
+    {
+      "component_id": "594",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "594",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "2434",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "2434",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "2435",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "2435",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "2436",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "2436",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "2437",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "2437",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "2438",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "2438",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "2439",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "2439",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "6361",
+      "fg_id": "6863",
+      "share": 0.1869
+    },
+    {
+      "component_id": "6361",
+      "fg_id": "6864",
+      "share": 0.198
+    },
+    {
+      "component_id": "6361",
+      "fg_id": "7084",
+      "share": 0.129
+    },
+    {
+      "component_id": "6361",
+      "fg_id": "7085",
+      "share": 0.2597
+    },
+    {
+      "component_id": "6361",
+      "fg_id": "7086",
+      "share": 0.1477
+    },
+    {
+      "component_id": "6361",
+      "fg_id": "7087",
+      "share": 0.0787
+    },
+    {
+      "component_id": "2440",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "2440",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "7528",
+      "fg_id": "6863",
+      "share": 0.4855
+    },
+    {
+      "component_id": "7528",
+      "fg_id": "6864",
+      "share": 0.5145
+    },
+    {
+      "component_id": "7690",
+      "fg_id": "6865",
+      "share": 0.3862
+    },
+    {
+      "component_id": "7690",
+      "fg_id": "6866",
+      "share": 0.4021
+    },
+    {
+      "component_id": "7690",
+      "fg_id": "6867",
+      "share": 0.2116
+    },
+    {
+      "component_id": "2443",
+      "fg_id": "6865",
+      "share": 0.3862
+    },
+    {
+      "component_id": "2443",
+      "fg_id": "6866",
+      "share": 0.4021
+    },
+    {
+      "component_id": "2443",
+      "fg_id": "6867",
+      "share": 0.2116
+    },
+    {
+      "component_id": "8099",
+      "fg_id": "6865",
+      "share": 0.3862
+    },
+    {
+      "component_id": "8099",
+      "fg_id": "6866",
+      "share": 0.4021
+    },
+    {
+      "component_id": "8099",
+      "fg_id": "6867",
+      "share": 0.2116
+    },
+    {
+      "component_id": "7691",
+      "fg_id": "6868",
+      "share": 0.4138
+    },
+    {
+      "component_id": "7691",
+      "fg_id": "6869",
+      "share": 0.5862
+    },
+    {
+      "component_id": "2446",
+      "fg_id": "6868",
+      "share": 0.4138
+    },
+    {
+      "component_id": "2446",
+      "fg_id": "6869",
+      "share": 0.5862
+    },
+    {
+      "component_id": "8100",
+      "fg_id": "6868",
+      "share": 0.4138
+    },
+    {
+      "component_id": "8100",
+      "fg_id": "6869",
+      "share": 0.5862
+    },
+    {
+      "component_id": "600",
+      "fg_id": "6869",
+      "share": 0.4232
+    },
+    {
+      "component_id": "600",
+      "fg_id": "6878",
+      "share": 0.5768
+    },
+    {
+      "component_id": "621",
+      "fg_id": "6871",
+      "share": 0.2176
+    },
+    {
+      "component_id": "621",
+      "fg_id": "6872",
+      "share": 0.7824
+    },
+    {
+      "component_id": "615",
+      "fg_id": "6871",
+      "share": 0.2176
+    },
+    {
+      "component_id": "615",
+      "fg_id": "6872",
+      "share": 0.7824
+    },
+    {
+      "component_id": "611",
+      "fg_id": "6872",
+      "share": 0.731
+    },
+    {
+      "component_id": "611",
+      "fg_id": "6873",
+      "share": 0.269
+    },
+    {
+      "component_id": "2499",
+      "fg_id": "6885",
+      "share": 0.2669
+    },
+    {
+      "component_id": "2499",
+      "fg_id": "6887",
+      "share": 0.2851
+    },
+    {
+      "component_id": "2499",
+      "fg_id": "6888",
+      "share": 0.4479
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6895",
+      "share": 0.0551
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6896",
+      "share": 0.2132
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6897",
+      "share": 0.0093
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6898",
+      "share": 0.0556
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6904",
+      "share": 0.1888
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6905",
+      "share": 0.1245
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6907",
+      "share": 0.0182
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6912",
+      "share": 0.174
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6913",
+      "share": 0.1049
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6914",
+      "share": 0.0499
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6943",
+      "share": 0.003
+    },
+    {
+      "component_id": "446",
+      "fg_id": "6952",
+      "share": 0.0036
+    },
+    {
+      "component_id": "2205",
+      "fg_id": "6895",
+      "share": 0.2748
+    },
+    {
+      "component_id": "2205",
+      "fg_id": "6896",
+      "share": 0.5317
+    },
+    {
+      "component_id": "2205",
+      "fg_id": "6897",
+      "share": 0.0462
+    },
+    {
+      "component_id": "2205",
+      "fg_id": "6898",
+      "share": 0.1386
+    },
+    {
+      "component_id": "2205",
+      "fg_id": "6922",
+      "share": 0.0047
+    },
+    {
+      "component_id": "2205",
+      "fg_id": "6923",
+      "share": 0.004
+    },
+    {
+      "component_id": "478",
+      "fg_id": "6895",
+      "share": 0.2748
+    },
+    {
+      "component_id": "478",
+      "fg_id": "6896",
+      "share": 0.5317
+    },
+    {
+      "component_id": "478",
+      "fg_id": "6897",
+      "share": 0.0462
+    },
+    {
+      "component_id": "478",
+      "fg_id": "6898",
+      "share": 0.1386
+    },
+    {
+      "component_id": "478",
+      "fg_id": "6922",
+      "share": 0.0047
+    },
+    {
+      "component_id": "478",
+      "fg_id": "6923",
+      "share": 0.004
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6895",
+      "share": 0.1167
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6896",
+      "share": 0.2258
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6897",
+      "share": 0.0196
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6898",
+      "share": 0.0589
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6904",
+      "share": 0.3999
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6905",
+      "share": 0.1318
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6907",
+      "share": 0.0386
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6922",
+      "share": 0.002
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6923",
+      "share": 0.0017
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6925",
+      "share": 0.0033
+    },
+    {
+      "component_id": "2204",
+      "fg_id": "6926",
+      "share": 0.0017
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6895",
+      "share": 0.0908
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6896",
+      "share": 0.1757
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6897",
+      "share": 0.0153
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6898",
+      "share": 0.0458
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6902",
+      "share": 0.095
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6903",
+      "share": 0.0986
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6904",
+      "share": 0.3111
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6905",
+      "share": 0.1026
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6906",
+      "share": 0.027
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6907",
+      "share": 0.03
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6922",
+      "share": 0.0016
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6923",
+      "share": 0.0013
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6924",
+      "share": 0.0014
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6925",
+      "share": 0.0026
+    },
+    {
+      "component_id": "477",
+      "fg_id": "6926",
+      "share": 0.0013
+    },
+    {
+      "component_id": "3552",
+      "fg_id": "6895",
+      "share": 0.1104
+    },
+    {
+      "component_id": "3552",
+      "fg_id": "6897",
+      "share": 0.0186
+    },
+    {
+      "component_id": "3552",
+      "fg_id": "6904",
+      "share": 0.3784
+    },
+    {
+      "component_id": "3552",
+      "fg_id": "6907",
+      "share": 0.0365
+    },
+    {
+      "component_id": "3552",
+      "fg_id": "6912",
+      "share": 0.3488
+    },
+    {
+      "component_id": "3552",
+      "fg_id": "6914",
+      "share": 0.1
+    },
+    {
+      "component_id": "3552",
+      "fg_id": "6952",
+      "share": 0.0073
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6895",
+      "share": 0.0429
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6896",
+      "share": 0.2594
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6897",
+      "share": 0.0072
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6898",
+      "share": 0.0676
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6904",
+      "share": 0.1472
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6905",
+      "share": 0.1515
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6907",
+      "share": 0.0142
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6912",
+      "share": 0.1356
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6913",
+      "share": 0.1276
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6914",
+      "share": 0.0389
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6943",
+      "share": 0.005
+    },
+    {
+      "component_id": "444",
+      "fg_id": "6952",
+      "share": 0.0028
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6895",
+      "share": 0.0735
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6897",
+      "share": 0.0124
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6902",
+      "share": 0.077
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6903",
+      "share": 0.0798
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6904",
+      "share": 0.252
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6910",
+      "share": 0.1032
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6911",
+      "share": 0.0827
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6912",
+      "share": 0.2322
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6914",
+      "share": 0.0666
+    },
+    {
+      "component_id": "7427",
+      "fg_id": "6932",
+      "share": 0.0208
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6895",
+      "share": 0.0735
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6897",
+      "share": 0.0124
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6902",
+      "share": 0.077
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6903",
+      "share": 0.0798
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6904",
+      "share": 0.252
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6910",
+      "share": 0.1032
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6911",
+      "share": 0.0827
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6912",
+      "share": 0.2322
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6914",
+      "share": 0.0666
+    },
+    {
+      "component_id": "7428",
+      "fg_id": "6932",
+      "share": 0.0208
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6895",
+      "share": 0.0545
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6896",
+      "share": 0.1054
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6897",
+      "share": 0.0092
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6898",
+      "share": 0.0275
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6902",
+      "share": 0.057
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6903",
+      "share": 0.0592
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6904",
+      "share": 0.1867
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6905",
+      "share": 0.0616
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6910",
+      "share": 0.0764
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6911",
+      "share": 0.0613
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6912",
+      "share": 0.1721
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6913",
+      "share": 0.0519
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6914",
+      "share": 0.0493
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6915",
+      "share": 0.0118
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6916",
+      "share": 0.0107
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6942",
+      "share": 0.0024
+    },
+    {
+      "component_id": "7596",
+      "fg_id": "6943",
+      "share": 0.003
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6895",
+      "share": 0.0545
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6896",
+      "share": 0.1054
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6897",
+      "share": 0.0092
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6898",
+      "share": 0.0275
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6902",
+      "share": 0.057
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6903",
+      "share": 0.0592
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6904",
+      "share": 0.1867
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6905",
+      "share": 0.0616
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6910",
+      "share": 0.0764
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6911",
+      "share": 0.0613
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6912",
+      "share": 0.1721
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6913",
+      "share": 0.0519
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6914",
+      "share": 0.0493
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6915",
+      "share": 0.0118
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6916",
+      "share": 0.0107
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6942",
+      "share": 0.0024
+    },
+    {
+      "component_id": "438",
+      "fg_id": "6943",
+      "share": 0.003
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6895",
+      "share": 0.0545
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6896",
+      "share": 0.1054
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6897",
+      "share": 0.0092
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6898",
+      "share": 0.0275
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6902",
+      "share": 0.057
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6903",
+      "share": 0.0592
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6904",
+      "share": 0.1867
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6905",
+      "share": 0.0616
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6910",
+      "share": 0.0764
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6911",
+      "share": 0.0613
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6912",
+      "share": 0.1721
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6913",
+      "share": 0.0519
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6914",
+      "share": 0.0493
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6915",
+      "share": 0.0118
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6916",
+      "share": 0.0107
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6942",
+      "share": 0.0024
+    },
+    {
+      "component_id": "7424",
+      "fg_id": "6943",
+      "share": 0.003
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6895",
+      "share": 0.0545
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6896",
+      "share": 0.1054
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6897",
+      "share": 0.0092
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6898",
+      "share": 0.0275
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6902",
+      "share": 0.057
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6903",
+      "share": 0.0592
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6904",
+      "share": 0.1867
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6905",
+      "share": 0.0616
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6910",
+      "share": 0.0764
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6911",
+      "share": 0.0613
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6912",
+      "share": 0.1721
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6913",
+      "share": 0.0519
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6914",
+      "share": 0.0493
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6915",
+      "share": 0.0118
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6916",
+      "share": 0.0107
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6942",
+      "share": 0.0024
+    },
+    {
+      "component_id": "7598",
+      "fg_id": "6943",
+      "share": 0.003
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6895",
+      "share": 0.0545
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6896",
+      "share": 0.1054
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6897",
+      "share": 0.0092
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6898",
+      "share": 0.0275
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6902",
+      "share": 0.057
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6903",
+      "share": 0.0592
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6904",
+      "share": 0.1867
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6905",
+      "share": 0.0616
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6910",
+      "share": 0.0764
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6911",
+      "share": 0.0613
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6912",
+      "share": 0.1721
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6913",
+      "share": 0.0519
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6914",
+      "share": 0.0493
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6915",
+      "share": 0.0118
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6916",
+      "share": 0.0107
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6942",
+      "share": 0.0024
+    },
+    {
+      "component_id": "7435",
+      "fg_id": "6943",
+      "share": 0.003
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6895",
+      "share": 0.0862
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6897",
+      "share": 0.0145
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6903",
+      "share": 0.0936
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6904",
+      "share": 0.2956
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6906",
+      "share": 0.0257
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6907",
+      "share": 0.0285
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6911",
+      "share": 0.097
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6912",
+      "share": 0.2724
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6914",
+      "share": 0.0781
+    },
+    {
+      "component_id": "7602",
+      "fg_id": "6959",
+      "share": 0.0084
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6895",
+      "share": 0.0692
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6897",
+      "share": 0.0116
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6902",
+      "share": 0.0724
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6903",
+      "share": 0.0751
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6904",
+      "share": 0.237
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6906",
+      "share": 0.0206
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6907",
+      "share": 0.0229
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6910",
+      "share": 0.097
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6911",
+      "share": 0.0778
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6912",
+      "share": 0.2185
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6914",
+      "share": 0.0626
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6915",
+      "share": 0.015
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6916",
+      "share": 0.0136
+    },
+    {
+      "component_id": "3551",
+      "fg_id": "6959",
+      "share": 0.0067
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6895",
+      "share": 0.0692
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6897",
+      "share": 0.0116
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6902",
+      "share": 0.0724
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6903",
+      "share": 0.0751
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6904",
+      "share": 0.237
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6906",
+      "share": 0.0206
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6907",
+      "share": 0.0229
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6910",
+      "share": 0.097
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6911",
+      "share": 0.0778
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6912",
+      "share": 0.2185
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6914",
+      "share": 0.0626
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6915",
+      "share": 0.015
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6916",
+      "share": 0.0136
+    },
+    {
+      "component_id": "7438",
+      "fg_id": "6959",
+      "share": 0.0067
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6895",
+      "share": 0.0862
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6897",
+      "share": 0.0145
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6903",
+      "share": 0.0936
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6904",
+      "share": 0.2956
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6906",
+      "share": 0.0257
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6907",
+      "share": 0.0285
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6911",
+      "share": 0.097
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6912",
+      "share": 0.2724
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6914",
+      "share": 0.0781
+    },
+    {
+      "component_id": "7603",
+      "fg_id": "6959",
+      "share": 0.0084
+    },
+    {
+      "component_id": "2208",
+      "fg_id": "6896",
+      "share": 0.4279
+    },
+    {
+      "component_id": "2208",
+      "fg_id": "6898",
+      "share": 0.1116
+    },
+    {
+      "component_id": "2208",
+      "fg_id": "6905",
+      "share": 0.2499
+    },
+    {
+      "component_id": "2208",
+      "fg_id": "6913",
+      "share": 0.2106
+    },
+    {
+      "component_id": "5526",
+      "fg_id": "6896",
+      "share": 0.4279
+    },
+    {
+      "component_id": "5526",
+      "fg_id": "6898",
+      "share": 0.1116
+    },
+    {
+      "component_id": "5526",
+      "fg_id": "6905",
+      "share": 0.2499
+    },
+    {
+      "component_id": "5526",
+      "fg_id": "6913",
+      "share": 0.2106
+    },
+    {
+      "component_id": "5913",
+      "fg_id": "6896",
+      "share": 0.4228
+    },
+    {
+      "component_id": "5913",
+      "fg_id": "6898",
+      "share": 0.1102
+    },
+    {
+      "component_id": "5913",
+      "fg_id": "6905",
+      "share": 0.2469
+    },
+    {
+      "component_id": "5913",
+      "fg_id": "6913",
+      "share": 0.2081
+    },
+    {
+      "component_id": "5913",
+      "fg_id": "6943",
+      "share": 0.0121
+    },
+    {
+      "component_id": "7429",
+      "fg_id": "6896",
+      "share": 0.3638
+    },
+    {
+      "component_id": "7429",
+      "fg_id": "6898",
+      "share": 0.0949
+    },
+    {
+      "component_id": "7429",
+      "fg_id": "6905",
+      "share": 0.2124
+    },
+    {
+      "component_id": "7429",
+      "fg_id": "6906",
+      "share": 0.056
+    },
+    {
+      "component_id": "7429",
+      "fg_id": "6907",
+      "share": 0.0621
+    },
+    {
+      "component_id": "7429",
+      "fg_id": "6913",
+      "share": 0.179
+    },
+    {
+      "component_id": "7429",
+      "fg_id": "6934",
+      "share": 0.0317
+    },
+    {
+      "component_id": "7599",
+      "fg_id": "6896",
+      "share": 0.3655
+    },
+    {
+      "component_id": "7599",
+      "fg_id": "6898",
+      "share": 0.0953
+    },
+    {
+      "component_id": "7599",
+      "fg_id": "6905",
+      "share": 0.2134
+    },
+    {
+      "component_id": "7599",
+      "fg_id": "6913",
+      "share": 0.1799
+    },
+    {
+      "component_id": "7599",
+      "fg_id": "6943",
+      "share": 0.0105
+    },
+    {
+      "component_id": "7599",
+      "fg_id": "6961",
+      "share": 0.1355
+    },
+    {
+      "component_id": "453",
+      "fg_id": "6896",
+      "share": 0.3655
+    },
+    {
+      "component_id": "453",
+      "fg_id": "6898",
+      "share": 0.0953
+    },
+    {
+      "component_id": "453",
+      "fg_id": "6905",
+      "share": 0.2134
+    },
+    {
+      "component_id": "453",
+      "fg_id": "6913",
+      "share": 0.1799
+    },
+    {
+      "component_id": "453",
+      "fg_id": "6943",
+      "share": 0.0105
+    },
+    {
+      "component_id": "453",
+      "fg_id": "6961",
+      "share": 0.1355
+    },
+    {
+      "component_id": "7433",
+      "fg_id": "6899",
+      "share": 0.25
+    },
+    {
+      "component_id": "7433",
+      "fg_id": "6900",
+      "share": 0.25
+    },
+    {
+      "component_id": "7433",
+      "fg_id": "6901",
+      "share": 0.25
+    },
+    {
+      "component_id": "7433",
+      "fg_id": "6938",
+      "share": 0.25
+    },
+    {
+      "component_id": "7581",
+      "fg_id": "6899",
+      "share": 0.25
+    },
+    {
+      "component_id": "7581",
+      "fg_id": "6900",
+      "share": 0.25
+    },
+    {
+      "component_id": "7581",
+      "fg_id": "6901",
+      "share": 0.25
+    },
+    {
+      "component_id": "7581",
+      "fg_id": "6931",
+      "share": 0.25
+    },
+    {
+      "component_id": "7423",
+      "fg_id": "6899",
+      "share": 0.25
+    },
+    {
+      "component_id": "7423",
+      "fg_id": "6900",
+      "share": 0.25
+    },
+    {
+      "component_id": "7423",
+      "fg_id": "6901",
+      "share": 0.25
+    },
+    {
+      "component_id": "7423",
+      "fg_id": "6931",
+      "share": 0.25
+    },
+    {
+      "component_id": "7594",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "7594",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "7594",
+      "fg_id": "6903",
+      "share": 0.4056
+    },
+    {
+      "component_id": "7594",
+      "fg_id": "6906",
+      "share": 0.1113
+    },
+    {
+      "component_id": "7594",
+      "fg_id": "6911",
+      "share": 0.42
+    },
+    {
+      "component_id": "7594",
+      "fg_id": "6950",
+      "share": 0.0631
+    },
+    {
+      "component_id": "2236",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "2236",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "2236",
+      "fg_id": "6903",
+      "share": 0.4056
+    },
+    {
+      "component_id": "2236",
+      "fg_id": "6906",
+      "share": 0.1113
+    },
+    {
+      "component_id": "2236",
+      "fg_id": "6911",
+      "share": 0.42
+    },
+    {
+      "component_id": "2236",
+      "fg_id": "6950",
+      "share": 0.0631
+    },
+    {
+      "component_id": "457",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "457",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "457",
+      "fg_id": "6903",
+      "share": 0.3784
+    },
+    {
+      "component_id": "457",
+      "fg_id": "6906",
+      "share": 0.1039
+    },
+    {
+      "component_id": "457",
+      "fg_id": "6911",
+      "share": 0.3919
+    },
+    {
+      "component_id": "457",
+      "fg_id": "6949",
+      "share": 0.0215
+    },
+    {
+      "component_id": "457",
+      "fg_id": "6950",
+      "share": 0.0589
+    },
+    {
+      "component_id": "457",
+      "fg_id": "6951",
+      "share": 0.0455
+    },
+    {
+      "component_id": "458",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "458",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "458",
+      "fg_id": "6903",
+      "share": 0.3792
+    },
+    {
+      "component_id": "458",
+      "fg_id": "6906",
+      "share": 0.1041
+    },
+    {
+      "component_id": "458",
+      "fg_id": "6911",
+      "share": 0.3927
+    },
+    {
+      "component_id": "458",
+      "fg_id": "6949",
+      "share": 0.0246
+    },
+    {
+      "component_id": "458",
+      "fg_id": "6950",
+      "share": 0.059
+    },
+    {
+      "component_id": "458",
+      "fg_id": "6951",
+      "share": 0.0404
+    },
+    {
+      "component_id": "6032",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "6032",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "6032",
+      "fg_id": "6903",
+      "share": 0.3792
+    },
+    {
+      "component_id": "6032",
+      "fg_id": "6906",
+      "share": 0.1041
+    },
+    {
+      "component_id": "6032",
+      "fg_id": "6911",
+      "share": 0.3927
+    },
+    {
+      "component_id": "6032",
+      "fg_id": "6949",
+      "share": 0.0246
+    },
+    {
+      "component_id": "6032",
+      "fg_id": "6950",
+      "share": 0.059
+    },
+    {
+      "component_id": "6032",
+      "fg_id": "6951",
+      "share": 0.0404
+    },
+    {
+      "component_id": "7567",
+      "fg_id": "6899",
+      "share": 0.0
+    },
+    {
+      "component_id": "7567",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "7567",
+      "fg_id": "6903",
+      "share": 0.3792
+    },
+    {
+      "component_id": "7567",
+      "fg_id": "6906",
+      "share": 0.1041
+    },
+    {
+      "component_id": "7567",
+      "fg_id": "6911",
+      "share": 0.3927
+    },
+    {
+      "component_id": "7567",
+      "fg_id": "6949",
+      "share": 0.0246
+    },
+    {
+      "component_id": "7567",
+      "fg_id": "6950",
+      "share": 0.059
+    },
+    {
+      "component_id": "7567",
+      "fg_id": "6951",
+      "share": 0.0404
+    },
+    {
+      "component_id": "555",
+      "fg_id": "6900",
+      "share": 0.0
+    },
+    {
+      "component_id": "555",
+      "fg_id": "6960",
+      "share": 1.0
+    },
+    {
+      "component_id": "7592",
+      "fg_id": "6900",
+      "share": 0.0
+    },
+    {
+      "component_id": "7592",
+      "fg_id": "6948",
+      "share": 1.0
+    },
+    {
+      "component_id": "554",
+      "fg_id": "6900",
+      "share": 0.0
+    },
+    {
+      "component_id": "554",
+      "fg_id": "6948",
+      "share": 1.0
+    },
+    {
+      "component_id": "7600",
+      "fg_id": "6900",
+      "share": 0.0
+    },
+    {
+      "component_id": "7600",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "7600",
+      "fg_id": "6906",
+      "share": 0.4593
+    },
+    {
+      "component_id": "7600",
+      "fg_id": "6907",
+      "share": 0.5094
+    },
+    {
+      "component_id": "7600",
+      "fg_id": "6944",
+      "share": 0.0313
+    },
+    {
+      "component_id": "2186",
+      "fg_id": "6900",
+      "share": 0.0
+    },
+    {
+      "component_id": "2186",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "2186",
+      "fg_id": "6906",
+      "share": 0.4593
+    },
+    {
+      "component_id": "2186",
+      "fg_id": "6907",
+      "share": 0.5094
+    },
+    {
+      "component_id": "2186",
+      "fg_id": "6944",
+      "share": 0.0313
+    },
+    {
+      "component_id": "434",
+      "fg_id": "6900",
+      "share": 0.0
+    },
+    {
+      "component_id": "434",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "434",
+      "fg_id": "6906",
+      "share": 0.4593
+    },
+    {
+      "component_id": "434",
+      "fg_id": "6907",
+      "share": 0.5094
+    },
+    {
+      "component_id": "434",
+      "fg_id": "6944",
+      "share": 0.0313
+    },
+    {
+      "component_id": "6034",
+      "fg_id": "6900",
+      "share": 0.0
+    },
+    {
+      "component_id": "6034",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "6034",
+      "fg_id": "6906",
+      "share": 0.4593
+    },
+    {
+      "component_id": "6034",
+      "fg_id": "6907",
+      "share": 0.5094
+    },
+    {
+      "component_id": "6034",
+      "fg_id": "6944",
+      "share": 0.0313
+    },
+    {
+      "component_id": "7565",
+      "fg_id": "6900",
+      "share": 0.0
+    },
+    {
+      "component_id": "7565",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "7565",
+      "fg_id": "6906",
+      "share": 0.4593
+    },
+    {
+      "component_id": "7565",
+      "fg_id": "6907",
+      "share": 0.5094
+    },
+    {
+      "component_id": "7565",
+      "fg_id": "6944",
+      "share": 0.0313
+    },
+    {
+      "component_id": "7439",
+      "fg_id": "6901",
+      "share": 0.0
+    },
+    {
+      "component_id": "7439",
+      "fg_id": "6947",
+      "share": 1.0
+    },
+    {
+      "component_id": "7437",
+      "fg_id": "6902",
+      "share": 0.1744
+    },
+    {
+      "component_id": "7437",
+      "fg_id": "6903",
+      "share": 0.1809
+    },
+    {
+      "component_id": "7437",
+      "fg_id": "6906",
+      "share": 0.0496
+    },
+    {
+      "component_id": "7437",
+      "fg_id": "6910",
+      "share": 0.2338
+    },
+    {
+      "component_id": "7437",
+      "fg_id": "6911",
+      "share": 0.1873
+    },
+    {
+      "component_id": "7437",
+      "fg_id": "6914",
+      "share": 0.1509
+    },
+    {
+      "component_id": "7437",
+      "fg_id": "6945",
+      "share": 0.0231
+    },
+    {
+      "component_id": "7583",
+      "fg_id": "6902",
+      "share": 0.428
+    },
+    {
+      "component_id": "7583",
+      "fg_id": "6903",
+      "share": 0.444
+    },
+    {
+      "component_id": "7583",
+      "fg_id": "6906",
+      "share": 0.1218
+    },
+    {
+      "component_id": "7583",
+      "fg_id": "6924",
+      "share": 0.0062
+    },
+    {
+      "component_id": "7419",
+      "fg_id": "6902",
+      "share": 0.428
+    },
+    {
+      "component_id": "7419",
+      "fg_id": "6903",
+      "share": 0.444
+    },
+    {
+      "component_id": "7419",
+      "fg_id": "6906",
+      "share": 0.1218
+    },
+    {
+      "component_id": "7419",
+      "fg_id": "6924",
+      "share": 0.0062
+    },
+    {
+      "component_id": "8107",
+      "fg_id": "6902",
+      "share": 0.3655
+    },
+    {
+      "component_id": "8107",
+      "fg_id": "6910",
+      "share": 0.49
+    },
+    {
+      "component_id": "8107",
+      "fg_id": "6915",
+      "share": 0.0757
+    },
+    {
+      "component_id": "8107",
+      "fg_id": "6916",
+      "share": 0.0688
+    },
+    {
+      "component_id": "8106",
+      "fg_id": "6902",
+      "share": 0.3655
+    },
+    {
+      "component_id": "8106",
+      "fg_id": "6910",
+      "share": 0.49
+    },
+    {
+      "component_id": "8106",
+      "fg_id": "6915",
+      "share": 0.0757
+    },
+    {
+      "component_id": "8106",
+      "fg_id": "6916",
+      "share": 0.0688
+    },
+    {
+      "component_id": "2235",
+      "fg_id": "6904",
+      "share": 0.6971
+    },
+    {
+      "component_id": "2235",
+      "fg_id": "6905",
+      "share": 0.2299
+    },
+    {
+      "component_id": "2235",
+      "fg_id": "6907",
+      "share": 0.0672
+    },
+    {
+      "component_id": "2235",
+      "fg_id": "6925",
+      "share": 0.0058
+    },
+    {
+      "component_id": "557",
+      "fg_id": "6904",
+      "share": 0.6971
+    },
+    {
+      "component_id": "557",
+      "fg_id": "6905",
+      "share": 0.2299
+    },
+    {
+      "component_id": "557",
+      "fg_id": "6907",
+      "share": 0.0672
+    },
+    {
+      "component_id": "557",
+      "fg_id": "6925",
+      "share": 0.0058
+    },
+    {
+      "component_id": "7584",
+      "fg_id": "6910",
+      "share": 0.5444
+    },
+    {
+      "component_id": "7584",
+      "fg_id": "6911",
+      "share": 0.4363
+    },
+    {
+      "component_id": "7584",
+      "fg_id": "6927",
+      "share": 0.0193
+    },
+    {
+      "component_id": "2483",
+      "fg_id": "6910",
+      "share": 0.2091
+    },
+    {
+      "component_id": "2483",
+      "fg_id": "6911",
+      "share": 0.1676
+    },
+    {
+      "component_id": "2483",
+      "fg_id": "6912",
+      "share": 0.4708
+    },
+    {
+      "component_id": "2483",
+      "fg_id": "6913",
+      "share": 0.1419
+    },
+    {
+      "component_id": "2483",
+      "fg_id": "6927",
+      "share": 0.0074
+    },
+    {
+      "component_id": "2483",
+      "fg_id": "6928",
+      "share": 0.0031
+    },
+    {
+      "component_id": "428",
+      "fg_id": "6910",
+      "share": 0.2091
+    },
+    {
+      "component_id": "428",
+      "fg_id": "6911",
+      "share": 0.1676
+    },
+    {
+      "component_id": "428",
+      "fg_id": "6912",
+      "share": 0.4708
+    },
+    {
+      "component_id": "428",
+      "fg_id": "6913",
+      "share": 0.1419
+    },
+    {
+      "component_id": "428",
+      "fg_id": "6927",
+      "share": 0.0074
+    },
+    {
+      "component_id": "428",
+      "fg_id": "6928",
+      "share": 0.0031
+    },
+    {
+      "component_id": "7420",
+      "fg_id": "6910",
+      "share": 0.5444
+    },
+    {
+      "component_id": "7420",
+      "fg_id": "6911",
+      "share": 0.4363
+    },
+    {
+      "component_id": "7420",
+      "fg_id": "6927",
+      "share": 0.0193
+    },
+    {
+      "component_id": "7585",
+      "fg_id": "6912",
+      "share": 0.7645
+    },
+    {
+      "component_id": "7585",
+      "fg_id": "6913",
+      "share": 0.2305
+    },
+    {
+      "component_id": "7585",
+      "fg_id": "6928",
+      "share": 0.005
+    },
+    {
+      "component_id": "7421",
+      "fg_id": "6912",
+      "share": 0.7645
+    },
+    {
+      "component_id": "7421",
+      "fg_id": "6913",
+      "share": 0.2305
+    },
+    {
+      "component_id": "7421",
+      "fg_id": "6928",
+      "share": 0.005
+    },
+    {
+      "component_id": "1072",
+      "fg_id": "6914",
+      "share": 0.9321
+    },
+    {
+      "component_id": "1072",
+      "fg_id": "6952",
+      "share": 0.0679
+    },
+    {
+      "component_id": "485",
+      "fg_id": "6914",
+      "share": 0.8797
+    },
+    {
+      "component_id": "485",
+      "fg_id": "6952",
+      "share": 0.0641
+    },
+    {
+      "component_id": "485",
+      "fg_id": "6955",
+      "share": 0.0562
+    },
+    {
+      "component_id": "486",
+      "fg_id": "6914",
+      "share": 0.5469
+    },
+    {
+      "component_id": "486",
+      "fg_id": "6915",
+      "share": 0.1964
+    },
+    {
+      "component_id": "486",
+      "fg_id": "6916",
+      "share": 0.1784
+    },
+    {
+      "component_id": "486",
+      "fg_id": "6917",
+      "share": 0.0078
+    },
+    {
+      "component_id": "486",
+      "fg_id": "6929",
+      "share": 0.0159
+    },
+    {
+      "component_id": "486",
+      "fg_id": "6930",
+      "share": 0.0132
+    },
+    {
+      "component_id": "486",
+      "fg_id": "6952",
+      "share": 0.0199
+    },
+    {
+      "component_id": "486",
+      "fg_id": "6955",
+      "share": 0.0175
+    },
+    {
+      "component_id": "486",
+      "fg_id": "8084",
+      "share": 0.004
+    },
+    {
+      "component_id": "515",
+      "fg_id": "6914",
+      "share": 0.9321
+    },
+    {
+      "component_id": "515",
+      "fg_id": "6952",
+      "share": 0.0679
+    },
+    {
+      "component_id": "516",
+      "fg_id": "6914",
+      "share": 0.9321
+    },
+    {
+      "component_id": "516",
+      "fg_id": "6952",
+      "share": 0.0679
+    },
+    {
+      "component_id": "2211",
+      "fg_id": "6914",
+      "share": 0.6478
+    },
+    {
+      "component_id": "2211",
+      "fg_id": "6915",
+      "share": 0.155
+    },
+    {
+      "component_id": "2211",
+      "fg_id": "6916",
+      "share": 0.1409
+    },
+    {
+      "component_id": "2211",
+      "fg_id": "6917",
+      "share": 0.0185
+    },
+    {
+      "component_id": "2211",
+      "fg_id": "6929",
+      "share": 0.0378
+    },
+    {
+      "component_id": "7586",
+      "fg_id": "6914",
+      "share": 0.9449
+    },
+    {
+      "component_id": "7586",
+      "fg_id": "6929",
+      "share": 0.0551
+    },
+    {
+      "component_id": "487",
+      "fg_id": "6914",
+      "share": 0.9449
+    },
+    {
+      "component_id": "487",
+      "fg_id": "6929",
+      "share": 0.0551
+    },
+    {
+      "component_id": "488",
+      "fg_id": "6914",
+      "share": 0.9449
+    },
+    {
+      "component_id": "488",
+      "fg_id": "6929",
+      "share": 0.0551
+    },
+    {
+      "component_id": "530",
+      "fg_id": "6914",
+      "share": 0.9449
+    },
+    {
+      "component_id": "530",
+      "fg_id": "6929",
+      "share": 0.0551
+    },
+    {
+      "component_id": "7422",
+      "fg_id": "6914",
+      "share": 0.9449
+    },
+    {
+      "component_id": "7422",
+      "fg_id": "6929",
+      "share": 0.0551
+    },
+    {
+      "component_id": "7455",
+      "fg_id": "6914",
+      "share": 0.8707
+    },
+    {
+      "component_id": "7455",
+      "fg_id": "6929",
+      "share": 0.0508
+    },
+    {
+      "component_id": "7455",
+      "fg_id": "6954",
+      "share": 0.0786
+    },
+    {
+      "component_id": "7461",
+      "fg_id": "6914",
+      "share": 0.9449
+    },
+    {
+      "component_id": "7461",
+      "fg_id": "6929",
+      "share": 0.0551
+    },
+    {
+      "component_id": "7587",
+      "fg_id": "6914",
+      "share": 0.9449
+    },
+    {
+      "component_id": "7587",
+      "fg_id": "6929",
+      "share": 0.0551
+    },
+    {
+      "component_id": "493",
+      "fg_id": "6915",
+      "share": 0.501
+    },
+    {
+      "component_id": "493",
+      "fg_id": "6916",
+      "share": 0.4552
+    },
+    {
+      "component_id": "493",
+      "fg_id": "6930",
+      "share": 0.0336
+    },
+    {
+      "component_id": "493",
+      "fg_id": "8084",
+      "share": 0.0102
+    },
+    {
+      "component_id": "497",
+      "fg_id": "6915",
+      "share": 0.4611
+    },
+    {
+      "component_id": "497",
+      "fg_id": "6916",
+      "share": 0.419
+    },
+    {
+      "component_id": "497",
+      "fg_id": "6953",
+      "share": 0.1199
+    },
+    {
+      "component_id": "498",
+      "fg_id": "6915",
+      "share": 0.4611
+    },
+    {
+      "component_id": "498",
+      "fg_id": "6916",
+      "share": 0.419
+    },
+    {
+      "component_id": "498",
+      "fg_id": "6953",
+      "share": 0.1199
+    },
+    {
+      "component_id": "499",
+      "fg_id": "6915",
+      "share": 0.4954
+    },
+    {
+      "component_id": "499",
+      "fg_id": "6916",
+      "share": 0.4501
+    },
+    {
+      "component_id": "499",
+      "fg_id": "6941",
+      "share": 0.0545
+    },
+    {
+      "component_id": "500",
+      "fg_id": "6915",
+      "share": 0.4954
+    },
+    {
+      "component_id": "500",
+      "fg_id": "6916",
+      "share": 0.4501
+    },
+    {
+      "component_id": "500",
+      "fg_id": "6941",
+      "share": 0.0545
+    },
+    {
+      "component_id": "501",
+      "fg_id": "6915",
+      "share": 0.5239
+    },
+    {
+      "component_id": "501",
+      "fg_id": "6916",
+      "share": 0.4761
+    },
+    {
+      "component_id": "7588",
+      "fg_id": "6915",
+      "share": 0.9085
+    },
+    {
+      "component_id": "7588",
+      "fg_id": "6930",
+      "share": 0.0915
+    },
+    {
+      "component_id": "490",
+      "fg_id": "6915",
+      "share": 0.4902
+    },
+    {
+      "component_id": "490",
+      "fg_id": "6916",
+      "share": 0.4455
+    },
+    {
+      "component_id": "490",
+      "fg_id": "6930",
+      "share": 0.0494
+    },
+    {
+      "component_id": "490",
+      "fg_id": "8084",
+      "share": 0.0149
+    },
+    {
+      "component_id": "491",
+      "fg_id": "6915",
+      "share": 0.4902
+    },
+    {
+      "component_id": "491",
+      "fg_id": "6916",
+      "share": 0.4455
+    },
+    {
+      "component_id": "491",
+      "fg_id": "6930",
+      "share": 0.0494
+    },
+    {
+      "component_id": "491",
+      "fg_id": "8084",
+      "share": 0.0149
+    },
+    {
+      "component_id": "7442",
+      "fg_id": "6915",
+      "share": 0.7176
+    },
+    {
+      "component_id": "7442",
+      "fg_id": "6930",
+      "share": 0.0723
+    },
+    {
+      "component_id": "7442",
+      "fg_id": "6956",
+      "share": 0.2101
+    },
+    {
+      "component_id": "7589",
+      "fg_id": "6915",
+      "share": 0.483
+    },
+    {
+      "component_id": "7589",
+      "fg_id": "6916",
+      "share": 0.4389
+    },
+    {
+      "component_id": "7589",
+      "fg_id": "6930",
+      "share": 0.0486
+    },
+    {
+      "component_id": "7589",
+      "fg_id": "8084",
+      "share": 0.0147
+    },
+    {
+      "component_id": "7589",
+      "fg_id": "8219",
+      "share": 0.0147
+    },
+    {
+      "component_id": "7590",
+      "fg_id": "6915",
+      "share": 0.9085
+    },
+    {
+      "component_id": "7590",
+      "fg_id": "6930",
+      "share": 0.0915
+    },
+    {
+      "component_id": "494",
+      "fg_id": "6915",
+      "share": 0.4902
+    },
+    {
+      "component_id": "494",
+      "fg_id": "6916",
+      "share": 0.4455
+    },
+    {
+      "component_id": "494",
+      "fg_id": "6930",
+      "share": 0.0494
+    },
+    {
+      "component_id": "494",
+      "fg_id": "8084",
+      "share": 0.0149
+    },
+    {
+      "component_id": "495",
+      "fg_id": "6915",
+      "share": 0.4902
+    },
+    {
+      "component_id": "495",
+      "fg_id": "6916",
+      "share": 0.4455
+    },
+    {
+      "component_id": "495",
+      "fg_id": "6930",
+      "share": 0.0494
+    },
+    {
+      "component_id": "495",
+      "fg_id": "8084",
+      "share": 0.0149
+    },
+    {
+      "component_id": "7443",
+      "fg_id": "6915",
+      "share": 0.7176
+    },
+    {
+      "component_id": "7443",
+      "fg_id": "6930",
+      "share": 0.0723
+    },
+    {
+      "component_id": "7443",
+      "fg_id": "6956",
+      "share": 0.2101
+    },
+    {
+      "component_id": "7591",
+      "fg_id": "6915",
+      "share": 0.483
+    },
+    {
+      "component_id": "7591",
+      "fg_id": "6916",
+      "share": 0.4389
+    },
+    {
+      "component_id": "7591",
+      "fg_id": "6930",
+      "share": 0.0486
+    },
+    {
+      "component_id": "7591",
+      "fg_id": "8084",
+      "share": 0.0147
+    },
+    {
+      "component_id": "7591",
+      "fg_id": "8219",
+      "share": 0.0147
+    },
+    {
+      "component_id": "7604",
+      "fg_id": "6916",
+      "share": 0.9676
+    },
+    {
+      "component_id": "7604",
+      "fg_id": "8084",
+      "share": 0.0324
+    },
+    {
+      "component_id": "7456",
+      "fg_id": "6916",
+      "share": 0.6178
+    },
+    {
+      "component_id": "7456",
+      "fg_id": "6957",
+      "share": 0.3615
+    },
+    {
+      "component_id": "7456",
+      "fg_id": "8084",
+      "share": 0.0207
+    },
+    {
+      "component_id": "7605",
+      "fg_id": "6916",
+      "share": 0.9676
+    },
+    {
+      "component_id": "7605",
+      "fg_id": "8084",
+      "share": 0.0324
+    },
+    {
+      "component_id": "7457",
+      "fg_id": "6916",
+      "share": 0.6178
+    },
+    {
+      "component_id": "7457",
+      "fg_id": "6957",
+      "share": 0.3615
+    },
+    {
+      "component_id": "7457",
+      "fg_id": "8084",
+      "share": 0.0207
+    },
+    {
+      "component_id": "698",
+      "fg_id": "6970",
+      "share": 0.0329
+    },
+    {
+      "component_id": "698",
+      "fg_id": "6971",
+      "share": 0.0348
+    },
+    {
+      "component_id": "698",
+      "fg_id": "6972",
+      "share": 0.0549
+    },
+    {
+      "component_id": "698",
+      "fg_id": "6973",
+      "share": 0.1281
+    },
+    {
+      "component_id": "698",
+      "fg_id": "6974",
+      "share": 0.1986
+    },
+    {
+      "component_id": "698",
+      "fg_id": "6975",
+      "share": 0.0433
+    },
+    {
+      "component_id": "698",
+      "fg_id": "6976",
+      "share": 0.097
+    },
+    {
+      "component_id": "698",
+      "fg_id": "6979",
+      "share": 0.4103
+    },
+    {
+      "component_id": "707",
+      "fg_id": "6970",
+      "share": 0.4865
+    },
+    {
+      "component_id": "707",
+      "fg_id": "6971",
+      "share": 0.5135
+    },
+    {
+      "component_id": "709",
+      "fg_id": "6970",
+      "share": 0.4865
+    },
+    {
+      "component_id": "709",
+      "fg_id": "6971",
+      "share": 0.5135
+    },
+    {
+      "component_id": "710",
+      "fg_id": "6970",
+      "share": 0.4865
+    },
+    {
+      "component_id": "710",
+      "fg_id": "6971",
+      "share": 0.5135
+    },
+    {
+      "component_id": "711",
+      "fg_id": "6970",
+      "share": 0.4865
+    },
+    {
+      "component_id": "711",
+      "fg_id": "6971",
+      "share": 0.5135
+    },
+    {
+      "component_id": "712",
+      "fg_id": "6970",
+      "share": 0.4865
+    },
+    {
+      "component_id": "712",
+      "fg_id": "6971",
+      "share": 0.5135
+    },
+    {
+      "component_id": "2466",
+      "fg_id": "6970",
+      "share": 0.4865
+    },
+    {
+      "component_id": "2466",
+      "fg_id": "6971",
+      "share": 0.5135
+    },
+    {
+      "component_id": "705",
+      "fg_id": "6970",
+      "share": 0.4865
+    },
+    {
+      "component_id": "705",
+      "fg_id": "6971",
+      "share": 0.5135
+    },
+    {
+      "component_id": "4325",
+      "fg_id": "6970",
+      "share": 0.4865
+    },
+    {
+      "component_id": "4325",
+      "fg_id": "6971",
+      "share": 0.5135
+    },
+    {
+      "component_id": "694",
+      "fg_id": "6972",
+      "share": 0.559
+    },
+    {
+      "component_id": "694",
+      "fg_id": "6975",
+      "share": 0.441
+    },
+    {
+      "component_id": "696",
+      "fg_id": "6972",
+      "share": 0.559
+    },
+    {
+      "component_id": "696",
+      "fg_id": "6975",
+      "share": 0.441
+    },
+    {
+      "component_id": "715",
+      "fg_id": "6972",
+      "share": 0.1439
+    },
+    {
+      "component_id": "715",
+      "fg_id": "6973",
+      "share": 0.3357
+    },
+    {
+      "component_id": "715",
+      "fg_id": "6974",
+      "share": 0.5204
+    },
+    {
+      "component_id": "699",
+      "fg_id": "6973",
+      "share": 0.5691
+    },
+    {
+      "component_id": "699",
+      "fg_id": "6976",
+      "share": 0.4309
+    },
+    {
+      "component_id": "701",
+      "fg_id": "6973",
+      "share": 0.5691
+    },
+    {
+      "component_id": "701",
+      "fg_id": "6976",
+      "share": 0.4309
+    },
+    {
+      "component_id": "717",
+      "fg_id": "6973",
+      "share": 0.3922
+    },
+    {
+      "component_id": "717",
+      "fg_id": "6974",
+      "share": 0.6078
+    },
+    {
+      "component_id": "703",
+      "fg_id": "6974",
+      "share": 0.6
+    },
+    {
+      "component_id": "703",
+      "fg_id": "6977",
+      "share": 0.4
+    },
+    {
+      "component_id": "704",
+      "fg_id": "6974",
+      "share": 0.6
+    },
+    {
+      "component_id": "704",
+      "fg_id": "6977",
+      "share": 0.4
+    },
+    {
+      "component_id": "697",
+      "fg_id": "6975",
+      "share": 0.1588
+    },
+    {
+      "component_id": "697",
+      "fg_id": "6976",
+      "share": 0.3557
+    },
+    {
+      "component_id": "697",
+      "fg_id": "6977",
+      "share": 0.4855
+    },
+    {
+      "component_id": "700",
+      "fg_id": "6976",
+      "share": 0.4229
+    },
+    {
+      "component_id": "700",
+      "fg_id": "6977",
+      "share": 0.5771
+    },
+    {
+      "component_id": "6755",
+      "fg_id": "6994",
+      "share": 0.1126
+    },
+    {
+      "component_id": "6755",
+      "fg_id": "7010",
+      "share": 0.1091
+    },
+    {
+      "component_id": "6755",
+      "fg_id": "7011",
+      "share": 0.1531
+    },
+    {
+      "component_id": "6755",
+      "fg_id": "7012",
+      "share": 0.3241
+    },
+    {
+      "component_id": "6755",
+      "fg_id": "7013",
+      "share": 0.3011
+    },
+    {
+      "component_id": "681",
+      "fg_id": "7000",
+      "share": 0.1864
+    },
+    {
+      "component_id": "681",
+      "fg_id": "7002",
+      "share": 0.7013
+    },
+    {
+      "component_id": "681",
+      "fg_id": "7015",
+      "share": 0.1122
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7000",
+      "share": 0.0612
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7001",
+      "share": 0.0714
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7002",
+      "share": 0.2303
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7003",
+      "share": 0.1888
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7004",
+      "share": 0.1696
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7005",
+      "share": 0.0979
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7015",
+      "share": 0.0368
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7016",
+      "share": 0.0622
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7017",
+      "share": 0.058
+    },
+    {
+      "component_id": "7576",
+      "fg_id": "7018",
+      "share": 0.0238
+    },
+    {
+      "component_id": "682",
+      "fg_id": "7001",
+      "share": 0.2214
+    },
+    {
+      "component_id": "682",
+      "fg_id": "7003",
+      "share": 0.5857
+    },
+    {
+      "component_id": "682",
+      "fg_id": "7016",
+      "share": 0.1929
+    },
+    {
+      "component_id": "676",
+      "fg_id": "7004",
+      "share": 0.7454
+    },
+    {
+      "component_id": "676",
+      "fg_id": "7017",
+      "share": 0.2546
+    },
+    {
+      "component_id": "677",
+      "fg_id": "7005",
+      "share": 0.8044
+    },
+    {
+      "component_id": "677",
+      "fg_id": "7018",
+      "share": 0.1956
+    },
+    {
+      "component_id": "7392",
+      "fg_id": "7006",
+      "share": 0.2179
+    },
+    {
+      "component_id": "7392",
+      "fg_id": "7008",
+      "share": 0.6819
+    },
+    {
+      "component_id": "7392",
+      "fg_id": "7019",
+      "share": 0.1002
+    },
+    {
+      "component_id": "7393",
+      "fg_id": "7007",
+      "share": 0.1746
+    },
+    {
+      "component_id": "7393",
+      "fg_id": "7009",
+      "share": 0.6789
+    },
+    {
+      "component_id": "7393",
+      "fg_id": "7020",
+      "share": 0.1465
+    },
+    {
+      "component_id": "7405",
+      "fg_id": "7010",
+      "share": 0.2185
+    },
+    {
+      "component_id": "7405",
+      "fg_id": "7012",
+      "share": 0.6492
+    },
+    {
+      "component_id": "7405",
+      "fg_id": "7021",
+      "share": 0.1323
+    },
+    {
+      "component_id": "7406",
+      "fg_id": "7011",
+      "share": 0.2978
+    },
+    {
+      "component_id": "7406",
+      "fg_id": "7013",
+      "share": 0.5857
+    },
+    {
+      "component_id": "7406",
+      "fg_id": "7022",
+      "share": 0.1165
+    },
+    {
+      "component_id": "869",
+      "fg_id": "7066",
+      "share": 0.0471
+    },
+    {
+      "component_id": "869",
+      "fg_id": "7067",
+      "share": 0.0942
+    },
+    {
+      "component_id": "869",
+      "fg_id": "7068",
+      "share": 0.2138
+    },
+    {
+      "component_id": "869",
+      "fg_id": "7069",
+      "share": 0.1322
+    },
+    {
+      "component_id": "869",
+      "fg_id": "7070",
+      "share": 0.0996
+    },
+    {
+      "component_id": "869",
+      "fg_id": "7081",
+      "share": 0.0453
+    },
+    {
+      "component_id": "869",
+      "fg_id": "7082",
+      "share": 0.2029
+    },
+    {
+      "component_id": "869",
+      "fg_id": "7083",
+      "share": 0.1649
+    },
+    {
+      "component_id": "881",
+      "fg_id": "7066",
+      "share": 0.0783
+    },
+    {
+      "component_id": "881",
+      "fg_id": "7067",
+      "share": 0.1566
+    },
+    {
+      "component_id": "881",
+      "fg_id": "7068",
+      "share": 0.3554
+    },
+    {
+      "component_id": "881",
+      "fg_id": "7069",
+      "share": 0.2199
+    },
+    {
+      "component_id": "881",
+      "fg_id": "7070",
+      "share": 0.1657
+    },
+    {
+      "component_id": "881",
+      "fg_id": "7091",
+      "share": 0.0241
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7066",
+      "share": 0.0223
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7067",
+      "share": 0.0445
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7068",
+      "share": 0.101
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7069",
+      "share": 0.0625
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7070",
+      "share": 0.0471
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7072",
+      "share": 0.0086
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7073",
+      "share": 0.0103
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7074",
+      "share": 0.0128
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7075",
+      "share": 0.0103
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7076",
+      "share": 0.0077
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7077",
+      "share": 0.006
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7079",
+      "share": 0.0805
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7080",
+      "share": 0.024
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7081",
+      "share": 0.0214
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7082",
+      "share": 0.0959
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7083",
+      "share": 0.0779
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7088",
+      "share": 0.2149
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7089",
+      "share": 0.0539
+    },
+    {
+      "component_id": "2532",
+      "fg_id": "7090",
+      "share": 0.0985
+    },
+    {
+      "component_id": "3239",
+      "fg_id": "7066",
+      "share": 0.0802
+    },
+    {
+      "component_id": "3239",
+      "fg_id": "7067",
+      "share": 0.1605
+    },
+    {
+      "component_id": "3239",
+      "fg_id": "7068",
+      "share": 0.3642
+    },
+    {
+      "component_id": "3239",
+      "fg_id": "7069",
+      "share": 0.2253
+    },
+    {
+      "component_id": "3239",
+      "fg_id": "7070",
+      "share": 0.1698
+    },
+    {
+      "component_id": "3240",
+      "fg_id": "7066",
+      "share": 0.0802
+    },
+    {
+      "component_id": "3240",
+      "fg_id": "7067",
+      "share": 0.1605
+    },
+    {
+      "component_id": "3240",
+      "fg_id": "7068",
+      "share": 0.3642
+    },
+    {
+      "component_id": "3240",
+      "fg_id": "7069",
+      "share": 0.2253
+    },
+    {
+      "component_id": "3240",
+      "fg_id": "7070",
+      "share": 0.1698
+    },
+    {
+      "component_id": "3310",
+      "fg_id": "7066",
+      "share": 0.0783
+    },
+    {
+      "component_id": "3310",
+      "fg_id": "7067",
+      "share": 0.1566
+    },
+    {
+      "component_id": "3310",
+      "fg_id": "7068",
+      "share": 0.3554
+    },
+    {
+      "component_id": "3310",
+      "fg_id": "7069",
+      "share": 0.2199
+    },
+    {
+      "component_id": "3310",
+      "fg_id": "7070",
+      "share": 0.1657
+    },
+    {
+      "component_id": "3310",
+      "fg_id": "7091",
+      "share": 0.0241
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7066",
+      "share": 0.0565
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7067",
+      "share": 0.1131
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7068",
+      "share": 0.2566
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7069",
+      "share": 0.1587
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7070",
+      "share": 0.1196
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7072",
+      "share": 0.014
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7073",
+      "share": 0.0168
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7074",
+      "share": 0.021
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7075",
+      "share": 0.0168
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7076",
+      "share": 0.0126
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7077",
+      "share": 0.0098
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7078",
+      "share": 0.1985
+    },
+    {
+      "component_id": "793",
+      "fg_id": "7091",
+      "share": 0.0062
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7066",
+      "share": 0.049
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7067",
+      "share": 0.0979
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7068",
+      "share": 0.2222
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7069",
+      "share": 0.1375
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7070",
+      "share": 0.1036
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7072",
+      "share": 0.0188
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7073",
+      "share": 0.0226
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7074",
+      "share": 0.0282
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7075",
+      "share": 0.0226
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7076",
+      "share": 0.0169
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7077",
+      "share": 0.0132
+    },
+    {
+      "component_id": "3311",
+      "fg_id": "7078",
+      "share": 0.2674
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7066",
+      "share": 0.049
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7067",
+      "share": 0.0979
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7068",
+      "share": 0.2222
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7069",
+      "share": 0.1375
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7070",
+      "share": 0.1036
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7072",
+      "share": 0.0188
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7073",
+      "share": 0.0226
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7074",
+      "share": 0.0282
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7075",
+      "share": 0.0226
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7076",
+      "share": 0.0169
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7077",
+      "share": 0.0132
+    },
+    {
+      "component_id": "3312",
+      "fg_id": "7078",
+      "share": 0.2674
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7066",
+      "share": 0.0474
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7067",
+      "share": 0.0947
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7068",
+      "share": 0.2149
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7069",
+      "share": 0.133
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7070",
+      "share": 0.1002
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7072",
+      "share": 0.0182
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7073",
+      "share": 0.0219
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7074",
+      "share": 0.0273
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7075",
+      "share": 0.0219
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7076",
+      "share": 0.0164
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7077",
+      "share": 0.0128
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7078",
+      "share": 0.2587
+    },
+    {
+      "component_id": "3313",
+      "fg_id": "7092",
+      "share": 0.0328
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7066",
+      "share": 0.0474
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7067",
+      "share": 0.0947
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7068",
+      "share": 0.2149
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7069",
+      "share": 0.133
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7070",
+      "share": 0.1002
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7072",
+      "share": 0.0182
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7073",
+      "share": 0.0219
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7074",
+      "share": 0.0273
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7075",
+      "share": 0.0219
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7076",
+      "share": 0.0164
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7077",
+      "share": 0.0128
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7078",
+      "share": 0.2587
+    },
+    {
+      "component_id": "3314",
+      "fg_id": "7092",
+      "share": 0.0328
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7066",
+      "share": 0.0216
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7067",
+      "share": 0.0431
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7068",
+      "share": 0.0978
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7069",
+      "share": 0.0605
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7070",
+      "share": 0.0456
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7072",
+      "share": 0.0166
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7073",
+      "share": 0.0099
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7074",
+      "share": 0.0124
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7075",
+      "share": 0.0099
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7076",
+      "share": 0.0075
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7077",
+      "share": 0.0058
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7079",
+      "share": 0.0779
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7080",
+      "share": 0.0406
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7088",
+      "share": 0.4162
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7089",
+      "share": 0.0392
+    },
+    {
+      "component_id": "808",
+      "fg_id": "7090",
+      "share": 0.0953
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7066",
+      "share": 0.0328
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7067",
+      "share": 0.0655
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7068",
+      "share": 0.1487
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7069",
+      "share": 0.092
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7070",
+      "share": 0.0693
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7072",
+      "share": 0.0378
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7073",
+      "share": 0.0227
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7074",
+      "share": 0.0284
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7075",
+      "share": 0.0227
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7076",
+      "share": 0.017
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7077",
+      "share": 0.0132
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7079",
+      "share": 0.0888
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7080",
+      "share": 0.0397
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7088",
+      "share": 0.2372
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7089",
+      "share": 0.0298
+    },
+    {
+      "component_id": "880",
+      "fg_id": "7090",
+      "share": 0.0543
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7072",
+      "share": 0.015
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7073",
+      "share": 0.018
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7074",
+      "share": 0.0225
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7075",
+      "share": 0.018
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7076",
+      "share": 0.0135
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7077",
+      "share": 0.0105
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7078",
+      "share": 0.2132
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7080",
+      "share": 0.021
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7087",
+      "share": 0.2913
+    },
+    {
+      "component_id": "886",
+      "fg_id": "7088",
+      "share": 0.3769
+    },
+    {
+      "component_id": "3341",
+      "fg_id": "7072",
+      "share": 0.0249
+    },
+    {
+      "component_id": "3341",
+      "fg_id": "7073",
+      "share": 0.0299
+    },
+    {
+      "component_id": "3341",
+      "fg_id": "7074",
+      "share": 0.0374
+    },
+    {
+      "component_id": "3341",
+      "fg_id": "7075",
+      "share": 0.0299
+    },
+    {
+      "component_id": "3341",
+      "fg_id": "7076",
+      "share": 0.0224
+    },
+    {
+      "component_id": "3341",
+      "fg_id": "7077",
+      "share": 0.0175
+    },
+    {
+      "component_id": "3341",
+      "fg_id": "7078",
+      "share": 0.3541
+    },
+    {
+      "component_id": "3341",
+      "fg_id": "7087",
+      "share": 0.4838
+    },
+    {
+      "component_id": "3343",
+      "fg_id": "7072",
+      "share": 0.0249
+    },
+    {
+      "component_id": "3343",
+      "fg_id": "7073",
+      "share": 0.0299
+    },
+    {
+      "component_id": "3343",
+      "fg_id": "7074",
+      "share": 0.0374
+    },
+    {
+      "component_id": "3343",
+      "fg_id": "7075",
+      "share": 0.0299
+    },
+    {
+      "component_id": "3343",
+      "fg_id": "7076",
+      "share": 0.0224
+    },
+    {
+      "component_id": "3343",
+      "fg_id": "7077",
+      "share": 0.0175
+    },
+    {
+      "component_id": "3343",
+      "fg_id": "7078",
+      "share": 0.3541
+    },
+    {
+      "component_id": "3343",
+      "fg_id": "7087",
+      "share": 0.4838
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7072",
+      "share": 0.0124
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7073",
+      "share": 0.0149
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7074",
+      "share": 0.0186
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7075",
+      "share": 0.0149
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7076",
+      "share": 0.0111
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7077",
+      "share": 0.0087
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7078",
+      "share": 0.3515
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7080",
+      "share": 0.0173
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7087",
+      "share": 0.2401
+    },
+    {
+      "component_id": "3561",
+      "fg_id": "7088",
+      "share": 0.3106
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7072",
+      "share": 0.015
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7073",
+      "share": 0.018
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7074",
+      "share": 0.0225
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7075",
+      "share": 0.018
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7076",
+      "share": 0.0135
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7077",
+      "share": 0.0105
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7078",
+      "share": 0.2132
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7080",
+      "share": 0.021
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7087",
+      "share": 0.2913
+    },
+    {
+      "component_id": "8097",
+      "fg_id": "7088",
+      "share": 0.3769
+    },
+    {
+      "component_id": "2645",
+      "fg_id": "7073",
+      "share": 0.0968
+    },
+    {
+      "component_id": "2645",
+      "fg_id": "7082",
+      "share": 0.9032
+    },
+    {
+      "component_id": "2644",
+      "fg_id": "7073",
+      "share": 0.0968
+    },
+    {
+      "component_id": "2644",
+      "fg_id": "7082",
+      "share": 0.9032
+    },
+    {
+      "component_id": "2643",
+      "fg_id": "7073",
+      "share": 0.0968
+    },
+    {
+      "component_id": "2643",
+      "fg_id": "7082",
+      "share": 0.9032
+    },
+    {
+      "component_id": "2642",
+      "fg_id": "7073",
+      "share": 0.0968
+    },
+    {
+      "component_id": "2642",
+      "fg_id": "7082",
+      "share": 0.9032
+    },
+    {
+      "component_id": "4235",
+      "fg_id": "7073",
+      "share": 0.0968
+    },
+    {
+      "component_id": "4235",
+      "fg_id": "7082",
+      "share": 0.9032
+    },
+    {
+      "component_id": "2665",
+      "fg_id": "7075",
+      "share": 0.1165
+    },
+    {
+      "component_id": "2665",
+      "fg_id": "7083",
+      "share": 0.8835
+    },
+    {
+      "component_id": "2664",
+      "fg_id": "7075",
+      "share": 0.1165
+    },
+    {
+      "component_id": "2664",
+      "fg_id": "7083",
+      "share": 0.8835
+    },
+    {
+      "component_id": "2663",
+      "fg_id": "7075",
+      "share": 0.1165
+    },
+    {
+      "component_id": "2663",
+      "fg_id": "7083",
+      "share": 0.8835
+    },
+    {
+      "component_id": "2662",
+      "fg_id": "7075",
+      "share": 0.1165
+    },
+    {
+      "component_id": "2662",
+      "fg_id": "7083",
+      "share": 0.8835
+    },
+    {
+      "component_id": "4237",
+      "fg_id": "7075",
+      "share": 0.1165
+    },
+    {
+      "component_id": "4237",
+      "fg_id": "7083",
+      "share": 0.8835
+    },
+    {
+      "component_id": "887",
+      "fg_id": "7078",
+      "share": 0.2203
+    },
+    {
+      "component_id": "887",
+      "fg_id": "7087",
+      "share": 0.301
+    },
+    {
+      "component_id": "887",
+      "fg_id": "7088",
+      "share": 0.3894
+    },
+    {
+      "component_id": "887",
+      "fg_id": "7090",
+      "share": 0.0892
+    },
+    {
+      "component_id": "2873",
+      "fg_id": "7078",
+      "share": 0.2549
+    },
+    {
+      "component_id": "2873",
+      "fg_id": "7079",
+      "share": 0.0844
+    },
+    {
+      "component_id": "2873",
+      "fg_id": "7080",
+      "share": 0.0503
+    },
+    {
+      "component_id": "2873",
+      "fg_id": "7088",
+      "share": 0.4506
+    },
+    {
+      "component_id": "2873",
+      "fg_id": "7089",
+      "share": 0.0566
+    },
+    {
+      "component_id": "2873",
+      "fg_id": "7090",
+      "share": 0.1032
+    },
+    {
+      "component_id": "3250",
+      "fg_id": "7078",
+      "share": 0.4718
+    },
+    {
+      "component_id": "3250",
+      "fg_id": "7084",
+      "share": 0.5282
+    },
+    {
+      "component_id": "3249",
+      "fg_id": "7078",
+      "share": 0.4718
+    },
+    {
+      "component_id": "3249",
+      "fg_id": "7084",
+      "share": 0.5282
+    },
+    {
+      "component_id": "3248",
+      "fg_id": "7078",
+      "share": 0.4718
+    },
+    {
+      "component_id": "3248",
+      "fg_id": "7084",
+      "share": 0.5282
+    },
+    {
+      "component_id": "3247",
+      "fg_id": "7078",
+      "share": 0.4718
+    },
+    {
+      "component_id": "3247",
+      "fg_id": "7084",
+      "share": 0.5282
+    },
+    {
+      "component_id": "4221",
+      "fg_id": "7078",
+      "share": 0.4718
+    },
+    {
+      "component_id": "4221",
+      "fg_id": "7084",
+      "share": 0.5282
+    },
+    {
+      "component_id": "8199",
+      "fg_id": "7079",
+      "share": 0.4413
+    },
+    {
+      "component_id": "8199",
+      "fg_id": "7080",
+      "share": 0.2629
+    },
+    {
+      "component_id": "8199",
+      "fg_id": "7089",
+      "share": 0.2958
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7079",
+      "share": 0.0314
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7080",
+      "share": 0.0187
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7081",
+      "share": 0.0167
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7082",
+      "share": 0.0748
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7083",
+      "share": 0.0607
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7084",
+      "share": 0.1061
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7085",
+      "share": 0.2136
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7086",
+      "share": 0.1215
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7087",
+      "share": 0.1295
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7088",
+      "share": 0.1676
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7089",
+      "share": 0.021
+    },
+    {
+      "component_id": "3074",
+      "fg_id": "7090",
+      "share": 0.0384
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7079",
+      "share": 0.0045
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7080",
+      "share": 0.0027
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7081",
+      "share": 0.0106
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7082",
+      "share": 0.0476
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7083",
+      "share": 0.0086
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7084",
+      "share": 0.1795
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7085",
+      "share": 0.3612
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7086",
+      "share": 0.2054
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7087",
+      "share": 0.1476
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7088",
+      "share": 0.0238
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7089",
+      "share": 0.003
+    },
+    {
+      "component_id": "814",
+      "fg_id": "7090",
+      "share": 0.0055
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7079",
+      "share": 0.0383
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7080",
+      "share": 0.0228
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7084",
+      "share": 0.1296
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7085",
+      "share": 0.2609
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7086",
+      "share": 0.1484
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7087",
+      "share": 0.1582
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7088",
+      "share": 0.1023
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7089",
+      "share": 0.0257
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7090",
+      "share": 0.0469
+    },
+    {
+      "component_id": "3275",
+      "fg_id": "7094",
+      "share": 0.0669
+    },
+    {
+      "component_id": "8197",
+      "fg_id": "7079",
+      "share": 0.4413
+    },
+    {
+      "component_id": "8197",
+      "fg_id": "7080",
+      "share": 0.2629
+    },
+    {
+      "component_id": "8197",
+      "fg_id": "7089",
+      "share": 0.2958
+    },
+    {
+      "component_id": "3143",
+      "fg_id": "7079",
+      "share": 0.4413
+    },
+    {
+      "component_id": "3143",
+      "fg_id": "7080",
+      "share": 0.2629
+    },
+    {
+      "component_id": "3143",
+      "fg_id": "7089",
+      "share": 0.2958
+    },
+    {
+      "component_id": "3141",
+      "fg_id": "7079",
+      "share": 0.4413
+    },
+    {
+      "component_id": "3141",
+      "fg_id": "7080",
+      "share": 0.2629
+    },
+    {
+      "component_id": "3141",
+      "fg_id": "7089",
+      "share": 0.2958
+    },
+    {
+      "component_id": "3140",
+      "fg_id": "7079",
+      "share": 0.4413
+    },
+    {
+      "component_id": "3140",
+      "fg_id": "7080",
+      "share": 0.2629
+    },
+    {
+      "component_id": "3140",
+      "fg_id": "7089",
+      "share": 0.2958
+    },
+    {
+      "component_id": "4231",
+      "fg_id": "7079",
+      "share": 0.4413
+    },
+    {
+      "component_id": "4231",
+      "fg_id": "7080",
+      "share": 0.2629
+    },
+    {
+      "component_id": "4231",
+      "fg_id": "7089",
+      "share": 0.2958
+    },
+    {
+      "component_id": "8203",
+      "fg_id": "7079",
+      "share": 0.7705
+    },
+    {
+      "component_id": "8203",
+      "fg_id": "7080",
+      "share": 0.2295
+    },
+    {
+      "component_id": "889",
+      "fg_id": "7079",
+      "share": 0.1133
+    },
+    {
+      "component_id": "889",
+      "fg_id": "7080",
+      "share": 0.0675
+    },
+    {
+      "component_id": "889",
+      "fg_id": "7088",
+      "share": 0.6048
+    },
+    {
+      "component_id": "889",
+      "fg_id": "7089",
+      "share": 0.0759
+    },
+    {
+      "component_id": "889",
+      "fg_id": "7090",
+      "share": 0.1386
+    },
+    {
+      "component_id": "7193",
+      "fg_id": "7079",
+      "share": 0.7705
+    },
+    {
+      "component_id": "7193",
+      "fg_id": "7080",
+      "share": 0.2295
+    },
+    {
+      "component_id": "5019",
+      "fg_id": "7079",
+      "share": 0.3133
+    },
+    {
+      "component_id": "5019",
+      "fg_id": "7080",
+      "share": 0.0933
+    },
+    {
+      "component_id": "5019",
+      "fg_id": "7089",
+      "share": 0.21
+    },
+    {
+      "component_id": "5019",
+      "fg_id": "7090",
+      "share": 0.3833
+    },
+    {
+      "component_id": "5041",
+      "fg_id": "7079",
+      "share": 0.3133
+    },
+    {
+      "component_id": "5041",
+      "fg_id": "7080",
+      "share": 0.0933
+    },
+    {
+      "component_id": "5041",
+      "fg_id": "7089",
+      "share": 0.21
+    },
+    {
+      "component_id": "5041",
+      "fg_id": "7090",
+      "share": 0.3833
+    },
+    {
+      "component_id": "5042",
+      "fg_id": "7079",
+      "share": 0.3133
+    },
+    {
+      "component_id": "5042",
+      "fg_id": "7080",
+      "share": 0.0933
+    },
+    {
+      "component_id": "5042",
+      "fg_id": "7089",
+      "share": 0.21
+    },
+    {
+      "component_id": "5042",
+      "fg_id": "7090",
+      "share": 0.3833
+    },
+    {
+      "component_id": "5045",
+      "fg_id": "7079",
+      "share": 0.7705
+    },
+    {
+      "component_id": "5045",
+      "fg_id": "7080",
+      "share": 0.2295
+    },
+    {
+      "component_id": "7189",
+      "fg_id": "7079",
+      "share": 0.3133
+    },
+    {
+      "component_id": "7189",
+      "fg_id": "7080",
+      "share": 0.0933
+    },
+    {
+      "component_id": "7189",
+      "fg_id": "7089",
+      "share": 0.21
+    },
+    {
+      "component_id": "7189",
+      "fg_id": "7090",
+      "share": 0.3833
+    },
+    {
+      "component_id": "7191",
+      "fg_id": "7079",
+      "share": 0.3133
+    },
+    {
+      "component_id": "7191",
+      "fg_id": "7080",
+      "share": 0.0933
+    },
+    {
+      "component_id": "7191",
+      "fg_id": "7089",
+      "share": 0.21
+    },
+    {
+      "component_id": "7191",
+      "fg_id": "7090",
+      "share": 0.3833
+    },
+    {
+      "component_id": "7192",
+      "fg_id": "7079",
+      "share": 0.3133
+    },
+    {
+      "component_id": "7192",
+      "fg_id": "7080",
+      "share": 0.0933
+    },
+    {
+      "component_id": "7192",
+      "fg_id": "7089",
+      "share": 0.21
+    },
+    {
+      "component_id": "7192",
+      "fg_id": "7090",
+      "share": 0.3833
+    },
+    {
+      "component_id": "4883",
+      "fg_id": "7079",
+      "share": 0.3133
+    },
+    {
+      "component_id": "4883",
+      "fg_id": "7080",
+      "share": 0.0933
+    },
+    {
+      "component_id": "4883",
+      "fg_id": "7089",
+      "share": 0.21
+    },
+    {
+      "component_id": "4883",
+      "fg_id": "7090",
+      "share": 0.3833
+    },
+    {
+      "component_id": "5043",
+      "fg_id": "7079",
+      "share": 0.3133
+    },
+    {
+      "component_id": "5043",
+      "fg_id": "7080",
+      "share": 0.0933
+    },
+    {
+      "component_id": "5043",
+      "fg_id": "7089",
+      "share": 0.21
+    },
+    {
+      "component_id": "5043",
+      "fg_id": "7090",
+      "share": 0.3833
+    },
+    {
+      "component_id": "8201",
+      "fg_id": "7079",
+      "share": 0.6912
+    },
+    {
+      "component_id": "8201",
+      "fg_id": "7080",
+      "share": 0.3088
+    },
+    {
+      "component_id": "8200",
+      "fg_id": "7079",
+      "share": 0.6912
+    },
+    {
+      "component_id": "8200",
+      "fg_id": "7080",
+      "share": 0.3088
+    },
+    {
+      "component_id": "2841",
+      "fg_id": "7079",
+      "share": 0.6912
+    },
+    {
+      "component_id": "2841",
+      "fg_id": "7080",
+      "share": 0.3088
+    },
+    {
+      "component_id": "2840",
+      "fg_id": "7079",
+      "share": 0.6912
+    },
+    {
+      "component_id": "2840",
+      "fg_id": "7080",
+      "share": 0.3088
+    },
+    {
+      "component_id": "2839",
+      "fg_id": "7079",
+      "share": 0.6912
+    },
+    {
+      "component_id": "2839",
+      "fg_id": "7080",
+      "share": 0.3088
+    },
+    {
+      "component_id": "2838",
+      "fg_id": "7079",
+      "share": 0.6912
+    },
+    {
+      "component_id": "2838",
+      "fg_id": "7080",
+      "share": 0.3088
+    },
+    {
+      "component_id": "4242",
+      "fg_id": "7079",
+      "share": 0.6912
+    },
+    {
+      "component_id": "4242",
+      "fg_id": "7080",
+      "share": 0.3088
+    },
+    {
+      "component_id": "3402",
+      "fg_id": "7080",
+      "share": 0.0528
+    },
+    {
+      "component_id": "3402",
+      "fg_id": "7088",
+      "share": 0.9472
+    },
+    {
+      "component_id": "3403",
+      "fg_id": "7080",
+      "share": 0.0528
+    },
+    {
+      "component_id": "3403",
+      "fg_id": "7088",
+      "share": 0.9472
+    },
+    {
+      "component_id": "3256",
+      "fg_id": "7081",
+      "share": 0.0184
+    },
+    {
+      "component_id": "3256",
+      "fg_id": "7082",
+      "share": 0.0826
+    },
+    {
+      "component_id": "3256",
+      "fg_id": "7083",
+      "share": 0.0671
+    },
+    {
+      "component_id": "3256",
+      "fg_id": "7084",
+      "share": 0.1173
+    },
+    {
+      "component_id": "3256",
+      "fg_id": "7085",
+      "share": 0.236
+    },
+    {
+      "component_id": "3256",
+      "fg_id": "7086",
+      "share": 0.1342
+    },
+    {
+      "component_id": "3256",
+      "fg_id": "7087",
+      "share": 0.1431
+    },
+    {
+      "component_id": "3256",
+      "fg_id": "7088",
+      "share": 0.1851
+    },
+    {
+      "component_id": "3256",
+      "fg_id": "7093",
+      "share": 0.0162
+    },
+    {
+      "component_id": "3354",
+      "fg_id": "7081",
+      "share": 0.1096
+    },
+    {
+      "component_id": "3354",
+      "fg_id": "7082",
+      "share": 0.4912
+    },
+    {
+      "component_id": "3354",
+      "fg_id": "7083",
+      "share": 0.3991
+    },
+    {
+      "component_id": "3355",
+      "fg_id": "7081",
+      "share": 0.1825
+    },
+    {
+      "component_id": "3355",
+      "fg_id": "7082",
+      "share": 0.8175
+    },
+    {
+      "component_id": "8098",
+      "fg_id": "7081",
+      "share": 0.0281
+    },
+    {
+      "component_id": "8098",
+      "fg_id": "7082",
+      "share": 0.126
+    },
+    {
+      "component_id": "8098",
+      "fg_id": "7083",
+      "share": 0.1024
+    },
+    {
+      "component_id": "8098",
+      "fg_id": "7084",
+      "share": 0.1789
+    },
+    {
+      "component_id": "8098",
+      "fg_id": "7085",
+      "share": 0.36
+    },
+    {
+      "component_id": "8098",
+      "fg_id": "7086",
+      "share": 0.2047
+    },
+    {
+      "component_id": "833",
+      "fg_id": "7081",
+      "share": 0.1096
+    },
+    {
+      "component_id": "833",
+      "fg_id": "7082",
+      "share": 0.4912
+    },
+    {
+      "component_id": "833",
+      "fg_id": "7083",
+      "share": 0.3991
+    },
+    {
+      "component_id": "874",
+      "fg_id": "7081",
+      "share": 0.1096
+    },
+    {
+      "component_id": "874",
+      "fg_id": "7082",
+      "share": 0.4912
+    },
+    {
+      "component_id": "874",
+      "fg_id": "7083",
+      "share": 0.3991
+    },
+    {
+      "component_id": "876",
+      "fg_id": "7084",
+      "share": 0.186
+    },
+    {
+      "component_id": "876",
+      "fg_id": "7085",
+      "share": 0.3743
+    },
+    {
+      "component_id": "876",
+      "fg_id": "7086",
+      "share": 0.2129
+    },
+    {
+      "component_id": "876",
+      "fg_id": "7087",
+      "share": 0.2269
+    },
+    {
+      "component_id": "788",
+      "fg_id": "7084",
+      "share": 0.186
+    },
+    {
+      "component_id": "788",
+      "fg_id": "7085",
+      "share": 0.3743
+    },
+    {
+      "component_id": "788",
+      "fg_id": "7086",
+      "share": 0.2129
+    },
+    {
+      "component_id": "788",
+      "fg_id": "7087",
+      "share": 0.2269
+    },
+    {
+      "component_id": "873",
+      "fg_id": "7084",
+      "share": 0.1555
+    },
+    {
+      "component_id": "873",
+      "fg_id": "7085",
+      "share": 0.4173
+    },
+    {
+      "component_id": "873",
+      "fg_id": "7086",
+      "share": 0.2374
+    },
+    {
+      "component_id": "873",
+      "fg_id": "7087",
+      "share": 0.1898
+    },
+    {
+      "component_id": "3258",
+      "fg_id": "7084",
+      "share": 0.186
+    },
+    {
+      "component_id": "3258",
+      "fg_id": "7085",
+      "share": 0.3743
+    },
+    {
+      "component_id": "3258",
+      "fg_id": "7086",
+      "share": 0.2129
+    },
+    {
+      "component_id": "3258",
+      "fg_id": "7087",
+      "share": 0.2269
+    },
+    {
+      "component_id": "3259",
+      "fg_id": "7084",
+      "share": 0.2098
+    },
+    {
+      "component_id": "3259",
+      "fg_id": "7085",
+      "share": 0.4222
+    },
+    {
+      "component_id": "3259",
+      "fg_id": "7086",
+      "share": 0.2401
+    },
+    {
+      "component_id": "3259",
+      "fg_id": "7087",
+      "share": 0.128
+    },
+    {
+      "component_id": "3261",
+      "fg_id": "7084",
+      "share": 0.2405
+    },
+    {
+      "component_id": "3261",
+      "fg_id": "7085",
+      "share": 0.4841
+    },
+    {
+      "component_id": "3261",
+      "fg_id": "7086",
+      "share": 0.2753
+    },
+    {
+      "component_id": "3280",
+      "fg_id": "7084",
+      "share": 0.2405
+    },
+    {
+      "component_id": "3280",
+      "fg_id": "7085",
+      "share": 0.4841
+    },
+    {
+      "component_id": "3280",
+      "fg_id": "7086",
+      "share": 0.2753
+    },
+    {
+      "component_id": "8150",
+      "fg_id": "7084",
+      "share": 0.2098
+    },
+    {
+      "component_id": "8150",
+      "fg_id": "7085",
+      "share": 0.4222
+    },
+    {
+      "component_id": "8150",
+      "fg_id": "7086",
+      "share": 0.2401
+    },
+    {
+      "component_id": "8150",
+      "fg_id": "7087",
+      "share": 0.128
+    },
+    {
+      "component_id": "3269",
+      "fg_id": "7084",
+      "share": 0.2098
+    },
+    {
+      "component_id": "3269",
+      "fg_id": "7085",
+      "share": 0.4222
+    },
+    {
+      "component_id": "3269",
+      "fg_id": "7086",
+      "share": 0.2401
+    },
+    {
+      "component_id": "3269",
+      "fg_id": "7087",
+      "share": 0.128
+    },
+    {
+      "component_id": "3270",
+      "fg_id": "7084",
+      "share": 0.2098
+    },
+    {
+      "component_id": "3270",
+      "fg_id": "7085",
+      "share": 0.4222
+    },
+    {
+      "component_id": "3270",
+      "fg_id": "7086",
+      "share": 0.2401
+    },
+    {
+      "component_id": "3270",
+      "fg_id": "7087",
+      "share": 0.128
+    },
+    {
+      "component_id": "8153",
+      "fg_id": "7084",
+      "share": 0.2098
+    },
+    {
+      "component_id": "8153",
+      "fg_id": "7085",
+      "share": 0.4222
+    },
+    {
+      "component_id": "8153",
+      "fg_id": "7086",
+      "share": 0.2401
+    },
+    {
+      "component_id": "8153",
+      "fg_id": "7087",
+      "share": 0.128
+    },
+    {
+      "component_id": "8152",
+      "fg_id": "7084",
+      "share": 0.2098
+    },
+    {
+      "component_id": "8152",
+      "fg_id": "7085",
+      "share": 0.4222
+    },
+    {
+      "component_id": "8152",
+      "fg_id": "7086",
+      "share": 0.2401
+    },
+    {
+      "component_id": "8152",
+      "fg_id": "7087",
+      "share": 0.128
+    },
+    {
+      "component_id": "8151",
+      "fg_id": "7084",
+      "share": 0.2098
+    },
+    {
+      "component_id": "8151",
+      "fg_id": "7085",
+      "share": 0.4222
+    },
+    {
+      "component_id": "8151",
+      "fg_id": "7086",
+      "share": 0.2401
+    },
+    {
+      "component_id": "8151",
+      "fg_id": "7087",
+      "share": 0.128
+    },
+    {
+      "component_id": "3265",
+      "fg_id": "7084",
+      "share": 0.1252
+    },
+    {
+      "component_id": "3265",
+      "fg_id": "7085",
+      "share": 0.2519
+    },
+    {
+      "component_id": "3265",
+      "fg_id": "7086",
+      "share": 0.1433
+    },
+    {
+      "component_id": "3265",
+      "fg_id": "7087",
+      "share": 0.4796
+    },
+    {
+      "component_id": "3263",
+      "fg_id": "7084",
+      "share": 0.1252
+    },
+    {
+      "component_id": "3263",
+      "fg_id": "7085",
+      "share": 0.2519
+    },
+    {
+      "component_id": "3263",
+      "fg_id": "7086",
+      "share": 0.1433
+    },
+    {
+      "component_id": "3263",
+      "fg_id": "7087",
+      "share": 0.4796
+    },
+    {
+      "component_id": "4229",
+      "fg_id": "7084",
+      "share": 0.1252
+    },
+    {
+      "component_id": "4229",
+      "fg_id": "7085",
+      "share": 0.2519
+    },
+    {
+      "component_id": "4229",
+      "fg_id": "7086",
+      "share": 0.1433
+    },
+    {
+      "component_id": "4229",
+      "fg_id": "7087",
+      "share": 0.4796
+    },
+    {
+      "component_id": "2851",
+      "fg_id": "7088",
+      "share": 0.8136
+    },
+    {
+      "component_id": "2851",
+      "fg_id": "7090",
+      "share": 0.1864
+    },
+    {
+      "component_id": "2858",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "2858",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "2857",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "2857",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "2856",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "2856",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "2855",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "2855",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "4228",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "4228",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "2868",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "2868",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "2867",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "2867",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "2866",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "2866",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "2865",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "2865",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "4218",
+      "fg_id": "7088",
+      "share": 0.8972
+    },
+    {
+      "component_id": "4218",
+      "fg_id": "7090",
+      "share": 0.1028
+    },
+    {
+      "component_id": "3398",
+      "fg_id": "7088",
+      "share": 0.9186
+    },
+    {
+      "component_id": "3398",
+      "fg_id": "7089",
+      "share": 0.0288
+    },
+    {
+      "component_id": "3398",
+      "fg_id": "7090",
+      "share": 0.0526
+    },
+    {
+      "component_id": "3397",
+      "fg_id": "7088",
+      "share": 0.9186
+    },
+    {
+      "component_id": "3397",
+      "fg_id": "7089",
+      "share": 0.0288
+    },
+    {
+      "component_id": "3397",
+      "fg_id": "7090",
+      "share": 0.0526
+    },
+    {
+      "component_id": "3396",
+      "fg_id": "7088",
+      "share": 0.9186
+    },
+    {
+      "component_id": "3396",
+      "fg_id": "7089",
+      "share": 0.0288
+    },
+    {
+      "component_id": "3396",
+      "fg_id": "7090",
+      "share": 0.0526
+    },
+    {
+      "component_id": "3395",
+      "fg_id": "7088",
+      "share": 0.9186
+    },
+    {
+      "component_id": "3395",
+      "fg_id": "7089",
+      "share": 0.0288
+    },
+    {
+      "component_id": "3395",
+      "fg_id": "7090",
+      "share": 0.0526
+    },
+    {
+      "component_id": "4243",
+      "fg_id": "7088",
+      "share": 0.9186
+    },
+    {
+      "component_id": "4243",
+      "fg_id": "7089",
+      "share": 0.0288
+    },
+    {
+      "component_id": "4243",
+      "fg_id": "7090",
+      "share": 0.0526
+    },
+    {
+      "component_id": "8194",
+      "fg_id": "7089",
+      "share": 0.3539
+    },
+    {
+      "component_id": "8194",
+      "fg_id": "7090",
+      "share": 0.6461
+    },
+    {
+      "component_id": "7190",
+      "fg_id": "7089",
+      "share": 0.3539
+    },
+    {
+      "component_id": "7190",
+      "fg_id": "7090",
+      "share": 0.6461
+    },
+    {
+      "component_id": "5044",
+      "fg_id": "7089",
+      "share": 0.3539
+    },
+    {
+      "component_id": "5044",
+      "fg_id": "7090",
+      "share": 0.6461
+    },
+    {
+      "component_id": "8190",
+      "fg_id": "7089",
+      "share": 0.3539
+    },
+    {
+      "component_id": "8190",
+      "fg_id": "7090",
+      "share": 0.6461
+    },
+    {
+      "component_id": "8189",
+      "fg_id": "7089",
+      "share": 0.3539
+    },
+    {
+      "component_id": "8189",
+      "fg_id": "7090",
+      "share": 0.6461
+    }
+  ]
 }
