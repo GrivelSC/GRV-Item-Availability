@@ -373,7 +373,10 @@
         "location": 18,
         "note": "Defensive only. Location 18 is already outside the location scope, so this bin can never appear in Q3X's result. Listed so the config stays complete if the scope ever widens."
       }
-    ]
+    ],
+    "ctp_enabled": true,
+    "ctp_margin_days": 10,
+    "ctp_default_lead_time_days": 90
   },
   "fg_list": [
     {
