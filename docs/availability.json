@@ -5122,10 +5122,10 @@
       "embargo_date": null,
       "status": "in_stock",
       "available_today": 443,
-      "total_open_demand": 1139,
+      "total_open_demand": 1135,
       "committable": 7253,
-      "max_buildable_today": 1302,
-      "max_buildable_horizon": 8392,
+      "max_buildable_today": 1298,
+      "max_buildable_horizon": 8388,
       "next_available_date": "2027-03-18",
       "next_available_qty": 2802,
       "first_shortfall_date": null,
@@ -5133,7 +5133,7 @@
         {
           "item_id": "6743",
           "item_name": "0CAK06N0.BS",
-          "supportable_fg_units": 1302,
+          "supportable_fg_units": 1298,
           "next_po_date": "2027-03-15",
           "next_po_original_date": null,
           "next_po_qty": 3000.0,
@@ -5146,15 +5146,15 @@
         {
           "date": "2026-12-23",
           "display_date": "2026-12-23",
-          "buildable": 1302,
-          "buildable_strict": 1302,
+          "buildable": 1298,
+          "buildable_strict": 1298,
           "cumulative_demand": 260,
-          "net_available": 1042,
+          "net_available": 1038,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5168,15 +5168,15 @@
         {
           "date": "2026-12-24",
           "display_date": "2026-12-27",
-          "buildable": 1302,
-          "buildable_strict": 1302,
+          "buildable": 1298,
+          "buildable_strict": 1298,
           "cumulative_demand": 275,
-          "net_available": 1027,
+          "net_available": 1023,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5190,15 +5190,15 @@
         {
           "date": "2026-12-25",
           "display_date": "2026-12-28",
-          "buildable": 1302,
-          "buildable_strict": 1302,
+          "buildable": 1298,
+          "buildable_strict": 1298,
           "cumulative_demand": 276,
-          "net_available": 1026,
+          "net_available": 1022,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5212,15 +5212,15 @@
         {
           "date": "2026-12-27",
           "display_date": "2026-12-30",
-          "buildable": 1302,
-          "buildable_strict": 1302,
+          "buildable": 1298,
+          "buildable_strict": 1298,
           "cumulative_demand": 291,
-          "net_available": 1011,
+          "net_available": 1007,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5234,15 +5234,15 @@
         {
           "date": "2026-12-28",
           "display_date": "2026-12-31",
-          "buildable": 1302,
-          "buildable_strict": 1302,
-          "cumulative_demand": 300,
+          "buildable": 1298,
+          "buildable_strict": 1298,
+          "cumulative_demand": 296,
           "net_available": 1002,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5256,15 +5256,15 @@
         {
           "date": "2027-01-26",
           "display_date": "2027-01-29",
-          "buildable": 1302,
-          "buildable_strict": 1302,
-          "cumulative_demand": 322,
+          "buildable": 1298,
+          "buildable_strict": 1298,
+          "cumulative_demand": 318,
           "net_available": 980,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5278,15 +5278,15 @@
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
-          "buildable": 1302,
-          "buildable_strict": 1302,
-          "cumulative_demand": 343,
+          "buildable": 1298,
+          "buildable_strict": 1298,
+          "cumulative_demand": 339,
           "net_available": 959,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5300,15 +5300,15 @@
         {
           "date": "2027-02-03",
           "display_date": "2027-02-06",
-          "buildable": 1302,
-          "buildable_strict": 1302,
-          "cumulative_demand": 345,
+          "buildable": 1298,
+          "buildable_strict": 1298,
+          "cumulative_demand": 341,
           "net_available": 957,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5322,15 +5322,15 @@
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
-          "buildable": 1302,
-          "buildable_strict": 1302,
-          "cumulative_demand": 788,
+          "buildable": 1298,
+          "buildable_strict": 1298,
+          "cumulative_demand": 784,
           "net_available": 514,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5344,15 +5344,15 @@
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
-          "buildable": 1302,
-          "buildable_strict": 1302,
-          "cumulative_demand": 789,
+          "buildable": 1298,
+          "buildable_strict": 1298,
+          "cumulative_demand": 785,
           "net_available": 513,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5366,15 +5366,15 @@
         {
           "date": "2027-03-07",
           "display_date": "2027-03-10",
-          "buildable": 1302,
-          "buildable_strict": 1302,
-          "cumulative_demand": 795,
+          "buildable": 1298,
+          "buildable_strict": 1298,
+          "cumulative_demand": 791,
           "net_available": 507,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5388,15 +5388,15 @@
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
-          "buildable": 1302,
-          "buildable_strict": 1302,
-          "cumulative_demand": 859,
+          "buildable": 1298,
+          "buildable_strict": 1298,
+          "cumulative_demand": 855,
           "net_available": 443,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 1302,
+              "supportable_fg_units": 1298,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5410,15 +5410,15 @@
         {
           "date": "2027-03-15",
           "display_date": "2027-03-18",
-          "buildable": 3666,
-          "buildable_strict": 3666,
-          "cumulative_demand": 864,
+          "buildable": 3662,
+          "buildable_strict": 3662,
+          "cumulative_demand": 860,
           "net_available": 2802,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 3666,
+              "supportable_fg_units": 3662,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5432,15 +5432,15 @@
         {
           "date": "2027-04-12",
           "display_date": "2027-04-15",
-          "buildable": 8392,
-          "buildable_strict": 8392,
-          "cumulative_demand": 864,
+          "buildable": 8388,
+          "buildable_strict": 8388,
+          "cumulative_demand": 860,
           "net_available": 7528,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 8392,
+              "supportable_fg_units": 8388,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5454,15 +5454,15 @@
         {
           "date": "2027-04-13",
           "display_date": "2027-04-16",
-          "buildable": 8392,
-          "buildable_strict": 8392,
-          "cumulative_demand": 1014,
+          "buildable": 8388,
+          "buildable_strict": 8388,
+          "cumulative_demand": 1010,
           "net_available": 7378,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 8392,
+              "supportable_fg_units": 8388,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5476,15 +5476,15 @@
         {
           "date": "2027-04-26",
           "display_date": "2027-04-29",
-          "buildable": 8392,
-          "buildable_strict": 8392,
-          "cumulative_demand": 1044,
+          "buildable": 8388,
+          "buildable_strict": 8388,
+          "cumulative_demand": 1040,
           "net_available": 7348,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 8392,
+              "supportable_fg_units": 8388,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5498,15 +5498,15 @@
         {
           "date": "2027-04-27",
           "display_date": "2027-04-30",
-          "buildable": 8392,
-          "buildable_strict": 8392,
-          "cumulative_demand": 1104,
+          "buildable": 8388,
+          "buildable_strict": 8388,
+          "cumulative_demand": 1100,
           "net_available": 7288,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 8392,
+              "supportable_fg_units": 8388,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5520,15 +5520,15 @@
         {
           "date": "2027-05-01",
           "display_date": "2027-05-04",
-          "buildable": 8392,
-          "buildable_strict": 8392,
-          "cumulative_demand": 1114,
+          "buildable": 8388,
+          "buildable_strict": 8388,
+          "cumulative_demand": 1110,
           "net_available": 7278,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 8392,
+              "supportable_fg_units": 8388,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5542,15 +5542,15 @@
         {
           "date": "2027-05-03",
           "display_date": "2027-05-06",
-          "buildable": 8392,
-          "buildable_strict": 8392,
-          "cumulative_demand": 1119,
+          "buildable": 8388,
+          "buildable_strict": 8388,
+          "cumulative_demand": 1115,
           "net_available": 7273,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 8392,
+              "supportable_fg_units": 8388,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5564,15 +5564,15 @@
         {
           "date": "2027-06-11",
           "display_date": "2027-06-14",
-          "buildable": 8392,
-          "buildable_strict": 8392,
-          "cumulative_demand": 1139,
+          "buildable": 8388,
+          "buildable_strict": 8388,
+          "cumulative_demand": 1135,
           "net_available": 7253,
           "limiting_components": [
             {
               "item_id": "6743",
               "item_name": "0CAK06N0.BS",
-              "supportable_fg_units": 8392,
+              "supportable_fg_units": 8388,
               "next_po_date": "2027-03-15",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -5584,14 +5584,14 @@
           "atp": 7253
         }
       ],
-      "avg_eur_per_unit": 5.6229,
+      "avg_eur_per_unit": 5.6252,
       "avg_usd_per_unit": 11.1216,
       "price": {
         "eur": {
-          "realised": 5.6229,
-          "realised_qty": 3165.0,
-          "book": 5.4512,
-          "book_qty": 1137.0,
+          "realised": 5.6252,
+          "realised_qty": 3169.0,
+          "book": 5.444,
+          "book_qty": 1133.0,
           "used": "REAL"
         },
         "usd": {
@@ -5602,7 +5602,7 @@
           "used": "REAL"
         }
       },
-      "available_today_dtc": 1302,
+      "available_today_dtc": 1298,
       "overridden": false
     },
     {
@@ -5696,14 +5696,14 @@
           "atp": 268
         }
       ],
-      "avg_eur_per_unit": 5.6229,
+      "avg_eur_per_unit": 5.6252,
       "avg_usd_per_unit": 11.1216,
       "price": {
         "eur": {
-          "realised": 5.6229,
-          "realised_qty": 3165.0,
-          "book": 5.4512,
-          "book_qty": 1137.0,
+          "realised": 5.6252,
+          "realised_qty": 3169.0,
+          "book": 5.444,
+          "book_qty": 1133.0,
           "used": "REAL"
         },
         "usd": {
@@ -6168,12 +6168,12 @@
           "atp": 6936
         }
       ],
-      "avg_eur_per_unit": 5.907,
+      "avg_eur_per_unit": 5.9193,
       "avg_usd_per_unit": 9.8605,
       "price": {
         "eur": {
-          "realised": 5.907,
-          "realised_qty": 3000.0,
+          "realised": 5.9193,
+          "realised_qty": 2999.0,
           "book": 5.5927,
           "book_qty": 747.0,
           "used": "REAL"
@@ -6260,12 +6260,12 @@
           "atp": 262
         }
       ],
-      "avg_eur_per_unit": 5.907,
+      "avg_eur_per_unit": 5.9193,
       "avg_usd_per_unit": 9.8605,
       "price": {
         "eur": {
-          "realised": 5.907,
-          "realised_qty": 3000.0,
+          "realised": 5.9193,
+          "realised_qty": 2999.0,
           "book": 5.5927,
           "book_qty": 747.0,
           "used": "REAL"
@@ -11485,7 +11485,7 @@
         }
       ],
       "avg_eur_per_unit": 12.8641,
-      "avg_usd_per_unit": 22.6729,
+      "avg_usd_per_unit": 23.0264,
       "price": {
         "eur": {
           "realised": 12.8641,
@@ -11495,7 +11495,7 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 22.6729,
+          "realised": 23.0264,
           "realised_qty": 28.0,
           "book": 19.79,
           "book_qty": 10.0,
@@ -11577,7 +11577,7 @@
         }
       ],
       "avg_eur_per_unit": 12.8641,
-      "avg_usd_per_unit": 22.6729,
+      "avg_usd_per_unit": 23.0264,
       "price": {
         "eur": {
           "realised": 12.8641,
@@ -11587,7 +11587,7 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 22.6729,
+          "realised": 23.0264,
           "realised_qty": 28.0,
           "book": 19.79,
           "book_qty": 10.0,
@@ -17119,13 +17119,13 @@
       "embargoed": false,
       "embargo_date": null,
       "status": "in_stock",
-      "available_today": 332,
-      "total_open_demand": 352,
-      "committable": 1240,
+      "available_today": 331,
+      "total_open_demand": 353,
+      "committable": 1239,
       "max_buildable_today": 398,
       "max_buildable_horizon": 1592,
       "next_available_date": "2027-01-02",
-      "next_available_qty": 587,
+      "next_available_qty": 586,
       "first_shortfall_date": null,
       "limiting_components": [
         {
@@ -17205,7 +17205,7 @@
               "source": "PO"
             }
           ],
-          "atp": 332
+          "atp": 331
         },
         {
           "date": "2026-12-24",
@@ -17249,15 +17249,15 @@
               "source": "PO"
             }
           ],
-          "atp": 332
+          "atp": 331
         },
         {
           "date": "2026-12-25",
           "display_date": "2026-12-28",
           "buildable": 398,
           "buildable_strict": 398,
-          "cumulative_demand": 63,
-          "net_available": 335,
+          "cumulative_demand": 64,
+          "net_available": 334,
           "limiting_components": [
             {
               "item_id": "7504",
@@ -17293,15 +17293,15 @@
               "source": "PO"
             }
           ],
-          "atp": 332
+          "atp": 331
         },
         {
           "date": "2026-12-27",
           "display_date": "2026-12-30",
           "buildable": 398,
           "buildable_strict": 398,
-          "cumulative_demand": 66,
-          "net_available": 332,
+          "cumulative_demand": 67,
+          "net_available": 331,
           "limiting_components": [
             {
               "item_id": "7504",
@@ -17337,15 +17337,15 @@
               "source": "PO"
             }
           ],
-          "atp": 332
+          "atp": 331
         },
         {
           "date": "2026-12-30",
           "display_date": "2027-01-02",
           "buildable": 659,
           "buildable_strict": 659,
-          "cumulative_demand": 66,
-          "net_available": 593,
+          "cumulative_demand": 67,
+          "net_available": 592,
           "limiting_components": [
             {
               "item_id": "7504",
@@ -17381,15 +17381,15 @@
               "source": "PO"
             }
           ],
-          "atp": 587
+          "atp": 586
         },
         {
           "date": "2026-12-31",
           "display_date": "2027-01-03",
           "buildable": 659,
           "buildable_strict": 659,
-          "cumulative_demand": 69,
-          "net_available": 590,
+          "cumulative_demand": 70,
+          "net_available": 589,
           "limiting_components": [
             {
               "item_id": "7504",
@@ -17425,15 +17425,15 @@
               "source": "PO"
             }
           ],
-          "atp": 587
+          "atp": 586
         },
         {
           "date": "2027-01-17",
           "display_date": "2027-01-20",
           "buildable": 659,
           "buildable_strict": 659,
-          "cumulative_demand": 72,
-          "net_available": 587,
+          "cumulative_demand": 73,
+          "net_available": 586,
           "limiting_components": [
             {
               "item_id": "7504",
@@ -17469,15 +17469,15 @@
               "source": "PO"
             }
           ],
-          "atp": 587
+          "atp": 586
         },
         {
           "date": "2027-01-22",
           "display_date": "2027-01-25",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 72,
-          "net_available": 941,
+          "cumulative_demand": 73,
+          "net_available": 940,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17513,15 +17513,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-01-25",
           "display_date": "2027-01-28",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 74,
-          "net_available": 939,
+          "cumulative_demand": 75,
+          "net_available": 938,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17557,15 +17557,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 82,
-          "net_available": 931,
+          "cumulative_demand": 83,
+          "net_available": 930,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17601,15 +17601,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-02-28",
           "display_date": "2027-03-03",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 84,
-          "net_available": 929,
+          "cumulative_demand": 85,
+          "net_available": 928,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17645,15 +17645,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 120,
-          "net_available": 893,
+          "cumulative_demand": 121,
+          "net_available": 892,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17689,15 +17689,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 121,
-          "net_available": 892,
+          "cumulative_demand": 122,
+          "net_available": 891,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17733,15 +17733,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-03-07",
           "display_date": "2027-03-10",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 138,
-          "net_available": 875,
+          "cumulative_demand": 139,
+          "net_available": 874,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17777,15 +17777,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 146,
-          "net_available": 867,
+          "cumulative_demand": 147,
+          "net_available": 866,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17821,15 +17821,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-03-15",
           "display_date": "2027-03-18",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 155,
-          "net_available": 858,
+          "cumulative_demand": 156,
+          "net_available": 857,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17865,15 +17865,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-04-09",
           "display_date": "2027-04-12",
           "buildable": 1013,
           "buildable_strict": 1013,
-          "cumulative_demand": 157,
-          "net_available": 856,
+          "cumulative_demand": 158,
+          "net_available": 855,
           "limiting_components": [
             {
               "item_id": "563",
@@ -17909,15 +17909,15 @@
               "source": "PO"
             }
           ],
-          "atp": 856
+          "atp": 855
         },
         {
           "date": "2027-04-12",
           "display_date": "2027-04-15",
           "buildable": 1397,
           "buildable_strict": 1322,
-          "cumulative_demand": 157,
-          "net_available": 1240,
+          "cumulative_demand": 158,
+          "net_available": 1239,
           "limiting_components": [
             {
               "item_id": "468",
@@ -17953,15 +17953,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1240
+          "atp": 1239
         },
         {
           "date": "2027-04-26",
           "display_date": "2027-04-29",
           "buildable": 1408,
           "buildable_strict": 1322,
-          "cumulative_demand": 168,
-          "net_available": 1240,
+          "cumulative_demand": 169,
+          "net_available": 1239,
           "limiting_components": [
             {
               "item_id": "468",
@@ -17997,15 +17997,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1240
+          "atp": 1239
         },
         {
           "date": "2027-04-27",
           "display_date": "2027-04-30",
           "buildable": 1438,
           "buildable_strict": 1322,
-          "cumulative_demand": 198,
-          "net_available": 1240,
+          "cumulative_demand": 199,
+          "net_available": 1239,
           "limiting_components": [
             {
               "item_id": "468",
@@ -18041,15 +18041,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1240
+          "atp": 1239
         },
         {
           "date": "2027-05-07",
           "display_date": "2027-05-10",
           "buildable": 1439,
           "buildable_strict": 1322,
-          "cumulative_demand": 199,
-          "net_available": 1240,
+          "cumulative_demand": 200,
+          "net_available": 1239,
           "limiting_components": [
             {
               "item_id": "468",
@@ -18085,15 +18085,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1240
+          "atp": 1239
         },
         {
           "date": "2027-05-15",
           "display_date": "2027-05-18",
           "buildable": 1519,
           "buildable_strict": 1322,
-          "cumulative_demand": 279,
-          "net_available": 1240,
+          "cumulative_demand": 280,
+          "net_available": 1239,
           "limiting_components": [
             {
               "item_id": "468",
@@ -18129,15 +18129,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1240
+          "atp": 1239
         },
         {
           "date": "2027-05-17",
           "display_date": "2027-05-20",
           "buildable": 1522,
           "buildable_strict": 1322,
-          "cumulative_demand": 282,
-          "net_available": 1240,
+          "cumulative_demand": 283,
+          "net_available": 1239,
           "limiting_components": [
             {
               "item_id": "468",
@@ -18173,15 +18173,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1240
+          "atp": 1239
         },
         {
           "date": "2027-06-14",
           "display_date": "2027-06-17",
           "buildable": 1592,
           "buildable_strict": 1322,
-          "cumulative_demand": 352,
-          "net_available": 1240,
+          "cumulative_demand": 353,
+          "net_available": 1239,
           "limiting_components": [
             {
               "item_id": "468",
@@ -18217,7 +18217,7 @@
               "source": "PO"
             }
           ],
-          "atp": 1240
+          "atp": 1239
         }
       ],
       "avg_eur_per_unit": 38.2426,
@@ -18226,8 +18226,8 @@
         "eur": {
           "realised": 38.2426,
           "realised_qty": 1274.0,
-          "book": 36.4157,
-          "book_qty": 352.0,
+          "book": 36.5562,
+          "book_qty": 353.0,
           "used": "REAL"
         },
         "usd": {
@@ -18238,7 +18238,7 @@
           "used": "REAL"
         }
       },
-      "available_today_dtc": 396,
+      "available_today_dtc": 395,
       "overridden": false
     },
     {
@@ -18418,8 +18418,8 @@
         "eur": {
           "realised": 38.2426,
           "realised_qty": 1274.0,
-          "book": 36.4157,
-          "book_qty": 352.0,
+          "book": 36.5562,
+          "book_qty": 353.0,
           "used": "REAL"
         },
         "usd": {
@@ -22086,12 +22086,12 @@
           "atp": 704
         }
       ],
-      "avg_eur_per_unit": 45.5945,
+      "avg_eur_per_unit": 45.5878,
       "avg_usd_per_unit": 65.8724,
       "price": {
         "eur": {
-          "realised": 45.5945,
-          "realised_qty": 585.0,
+          "realised": 45.5878,
+          "realised_qty": 589.0,
           "book": 42.1947,
           "book_qty": 204.0,
           "used": "REAL"
@@ -22418,12 +22418,12 @@
           "atp": 81
         }
       ],
-      "avg_eur_per_unit": 45.5945,
+      "avg_eur_per_unit": 45.5878,
       "avg_usd_per_unit": 65.8724,
       "price": {
         "eur": {
-          "realised": 45.5945,
-          "realised_qty": 585.0,
+          "realised": 45.5878,
+          "realised_qty": 589.0,
           "book": 42.1947,
           "book_qty": 204.0,
           "used": "REAL"
@@ -23644,8 +23644,8 @@
         "eur": {
           "realised": 44.2833,
           "realised_qty": 458.0,
-          "book": 41.0618,
-          "book_qty": 187.0,
+          "book": 40.959,
+          "book_qty": 193.0,
           "used": "REAL"
         },
         "usd": {
@@ -24053,8 +24053,8 @@
         "eur": {
           "realised": 44.2833,
           "realised_qty": 458.0,
-          "book": 41.0618,
-          "book_qty": 187.0,
+          "book": 40.959,
+          "book_qty": 193.0,
           "used": "REAL"
         },
         "usd": {
@@ -33795,12 +33795,12 @@
           "atp": 267
         }
       ],
-      "avg_eur_per_unit": 83.3047,
+      "avg_eur_per_unit": 83.9736,
       "avg_usd_per_unit": 205.3333,
       "price": {
         "eur": {
-          "realised": 83.3047,
-          "realised_qty": 670.0,
+          "realised": 83.9736,
+          "realised_qty": 651.0,
           "book": 76.4245,
           "book_qty": 302.0,
           "used": "REAL"
@@ -34131,12 +34131,12 @@
           "atp": 83
         }
       ],
-      "avg_eur_per_unit": 83.3047,
+      "avg_eur_per_unit": 83.9736,
       "avg_usd_per_unit": 205.3333,
       "price": {
         "eur": {
-          "realised": 83.3047,
-          "realised_qty": 670.0,
+          "realised": 83.9736,
+          "realised_qty": 651.0,
           "book": 76.4245,
           "book_qty": 302.0,
           "used": "REAL"
@@ -52893,13 +52893,13 @@
       "embargoed": false,
       "embargo_date": null,
       "status": "in_stock",
-      "available_today": 101,
-      "total_open_demand": 228,
-      "committable": 444,
+      "available_today": 93,
+      "total_open_demand": 236,
+      "committable": 436,
       "max_buildable_today": 275,
       "max_buildable_horizon": 672,
       "next_available_date": "2027-01-02",
-      "next_available_qty": 193,
+      "next_available_qty": 185,
       "first_shortfall_date": null,
       "limiting_components": [
         {
@@ -52942,8 +52942,8 @@
           "display_date": "2026-12-23",
           "buildable": 275,
           "buildable_strict": 275,
-          "cumulative_demand": 172,
-          "net_available": 103,
+          "cumulative_demand": 180,
+          "net_available": 95,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -52979,15 +52979,15 @@
               "source": "PO"
             }
           ],
-          "atp": 101
+          "atp": 93
         },
         {
           "date": "2026-12-27",
           "display_date": "2026-12-30",
           "buildable": 275,
           "buildable_strict": 275,
-          "cumulative_demand": 174,
-          "net_available": 101,
+          "cumulative_demand": 182,
+          "net_available": 93,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -53023,15 +53023,15 @@
               "source": "PO"
             }
           ],
-          "atp": 101
+          "atp": 93
         },
         {
           "date": "2026-12-30",
           "display_date": "2027-01-02",
           "buildable": 369,
           "buildable_strict": 369,
-          "cumulative_demand": 176,
-          "net_available": 193,
+          "cumulative_demand": 184,
+          "net_available": 185,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -53067,15 +53067,15 @@
               "source": "PO"
             }
           ],
-          "atp": 193
+          "atp": 185
         },
         {
           "date": "2027-01-22",
           "display_date": "2027-01-25",
           "buildable": 423,
           "buildable_strict": 423,
-          "cumulative_demand": 176,
-          "net_available": 247,
+          "cumulative_demand": 184,
+          "net_available": 239,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53111,15 +53111,15 @@
               "source": "PO"
             }
           ],
-          "atp": 244
+          "atp": 236
         },
         {
           "date": "2027-01-25",
           "display_date": "2027-01-28",
           "buildable": 423,
           "buildable_strict": 423,
-          "cumulative_demand": 178,
-          "net_available": 245,
+          "cumulative_demand": 186,
+          "net_available": 237,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53155,15 +53155,15 @@
               "source": "PO"
             }
           ],
-          "atp": 244
+          "atp": 236
         },
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
           "buildable": 423,
           "buildable_strict": 423,
-          "cumulative_demand": 179,
-          "net_available": 244,
+          "cumulative_demand": 187,
+          "net_available": 236,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53199,15 +53199,15 @@
               "source": "PO"
             }
           ],
-          "atp": 244
+          "atp": 236
         },
         {
           "date": "2027-02-24",
           "display_date": "2027-02-27",
           "buildable": 550,
           "buildable_strict": 550,
-          "cumulative_demand": 179,
-          "net_available": 371,
+          "cumulative_demand": 187,
+          "net_available": 363,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -53243,15 +53243,15 @@
               "source": "PO"
             }
           ],
-          "atp": 371
+          "atp": 363
         },
         {
           "date": "2027-02-26",
           "display_date": "2027-03-01",
           "buildable": 625,
           "buildable_strict": 625,
-          "cumulative_demand": 179,
-          "net_available": 446,
+          "cumulative_demand": 187,
+          "net_available": 438,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53287,15 +53287,15 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 625,
           "buildable_strict": 625,
-          "cumulative_demand": 181,
-          "net_available": 444,
+          "cumulative_demand": 189,
+          "net_available": 436,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53331,15 +53331,15 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         },
         {
           "date": "2027-03-07",
           "display_date": "2027-03-10",
           "buildable": 627,
           "buildable_strict": 625,
-          "cumulative_demand": 183,
-          "net_available": 444,
+          "cumulative_demand": 191,
+          "net_available": 436,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53375,15 +53375,15 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         },
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
           "buildable": 633,
           "buildable_strict": 625,
-          "cumulative_demand": 189,
-          "net_available": 444,
+          "cumulative_demand": 197,
+          "net_available": 436,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53419,15 +53419,15 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         },
         {
           "date": "2027-03-15",
           "display_date": "2027-03-18",
           "buildable": 636,
           "buildable_strict": 625,
-          "cumulative_demand": 192,
-          "net_available": 444,
+          "cumulative_demand": 200,
+          "net_available": 436,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53463,15 +53463,15 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         },
         {
           "date": "2027-04-01",
           "display_date": "2027-04-04",
           "buildable": 638,
           "buildable_strict": 625,
-          "cumulative_demand": 194,
-          "net_available": 444,
+          "cumulative_demand": 202,
+          "net_available": 436,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53507,15 +53507,15 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         },
         {
           "date": "2027-04-13",
           "display_date": "2027-04-16",
           "buildable": 653,
           "buildable_strict": 625,
-          "cumulative_demand": 209,
-          "net_available": 444,
+          "cumulative_demand": 217,
+          "net_available": 436,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53551,15 +53551,15 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         },
         {
           "date": "2027-04-27",
           "display_date": "2027-04-30",
           "buildable": 669,
           "buildable_strict": 625,
-          "cumulative_demand": 225,
-          "net_available": 444,
+          "cumulative_demand": 233,
+          "net_available": 436,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53595,15 +53595,15 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         },
         {
           "date": "2027-05-03",
           "display_date": "2027-05-06",
           "buildable": 670,
           "buildable_strict": 625,
-          "cumulative_demand": 226,
-          "net_available": 444,
+          "cumulative_demand": 234,
+          "net_available": 436,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53639,15 +53639,15 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         },
         {
           "date": "2027-05-17",
           "display_date": "2027-05-20",
           "buildable": 672,
           "buildable_strict": 625,
-          "cumulative_demand": 228,
-          "net_available": 444,
+          "cumulative_demand": 236,
+          "net_available": 436,
           "limiting_components": [
             {
               "item_id": "7518",
@@ -53683,7 +53683,7 @@
               "source": "PO"
             }
           ],
-          "atp": 444
+          "atp": 436
         }
       ],
       "avg_eur_per_unit": 63.3401,
@@ -53692,8 +53692,8 @@
         "eur": {
           "realised": 63.3401,
           "realised_qty": 116.0,
-          "book": 51.757,
-          "book_qty": 200.0,
+          "book": 51.1271,
+          "book_qty": 208.0,
           "used": "REAL"
         },
         "usd": {
@@ -53990,8 +53990,8 @@
         "eur": {
           "realised": 63.3401,
           "realised_qty": 116.0,
-          "book": 51.757,
-          "book_qty": 200.0,
+          "book": 51.1271,
+          "book_qty": 208.0,
           "used": "REAL"
         },
         "usd": {
@@ -56110,13 +56110,13 @@
       "embargoed": false,
       "embargo_date": null,
       "status": "in_stock",
-      "available_today": 31,
-      "total_open_demand": 90,
-      "committable": 202,
+      "available_today": 27,
+      "total_open_demand": 94,
+      "committable": 198,
       "max_buildable_today": 105,
       "max_buildable_horizon": 292,
       "next_available_date": "2027-01-02",
-      "next_available_qty": 66,
+      "next_available_qty": 62,
       "first_shortfall_date": null,
       "limiting_components": [
         {
@@ -56159,8 +56159,8 @@
           "display_date": "2026-12-23",
           "buildable": 105,
           "buildable_strict": 105,
-          "cumulative_demand": 65,
-          "net_available": 40,
+          "cumulative_demand": 69,
+          "net_available": 36,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56196,15 +56196,15 @@
               "source": "PO"
             }
           ],
-          "atp": 31
+          "atp": 27
         },
         {
           "date": "2026-12-24",
           "display_date": "2026-12-27",
           "buildable": 105,
           "buildable_strict": 105,
-          "cumulative_demand": 73,
-          "net_available": 32,
+          "cumulative_demand": 77,
+          "net_available": 28,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56240,15 +56240,15 @@
               "source": "PO"
             }
           ],
-          "atp": 31
+          "atp": 27
         },
         {
           "date": "2026-12-27",
           "display_date": "2026-12-30",
           "buildable": 105,
           "buildable_strict": 105,
-          "cumulative_demand": 74,
-          "net_available": 31,
+          "cumulative_demand": 78,
+          "net_available": 27,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56284,15 +56284,15 @@
               "source": "PO"
             }
           ],
-          "atp": 31
+          "atp": 27
         },
         {
           "date": "2026-12-30",
           "display_date": "2027-01-02",
           "buildable": 140,
           "buildable_strict": 140,
-          "cumulative_demand": 74,
-          "net_available": 66,
+          "cumulative_demand": 78,
+          "net_available": 62,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56328,15 +56328,15 @@
               "source": "PO"
             }
           ],
-          "atp": 66
+          "atp": 62
         },
         {
           "date": "2027-01-22",
           "display_date": "2027-01-25",
           "buildable": 209,
           "buildable_strict": 209,
-          "cumulative_demand": 74,
-          "net_available": 135,
+          "cumulative_demand": 78,
+          "net_available": 131,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56372,15 +56372,15 @@
               "source": "PO"
             }
           ],
-          "atp": 134
+          "atp": 130
         },
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
           "buildable": 209,
           "buildable_strict": 209,
-          "cumulative_demand": 75,
-          "net_available": 134,
+          "cumulative_demand": 79,
+          "net_available": 130,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56416,15 +56416,15 @@
               "source": "PO"
             }
           ],
-          "atp": 134
+          "atp": 130
         },
         {
           "date": "2027-02-26",
           "display_date": "2027-03-01",
           "buildable": 279,
           "buildable_strict": 279,
-          "cumulative_demand": 75,
-          "net_available": 204,
+          "cumulative_demand": 79,
+          "net_available": 200,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56460,15 +56460,15 @@
               "source": "PO"
             }
           ],
-          "atp": 202
+          "atp": 198
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 279,
           "buildable_strict": 279,
-          "cumulative_demand": 77,
-          "net_available": 202,
+          "cumulative_demand": 81,
+          "net_available": 198,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56504,15 +56504,15 @@
               "source": "PO"
             }
           ],
-          "atp": 202
+          "atp": 198
         },
         {
           "date": "2027-03-07",
           "display_date": "2027-03-10",
           "buildable": 281,
           "buildable_strict": 279,
-          "cumulative_demand": 79,
-          "net_available": 202,
+          "cumulative_demand": 83,
+          "net_available": 198,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56548,15 +56548,15 @@
               "source": "PO"
             }
           ],
-          "atp": 202
+          "atp": 198
         },
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
           "buildable": 283,
           "buildable_strict": 279,
-          "cumulative_demand": 81,
-          "net_available": 202,
+          "cumulative_demand": 85,
+          "net_available": 198,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56592,15 +56592,15 @@
               "source": "PO"
             }
           ],
-          "atp": 202
+          "atp": 198
         },
         {
           "date": "2027-04-13",
           "display_date": "2027-04-16",
           "buildable": 289,
           "buildable_strict": 279,
-          "cumulative_demand": 87,
-          "net_available": 202,
+          "cumulative_demand": 91,
+          "net_available": 198,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56636,15 +56636,15 @@
               "source": "PO"
             }
           ],
-          "atp": 202
+          "atp": 198
         },
         {
           "date": "2027-04-26",
           "display_date": "2027-04-29",
           "buildable": 292,
           "buildable_strict": 279,
-          "cumulative_demand": 90,
-          "net_available": 202,
+          "cumulative_demand": 94,
+          "net_available": 198,
           "limiting_components": [
             {
               "item_id": "7525",
@@ -56680,7 +56680,7 @@
               "source": "PO"
             }
           ],
-          "atp": 202
+          "atp": 198
         }
       ],
       "avg_eur_per_unit": 52.1769,
@@ -56689,8 +56689,8 @@
         "eur": {
           "realised": 52.1769,
           "realised_qty": 75.0,
-          "book": 56.2127,
-          "book_qty": 44.0,
+          "book": 54.4767,
+          "book_qty": 48.0,
           "used": "REAL"
         },
         "usd": null
@@ -56802,8 +56802,8 @@
         "eur": {
           "realised": 52.1769,
           "realised_qty": 75.0,
-          "book": 56.2127,
-          "book_qty": 44.0,
+          "book": 54.4767,
+          "book_qty": 48.0,
           "used": "REAL"
         },
         "usd": null
@@ -58071,10 +58071,10 @@
       "embargo_date": null,
       "status": "in_stock",
       "available_today": 387,
-      "total_open_demand": 102,
+      "total_open_demand": 101,
       "committable": 557,
-      "max_buildable_today": 418,
-      "max_buildable_horizon": 659,
+      "max_buildable_today": 417,
+      "max_buildable_horizon": 658,
       "next_available_date": "2027-01-02",
       "next_available_qty": 557,
       "first_shortfall_date": null,
@@ -58082,7 +58082,7 @@
         {
           "item_id": "7454",
           "item_name": "0TEGHORM.01",
-          "supportable_fg_units": 418,
+          "supportable_fg_units": 417,
           "next_po_date": "2026-12-30",
           "next_po_original_date": "2026-11-23",
           "next_po_qty": 97.0,
@@ -58093,7 +58093,7 @@
         {
           "item_id": "583",
           "item_name": "0CPGFILT.01N",
-          "supportable_fg_units": 635,
+          "supportable_fg_units": 634,
           "next_po_date": null,
           "next_po_original_date": null,
           "next_po_qty": 0,
@@ -58104,7 +58104,7 @@
         {
           "item_id": "6619",
           "item_name": "0INP30.N",
-          "supportable_fg_units": 639,
+          "supportable_fg_units": 638,
           "next_po_date": null,
           "next_po_original_date": null,
           "next_po_qty": 0,
@@ -58117,15 +58117,15 @@
         {
           "date": "2026-12-23",
           "display_date": "2026-12-23",
-          "buildable": 418,
-          "buildable_strict": 418,
-          "cumulative_demand": 16,
+          "buildable": 417,
+          "buildable_strict": 417,
+          "cumulative_demand": 15,
           "net_available": 402,
           "limiting_components": [
             {
               "item_id": "7454",
               "item_name": "0TEGHORM.01",
-              "supportable_fg_units": 418,
+              "supportable_fg_units": 417,
               "next_po_date": "2026-12-30",
               "next_po_original_date": "2026-11-23",
               "next_po_qty": 97.0,
@@ -58136,7 +58136,7 @@
             {
               "item_id": "583",
               "item_name": "0CPGFILT.01N",
-              "supportable_fg_units": 635,
+              "supportable_fg_units": 634,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58147,7 +58147,7 @@
             {
               "item_id": "6619",
               "item_name": "0INP30.N",
-              "supportable_fg_units": 639,
+              "supportable_fg_units": 638,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58161,15 +58161,15 @@
         {
           "date": "2026-12-24",
           "display_date": "2026-12-27",
-          "buildable": 418,
-          "buildable_strict": 418,
-          "cumulative_demand": 26,
+          "buildable": 417,
+          "buildable_strict": 417,
+          "cumulative_demand": 25,
           "net_available": 392,
           "limiting_components": [
             {
               "item_id": "7454",
               "item_name": "0TEGHORM.01",
-              "supportable_fg_units": 418,
+              "supportable_fg_units": 417,
               "next_po_date": "2026-12-30",
               "next_po_original_date": "2026-11-23",
               "next_po_qty": 97.0,
@@ -58180,7 +58180,7 @@
             {
               "item_id": "583",
               "item_name": "0CPGFILT.01N",
-              "supportable_fg_units": 635,
+              "supportable_fg_units": 634,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58191,7 +58191,7 @@
             {
               "item_id": "6619",
               "item_name": "0INP30.N",
-              "supportable_fg_units": 639,
+              "supportable_fg_units": 638,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58205,15 +58205,15 @@
         {
           "date": "2026-12-27",
           "display_date": "2026-12-30",
-          "buildable": 418,
-          "buildable_strict": 418,
-          "cumulative_demand": 31,
+          "buildable": 417,
+          "buildable_strict": 417,
+          "cumulative_demand": 30,
           "net_available": 387,
           "limiting_components": [
             {
               "item_id": "7454",
               "item_name": "0TEGHORM.01",
-              "supportable_fg_units": 418,
+              "supportable_fg_units": 417,
               "next_po_date": "2026-12-30",
               "next_po_original_date": "2026-11-23",
               "next_po_qty": 97.0,
@@ -58224,7 +58224,7 @@
             {
               "item_id": "583",
               "item_name": "0CPGFILT.01N",
-              "supportable_fg_units": 635,
+              "supportable_fg_units": 634,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58235,7 +58235,7 @@
             {
               "item_id": "6619",
               "item_name": "0INP30.N",
-              "supportable_fg_units": 639,
+              "supportable_fg_units": 638,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58249,15 +58249,15 @@
         {
           "date": "2026-12-30",
           "display_date": "2027-01-02",
-          "buildable": 635,
-          "buildable_strict": 635,
-          "cumulative_demand": 31,
+          "buildable": 634,
+          "buildable_strict": 634,
+          "cumulative_demand": 30,
           "net_available": 604,
           "limiting_components": [
             {
               "item_id": "583",
               "item_name": "0CPGFILT.01N",
-              "supportable_fg_units": 635,
+              "supportable_fg_units": 634,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58268,7 +58268,7 @@
             {
               "item_id": "6619",
               "item_name": "0INP30.N",
-              "supportable_fg_units": 639,
+              "supportable_fg_units": 638,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58279,7 +58279,7 @@
             {
               "item_id": "7454",
               "item_name": "0TEGHORM.01",
-              "supportable_fg_units": 715,
+              "supportable_fg_units": 714,
               "next_po_date": "2026-12-30",
               "next_po_original_date": "2026-11-23",
               "next_po_qty": 97.0,
@@ -58293,15 +58293,15 @@
         {
           "date": "2026-12-31",
           "display_date": "2027-01-03",
-          "buildable": 635,
-          "buildable_strict": 635,
-          "cumulative_demand": 78,
+          "buildable": 634,
+          "buildable_strict": 634,
+          "cumulative_demand": 77,
           "net_available": 557,
           "limiting_components": [
             {
               "item_id": "583",
               "item_name": "0CPGFILT.01N",
-              "supportable_fg_units": 635,
+              "supportable_fg_units": 634,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58312,7 +58312,7 @@
             {
               "item_id": "6619",
               "item_name": "0INP30.N",
-              "supportable_fg_units": 639,
+              "supportable_fg_units": 638,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58323,7 +58323,7 @@
             {
               "item_id": "7454",
               "item_name": "0TEGHORM.01",
-              "supportable_fg_units": 715,
+              "supportable_fg_units": 714,
               "next_po_date": "2026-12-30",
               "next_po_original_date": "2026-11-23",
               "next_po_qty": 97.0,
@@ -58337,8 +58337,52 @@
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
+          "buildable": 645,
+          "buildable_strict": 634,
+          "cumulative_demand": 88,
+          "net_available": 557,
+          "limiting_components": [
+            {
+              "item_id": "583",
+              "item_name": "0CPGFILT.01N",
+              "supportable_fg_units": 645,
+              "next_po_date": null,
+              "next_po_original_date": null,
+              "next_po_qty": 0,
+              "overdue": false,
+              "po_number": null,
+              "source": "PO"
+            },
+            {
+              "item_id": "6619",
+              "item_name": "0INP30.N",
+              "supportable_fg_units": 649,
+              "next_po_date": null,
+              "next_po_original_date": null,
+              "next_po_qty": 0,
+              "overdue": false,
+              "po_number": null,
+              "source": "PO"
+            },
+            {
+              "item_id": "7454",
+              "item_name": "0TEGHORM.01",
+              "supportable_fg_units": 725,
+              "next_po_date": "2026-12-30",
+              "next_po_original_date": "2026-11-23",
+              "next_po_qty": 97.0,
+              "overdue": true,
+              "po_number": "PO-IT-2600296",
+              "source": "PO"
+            }
+          ],
+          "atp": 557
+        },
+        {
+          "date": "2027-03-05",
+          "display_date": "2027-03-08",
           "buildable": 646,
-          "buildable_strict": 635,
+          "buildable_strict": 634,
           "cumulative_demand": 89,
           "net_available": 557,
           "limiting_components": [
@@ -58379,10 +58423,10 @@
           "atp": 557
         },
         {
-          "date": "2027-03-05",
-          "display_date": "2027-03-08",
+          "date": "2027-03-07",
+          "display_date": "2027-03-10",
           "buildable": 647,
-          "buildable_strict": 635,
+          "buildable_strict": 634,
           "cumulative_demand": 90,
           "net_available": 557,
           "limiting_components": [
@@ -58423,17 +58467,17 @@
           "atp": 557
         },
         {
-          "date": "2027-03-07",
-          "display_date": "2027-03-10",
-          "buildable": 648,
-          "buildable_strict": 635,
-          "cumulative_demand": 91,
+          "date": "2027-03-15",
+          "display_date": "2027-03-18",
+          "buildable": 651,
+          "buildable_strict": 634,
+          "cumulative_demand": 94,
           "net_available": 557,
           "limiting_components": [
             {
               "item_id": "583",
               "item_name": "0CPGFILT.01N",
-              "supportable_fg_units": 648,
+              "supportable_fg_units": 651,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58444,7 +58488,7 @@
             {
               "item_id": "6619",
               "item_name": "0INP30.N",
-              "supportable_fg_units": 652,
+              "supportable_fg_units": 655,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58455,7 +58499,7 @@
             {
               "item_id": "7454",
               "item_name": "0TEGHORM.01",
-              "supportable_fg_units": 728,
+              "supportable_fg_units": 731,
               "next_po_date": "2026-12-30",
               "next_po_original_date": "2026-11-23",
               "next_po_qty": 97.0,
@@ -58467,10 +58511,10 @@
           "atp": 557
         },
         {
-          "date": "2027-03-15",
-          "display_date": "2027-03-18",
+          "date": "2027-04-01",
+          "display_date": "2027-04-04",
           "buildable": 652,
-          "buildable_strict": 635,
+          "buildable_strict": 634,
           "cumulative_demand": 95,
           "net_available": 557,
           "limiting_components": [
@@ -58511,61 +58555,17 @@
           "atp": 557
         },
         {
-          "date": "2027-04-01",
-          "display_date": "2027-04-04",
-          "buildable": 653,
-          "buildable_strict": 635,
-          "cumulative_demand": 96,
-          "net_available": 557,
-          "limiting_components": [
-            {
-              "item_id": "583",
-              "item_name": "0CPGFILT.01N",
-              "supportable_fg_units": 653,
-              "next_po_date": null,
-              "next_po_original_date": null,
-              "next_po_qty": 0,
-              "overdue": false,
-              "po_number": null,
-              "source": "PO"
-            },
-            {
-              "item_id": "6619",
-              "item_name": "0INP30.N",
-              "supportable_fg_units": 657,
-              "next_po_date": null,
-              "next_po_original_date": null,
-              "next_po_qty": 0,
-              "overdue": false,
-              "po_number": null,
-              "source": "PO"
-            },
-            {
-              "item_id": "7454",
-              "item_name": "0TEGHORM.01",
-              "supportable_fg_units": 733,
-              "next_po_date": "2026-12-30",
-              "next_po_original_date": "2026-11-23",
-              "next_po_qty": 97.0,
-              "overdue": true,
-              "po_number": "PO-IT-2600296",
-              "source": "PO"
-            }
-          ],
-          "atp": 557
-        },
-        {
           "date": "2027-04-09",
           "display_date": "2027-04-12",
-          "buildable": 655,
-          "buildable_strict": 635,
-          "cumulative_demand": 98,
+          "buildable": 654,
+          "buildable_strict": 634,
+          "cumulative_demand": 97,
           "net_available": 557,
           "limiting_components": [
             {
               "item_id": "583",
               "item_name": "0CPGFILT.01N",
-              "supportable_fg_units": 655,
+              "supportable_fg_units": 654,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58576,7 +58576,7 @@
             {
               "item_id": "6619",
               "item_name": "0INP30.N",
-              "supportable_fg_units": 659,
+              "supportable_fg_units": 658,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -58587,7 +58587,7 @@
             {
               "item_id": "7454",
               "item_name": "0TEGHORM.01",
-              "supportable_fg_units": 735,
+              "supportable_fg_units": 734,
               "next_po_date": "2026-12-30",
               "next_po_original_date": "2026-11-23",
               "next_po_qty": 97.0,
@@ -58601,8 +58601,52 @@
         {
           "date": "2027-04-10",
           "display_date": "2027-04-13",
+          "buildable": 656,
+          "buildable_strict": 634,
+          "cumulative_demand": 99,
+          "net_available": 557,
+          "limiting_components": [
+            {
+              "item_id": "583",
+              "item_name": "0CPGFILT.01N",
+              "supportable_fg_units": 656,
+              "next_po_date": null,
+              "next_po_original_date": null,
+              "next_po_qty": 0,
+              "overdue": false,
+              "po_number": null,
+              "source": "PO"
+            },
+            {
+              "item_id": "6619",
+              "item_name": "0INP30.N",
+              "supportable_fg_units": 660,
+              "next_po_date": null,
+              "next_po_original_date": null,
+              "next_po_qty": 0,
+              "overdue": false,
+              "po_number": null,
+              "source": "PO"
+            },
+            {
+              "item_id": "7454",
+              "item_name": "0TEGHORM.01",
+              "supportable_fg_units": 736,
+              "next_po_date": "2026-12-30",
+              "next_po_original_date": "2026-11-23",
+              "next_po_qty": 97.0,
+              "overdue": true,
+              "po_number": "PO-IT-2600296",
+              "source": "PO"
+            }
+          ],
+          "atp": 557
+        },
+        {
+          "date": "2027-05-01",
+          "display_date": "2027-05-04",
           "buildable": 657,
-          "buildable_strict": 635,
+          "buildable_strict": 634,
           "cumulative_demand": 100,
           "net_available": 557,
           "limiting_components": [
@@ -58643,10 +58687,10 @@
           "atp": 557
         },
         {
-          "date": "2027-05-01",
-          "display_date": "2027-05-04",
+          "date": "2027-05-07",
+          "display_date": "2027-05-10",
           "buildable": 658,
-          "buildable_strict": 635,
+          "buildable_strict": 634,
           "cumulative_demand": 101,
           "net_available": 557,
           "limiting_components": [
@@ -58685,60 +58729,16 @@
             }
           ],
           "atp": 557
-        },
-        {
-          "date": "2027-05-07",
-          "display_date": "2027-05-10",
-          "buildable": 659,
-          "buildable_strict": 635,
-          "cumulative_demand": 102,
-          "net_available": 557,
-          "limiting_components": [
-            {
-              "item_id": "583",
-              "item_name": "0CPGFILT.01N",
-              "supportable_fg_units": 659,
-              "next_po_date": null,
-              "next_po_original_date": null,
-              "next_po_qty": 0,
-              "overdue": false,
-              "po_number": null,
-              "source": "PO"
-            },
-            {
-              "item_id": "6619",
-              "item_name": "0INP30.N",
-              "supportable_fg_units": 663,
-              "next_po_date": null,
-              "next_po_original_date": null,
-              "next_po_qty": 0,
-              "overdue": false,
-              "po_number": null,
-              "source": "PO"
-            },
-            {
-              "item_id": "7454",
-              "item_name": "0TEGHORM.01",
-              "supportable_fg_units": 739,
-              "next_po_date": "2026-12-30",
-              "next_po_original_date": "2026-11-23",
-              "next_po_qty": 97.0,
-              "overdue": true,
-              "po_number": "PO-IT-2600296",
-              "source": "PO"
-            }
-          ],
-          "atp": 557
         }
       ],
-      "avg_eur_per_unit": 65.2307,
+      "avg_eur_per_unit": 65.269,
       "avg_usd_per_unit": 104.4933,
       "price": {
         "eur": {
-          "realised": 65.2307,
-          "realised_qty": 254.0,
-          "book": 60.6981,
-          "book_qty": 57.0,
+          "realised": 65.269,
+          "realised_qty": 255.0,
+          "book": 60.4429,
+          "book_qty": 56.0,
           "used": "REAL"
         },
         "usd": {
@@ -58749,7 +58749,7 @@
           "used": "REAL"
         }
       },
-      "available_today_dtc": 418,
+      "available_today_dtc": 417,
       "overridden": false
     },
     {
@@ -59257,14 +59257,14 @@
           "atp": 16
         }
       ],
-      "avg_eur_per_unit": 65.2307,
+      "avg_eur_per_unit": 65.269,
       "avg_usd_per_unit": 104.4933,
       "price": {
         "eur": {
-          "realised": 65.2307,
-          "realised_qty": 254.0,
-          "book": 60.6981,
-          "book_qty": 57.0,
+          "realised": 65.269,
+          "realised_qty": 255.0,
+          "book": 60.4429,
+          "book_qty": 56.0,
           "used": "REAL"
         },
         "usd": {
@@ -64854,12 +64854,12 @@
           "atp": 66
         }
       ],
-      "avg_eur_per_unit": 123.8731,
+      "avg_eur_per_unit": 123.979,
       "avg_usd_per_unit": 183.9164,
       "price": {
         "eur": {
-          "realised": 123.8731,
-          "realised_qty": 161.0,
+          "realised": 123.979,
+          "realised_qty": 165.0,
           "book": 117.1613,
           "book_qty": 23.0,
           "used": "REAL"
@@ -65118,12 +65118,12 @@
           "atp": 32
         }
       ],
-      "avg_eur_per_unit": 123.8731,
+      "avg_eur_per_unit": 123.979,
       "avg_usd_per_unit": 183.9164,
       "price": {
         "eur": {
-          "realised": 123.8731,
-          "realised_qty": 161.0,
+          "realised": 123.979,
+          "realised_qty": 165.0,
           "book": 117.1613,
           "book_qty": 23.0,
           "used": "REAL"
@@ -67460,14 +67460,14 @@
           "atp": 6
         }
       ],
-      "avg_eur_per_unit": 220.6683,
+      "avg_eur_per_unit": 213.6323,
       "avg_usd_per_unit": 282.54,
       "price": {
         "eur": {
-          "realised": 220.6683,
-          "realised_qty": 29.0,
-          "book": 187.5223,
-          "book_qty": 40.0,
+          "realised": 213.6323,
+          "realised_qty": 31.0,
+          "book": 187.7051,
+          "book_qty": 39.0,
           "used": "REAL"
         },
         "usd": {
@@ -67644,14 +67644,14 @@
           "atp": 18
         }
       ],
-      "avg_eur_per_unit": 220.6683,
+      "avg_eur_per_unit": 213.6323,
       "avg_usd_per_unit": 282.54,
       "price": {
         "eur": {
-          "realised": 220.6683,
-          "realised_qty": 29.0,
-          "book": 187.5223,
-          "book_qty": 40.0,
+          "realised": 213.6323,
+          "realised_qty": 31.0,
+          "book": 187.7051,
+          "book_qty": 39.0,
           "used": "REAL"
         },
         "usd": {
@@ -75142,12 +75142,12 @@
       "embargo_date": null,
       "status": "in_stock",
       "available_today": 39,
-      "total_open_demand": 9,
-      "committable": 79,
+      "total_open_demand": 5,
+      "committable": 83,
       "max_buildable_today": 39,
       "max_buildable_horizon": 88,
-      "next_available_date": "2027-02-05",
-      "next_available_qty": 47,
+      "next_available_date": "2027-01-14",
+      "next_available_qty": 43,
       "first_shortfall_date": null,
       "limiting_components": [
         {
@@ -75234,8 +75234,8 @@
           "display_date": "2027-01-14",
           "buildable": 47,
           "buildable_strict": 47,
-          "cumulative_demand": 8,
-          "net_available": 39,
+          "cumulative_demand": 4,
+          "net_available": 43,
           "limiting_components": [
             {
               "item_id": "592",
@@ -75271,15 +75271,15 @@
               "source": "PO"
             }
           ],
-          "atp": 39
+          "atp": 43
         },
         {
           "date": "2027-02-02",
           "display_date": "2027-02-05",
           "buildable": 55,
           "buildable_strict": 55,
-          "cumulative_demand": 8,
-          "net_available": 47,
+          "cumulative_demand": 4,
+          "net_available": 51,
           "limiting_components": [
             {
               "item_id": "592",
@@ -75315,15 +75315,15 @@
               "source": "PO"
             }
           ],
-          "atp": 47
+          "atp": 51
         },
         {
           "date": "2027-02-16",
           "display_date": "2027-02-19",
           "buildable": 64,
           "buildable_strict": 64,
-          "cumulative_demand": 8,
-          "net_available": 56,
+          "cumulative_demand": 4,
+          "net_available": 60,
           "limiting_components": [
             {
               "item_id": "592",
@@ -75359,15 +75359,15 @@
               "source": "PO"
             }
           ],
-          "atp": 56
+          "atp": 60
         },
         {
           "date": "2027-02-17",
           "display_date": "2027-02-20",
           "buildable": 80,
           "buildable_strict": 80,
-          "cumulative_demand": 8,
-          "net_available": 72,
+          "cumulative_demand": 4,
+          "net_available": 76,
           "limiting_components": [
             {
               "item_id": "592",
@@ -75403,15 +75403,15 @@
               "source": "PO"
             }
           ],
-          "atp": 71
+          "atp": 75
         },
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
           "buildable": 80,
           "buildable_strict": 80,
-          "cumulative_demand": 9,
-          "net_available": 71,
+          "cumulative_demand": 5,
+          "net_available": 75,
           "limiting_components": [
             {
               "item_id": "592",
@@ -75447,15 +75447,15 @@
               "source": "PO"
             }
           ],
-          "atp": 71
+          "atp": 75
         },
         {
           "date": "2027-04-09",
           "display_date": "2027-04-12",
           "buildable": 88,
           "buildable_strict": 88,
-          "cumulative_demand": 9,
-          "net_available": 79,
+          "cumulative_demand": 5,
+          "net_available": 83,
           "limiting_components": [
             {
               "item_id": "592",
@@ -75491,7 +75491,7 @@
               "source": "PO"
             }
           ],
-          "atp": 79
+          "atp": 83
         }
       ],
       "avg_eur_per_unit": 8.221,
@@ -76255,13 +76255,13 @@
       "embargoed": false,
       "embargo_date": null,
       "status": "in_stock",
-      "available_today": 100,
-      "total_open_demand": 53,
-      "committable": 155,
+      "available_today": 104,
+      "total_open_demand": 49,
+      "committable": 159,
       "max_buildable_today": 138,
       "max_buildable_horizon": 208,
       "next_available_date": "2027-02-27",
-      "next_available_qty": 155,
+      "next_available_qty": 159,
       "first_shortfall_date": null,
       "limiting_components": [
         {
@@ -76341,7 +76341,7 @@
               "source": "PO"
             }
           ],
-          "atp": 100
+          "atp": 104
         },
         {
           "date": "2026-12-24",
@@ -76385,7 +76385,7 @@
               "source": "PO"
             }
           ],
-          "atp": 100
+          "atp": 104
         },
         {
           "date": "2026-12-27",
@@ -76429,7 +76429,7 @@
               "source": "PO"
             }
           ],
-          "atp": 100
+          "atp": 104
         },
         {
           "date": "2026-12-30",
@@ -76473,15 +76473,15 @@
               "source": "PO"
             }
           ],
-          "atp": 100
+          "atp": 104
         },
         {
           "date": "2027-01-11",
           "display_date": "2027-01-14",
           "buildable": 138,
           "buildable_strict": 138,
-          "cumulative_demand": 38,
-          "net_available": 100,
+          "cumulative_demand": 34,
+          "net_available": 104,
           "limiting_components": [
             {
               "item_id": "589",
@@ -76517,15 +76517,15 @@
               "source": "PO"
             }
           ],
-          "atp": 100
+          "atp": 104
         },
         {
           "date": "2027-02-24",
           "display_date": "2027-02-27",
           "buildable": 200,
           "buildable_strict": 200,
-          "cumulative_demand": 38,
-          "net_available": 162,
+          "cumulative_demand": 34,
+          "net_available": 166,
           "limiting_components": [
             {
               "item_id": "589",
@@ -76561,15 +76561,15 @@
               "source": "PO"
             }
           ],
-          "atp": 155
+          "atp": 159
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 200,
           "buildable_strict": 200,
-          "cumulative_demand": 44,
-          "net_available": 156,
+          "cumulative_demand": 40,
+          "net_available": 160,
           "limiting_components": [
             {
               "item_id": "589",
@@ -76605,15 +76605,15 @@
               "source": "PO"
             }
           ],
-          "atp": 155
+          "atp": 159
         },
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
           "buildable": 200,
           "buildable_strict": 200,
-          "cumulative_demand": 45,
-          "net_available": 155,
+          "cumulative_demand": 41,
+          "net_available": 159,
           "limiting_components": [
             {
               "item_id": "589",
@@ -76649,15 +76649,15 @@
               "source": "PO"
             }
           ],
-          "atp": 155
+          "atp": 159
         },
         {
           "date": "2027-04-26",
           "display_date": "2027-04-29",
           "buildable": 202,
           "buildable_strict": 200,
-          "cumulative_demand": 47,
-          "net_available": 155,
+          "cumulative_demand": 43,
+          "net_available": 159,
           "limiting_components": [
             {
               "item_id": "589",
@@ -76693,15 +76693,15 @@
               "source": "PO"
             }
           ],
-          "atp": 155
+          "atp": 159
         },
         {
           "date": "2027-05-01",
           "display_date": "2027-05-04",
           "buildable": 205,
           "buildable_strict": 200,
-          "cumulative_demand": 50,
-          "net_available": 155,
+          "cumulative_demand": 46,
+          "net_available": 159,
           "limiting_components": [
             {
               "item_id": "589",
@@ -76737,15 +76737,15 @@
               "source": "PO"
             }
           ],
-          "atp": 155
+          "atp": 159
         },
         {
           "date": "2027-07-01",
           "display_date": "2027-07-04",
           "buildable": 208,
           "buildable_strict": 200,
-          "cumulative_demand": 53,
-          "net_available": 155,
+          "cumulative_demand": 49,
+          "net_available": 159,
           "limiting_components": [
             {
               "item_id": "589",
@@ -76781,7 +76781,7 @@
               "source": "PO"
             }
           ],
-          "atp": 155
+          "atp": 159
         }
       ],
       "avg_eur_per_unit": 15.0374,
@@ -78608,12 +78608,12 @@
           "atp": 830
         }
       ],
-      "avg_eur_per_unit": 6.8431,
+      "avg_eur_per_unit": 6.8434,
       "avg_usd_per_unit": 11.2894,
       "price": {
         "eur": {
-          "realised": 6.8431,
-          "realised_qty": 833.0,
+          "realised": 6.8434,
+          "realised_qty": 834.0,
           "book": 5.7709,
           "book_qty": 261.0,
           "used": "REAL"
@@ -78760,12 +78760,12 @@
           "atp": 0
         }
       ],
-      "avg_eur_per_unit": 6.8431,
+      "avg_eur_per_unit": 6.8434,
       "avg_usd_per_unit": 11.2894,
       "price": {
         "eur": {
-          "realised": 6.8431,
-          "realised_qty": 833.0,
+          "realised": 6.8434,
+          "realised_qty": 834.0,
           "book": 5.7709,
           "book_qty": 261.0,
           "used": "REAL"
@@ -83397,7 +83397,7 @@
         }
       ],
       "avg_eur_per_unit": 4.235,
-      "avg_usd_per_unit": 9.5577,
+      "avg_usd_per_unit": 9.7158,
       "price": {
         "eur": {
           "realised": 4.235,
@@ -83407,8 +83407,8 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 9.5577,
-          "realised_qty": 66.0,
+          "realised": 9.7158,
+          "realised_qty": 67.0,
           "book": 7.8382,
           "book_qty": 38.0,
           "used": "REAL"
@@ -83649,7 +83649,7 @@
         }
       ],
       "avg_eur_per_unit": 4.235,
-      "avg_usd_per_unit": 9.5577,
+      "avg_usd_per_unit": 9.7158,
       "price": {
         "eur": {
           "realised": 4.235,
@@ -83659,8 +83659,8 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 9.5577,
-          "realised_qty": 66.0,
+          "realised": 9.7158,
+          "realised_qty": 67.0,
           "book": 7.8382,
           "book_qty": 38.0,
           "used": "REAL"
@@ -92113,7 +92113,7 @@
         }
       ],
       "avg_eur_per_unit": 65.8252,
-      "avg_usd_per_unit": 115.4893,
+      "avg_usd_per_unit": 113.4581,
       "price": {
         "eur": {
           "realised": 65.8252,
@@ -92123,8 +92123,8 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 115.4893,
-          "realised_qty": 15.0,
+          "realised": 113.4581,
+          "realised_qty": 16.0,
           "book": 99.67,
           "book_qty": 18.0,
           "used": "REAL"
@@ -92487,7 +92487,7 @@
         }
       ],
       "avg_eur_per_unit": 65.8252,
-      "avg_usd_per_unit": 115.4893,
+      "avg_usd_per_unit": 113.4581,
       "price": {
         "eur": {
           "realised": 65.8252,
@@ -92497,8 +92497,8 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 115.4893,
-          "realised_qty": 15.0,
+          "realised": 113.4581,
+          "realised_qty": 16.0,
           "book": 99.67,
           "book_qty": 18.0,
           "used": "REAL"
@@ -92650,12 +92650,12 @@
           "atp": 0
         }
       ],
-      "avg_eur_per_unit": 67.3473,
+      "avg_eur_per_unit": 67.3048,
       "avg_usd_per_unit": 110.57,
       "price": {
         "eur": {
-          "realised": 67.3473,
-          "realised_qty": 74.0,
+          "realised": 67.3048,
+          "realised_qty": 75.0,
           "book": null,
           "book_qty": null,
           "used": "REAL"
@@ -92948,12 +92948,12 @@
           "atp": 0
         }
       ],
-      "avg_eur_per_unit": 67.3473,
+      "avg_eur_per_unit": 67.3048,
       "avg_usd_per_unit": 110.57,
       "price": {
         "eur": {
-          "realised": 67.3473,
-          "realised_qty": 74.0,
+          "realised": 67.3048,
+          "realised_qty": 75.0,
           "book": null,
           "book_qty": null,
           "used": "REAL"
@@ -96716,8 +96716,8 @@
       "embargo_date": null,
       "status": "in_stock",
       "available_today": 1098,
-      "total_open_demand": 668,
-      "committable": 4067,
+      "total_open_demand": 676,
+      "committable": 4059,
       "max_buildable_today": 1161,
       "max_buildable_horizon": 4735,
       "next_available_date": "2027-01-02",
@@ -97065,15 +97065,15 @@
               "source": "PO"
             }
           ],
-          "atp": 2528
+          "atp": 2520
         },
         {
-          "date": "2027-01-15",
-          "display_date": "2027-01-18",
+          "date": "2027-01-11",
+          "display_date": "2027-01-14",
           "buildable": 2633,
           "buildable_strict": 2633,
-          "cumulative_demand": 105,
-          "net_available": 2528,
+          "cumulative_demand": 78,
+          "net_available": 2555,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97109,15 +97109,59 @@
               "source": "PO"
             }
           ],
-          "atp": 2528
+          "atp": 2520
+        },
+        {
+          "date": "2027-01-15",
+          "display_date": "2027-01-18",
+          "buildable": 2633,
+          "buildable_strict": 2633,
+          "cumulative_demand": 113,
+          "net_available": 2520,
+          "limiting_components": [
+            {
+              "item_id": "477",
+              "item_name": "0CR101.72A",
+              "supportable_fg_units": 2633,
+              "next_po_date": "2026-12-30",
+              "next_po_original_date": "2026-09-29",
+              "next_po_qty": 950.0,
+              "overdue": true,
+              "po_number": "PO-IT-2600273",
+              "source": "PO"
+            },
+            {
+              "item_id": "446",
+              "item_name": "0NRN05A10",
+              "supportable_fg_units": 3306,
+              "next_po_date": "2027-01-08",
+              "next_po_original_date": null,
+              "next_po_qty": 30000.0,
+              "overdue": false,
+              "po_number": "PO-IT-2600518",
+              "source": "PO"
+            },
+            {
+              "item_id": "7427",
+              "item_name": "0CRBAR.LNK.16DX",
+              "supportable_fg_units": 3709,
+              "next_po_date": "2026-12-30",
+              "next_po_original_date": "2026-12-09",
+              "next_po_qty": 2500.0,
+              "overdue": true,
+              "po_number": "PO-IT-2600286",
+              "source": "PO"
+            }
+          ],
+          "atp": 2520
         },
         {
           "date": "2027-01-27",
           "display_date": "2027-01-30",
           "buildable": 3306,
           "buildable_strict": 3306,
-          "cumulative_demand": 105,
-          "net_available": 3201,
+          "cumulative_demand": 113,
+          "net_available": 3193,
           "limiting_components": [
             {
               "item_id": "446",
@@ -97153,15 +97197,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3185
+          "atp": 3177
         },
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
           "buildable": 3306,
           "buildable_strict": 3306,
-          "cumulative_demand": 121,
-          "net_available": 3185,
+          "cumulative_demand": 129,
+          "net_available": 3177,
           "limiting_components": [
             {
               "item_id": "446",
@@ -97197,15 +97241,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3185
+          "atp": 3177
         },
         {
           "date": "2027-02-10",
           "display_date": "2027-02-13",
           "buildable": 3709,
           "buildable_strict": 3709,
-          "cumulative_demand": 121,
-          "net_available": 3588,
+          "cumulative_demand": 129,
+          "net_available": 3580,
           "limiting_components": [
             {
               "item_id": "7427",
@@ -97241,15 +97285,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3588
+          "atp": 3580
         },
         {
           "date": "2027-02-19",
           "display_date": "2027-02-22",
           "buildable": 3744,
           "buildable_strict": 3744,
-          "cumulative_demand": 121,
-          "net_available": 3623,
+          "cumulative_demand": 129,
+          "net_available": 3615,
           "limiting_components": [
             {
               "item_id": "7428",
@@ -97285,15 +97329,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3623
+          "atp": 3615
         },
         {
           "date": "2027-02-25",
           "display_date": "2027-02-28",
           "buildable": 4188,
           "buildable_strict": 4188,
-          "cumulative_demand": 121,
-          "net_available": 4067,
+          "cumulative_demand": 129,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97329,15 +97373,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 4277,
           "buildable_strict": 4188,
-          "cumulative_demand": 210,
-          "net_available": 4067,
+          "cumulative_demand": 218,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97373,15 +97417,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
           "buildable": 4282,
           "buildable_strict": 4188,
-          "cumulative_demand": 215,
-          "net_available": 4067,
+          "cumulative_demand": 223,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97417,15 +97461,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
           "buildable": 4283,
           "buildable_strict": 4188,
-          "cumulative_demand": 216,
-          "net_available": 4067,
+          "cumulative_demand": 224,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97461,15 +97505,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-03-15",
           "display_date": "2027-03-18",
           "buildable": 4323,
           "buildable_strict": 4188,
-          "cumulative_demand": 256,
-          "net_available": 4067,
+          "cumulative_demand": 264,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97505,15 +97549,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-04-01",
           "display_date": "2027-04-04",
           "buildable": 4326,
           "buildable_strict": 4188,
-          "cumulative_demand": 259,
-          "net_available": 4067,
+          "cumulative_demand": 267,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97549,15 +97593,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-04-09",
           "display_date": "2027-04-12",
           "buildable": 4329,
           "buildable_strict": 4188,
-          "cumulative_demand": 262,
-          "net_available": 4067,
+          "cumulative_demand": 270,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97593,15 +97637,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-04-10",
           "display_date": "2027-04-13",
           "buildable": 4389,
           "buildable_strict": 4188,
-          "cumulative_demand": 322,
-          "net_available": 4067,
+          "cumulative_demand": 330,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97637,15 +97681,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-04-12",
           "display_date": "2027-04-15",
           "buildable": 4394,
           "buildable_strict": 4188,
-          "cumulative_demand": 327,
-          "net_available": 4067,
+          "cumulative_demand": 335,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97681,15 +97725,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-04-13",
           "display_date": "2027-04-16",
           "buildable": 4424,
           "buildable_strict": 4188,
-          "cumulative_demand": 357,
-          "net_available": 4067,
+          "cumulative_demand": 365,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97725,15 +97769,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-04-15",
           "display_date": "2027-04-18",
           "buildable": 4426,
           "buildable_strict": 4188,
-          "cumulative_demand": 359,
-          "net_available": 4067,
+          "cumulative_demand": 367,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97769,15 +97813,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-04-26",
           "display_date": "2027-04-29",
           "buildable": 4438,
           "buildable_strict": 4188,
-          "cumulative_demand": 371,
-          "net_available": 4067,
+          "cumulative_demand": 379,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97813,15 +97857,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-04-27",
           "display_date": "2027-04-30",
           "buildable": 4538,
           "buildable_strict": 4188,
-          "cumulative_demand": 471,
-          "net_available": 4067,
+          "cumulative_demand": 479,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97857,15 +97901,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-05-03",
           "display_date": "2027-05-06",
           "buildable": 4540,
           "buildable_strict": 4188,
-          "cumulative_demand": 473,
-          "net_available": 4067,
+          "cumulative_demand": 481,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97901,15 +97945,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-05-07",
           "display_date": "2027-05-10",
           "buildable": 4543,
           "buildable_strict": 4188,
-          "cumulative_demand": 476,
-          "net_available": 4067,
+          "cumulative_demand": 484,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97945,15 +97989,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-05-15",
           "display_date": "2027-05-18",
           "buildable": 4583,
           "buildable_strict": 4188,
-          "cumulative_demand": 516,
-          "net_available": 4067,
+          "cumulative_demand": 524,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -97989,15 +98033,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-05-25",
           "display_date": "2027-05-28",
           "buildable": 4588,
           "buildable_strict": 4188,
-          "cumulative_demand": 521,
-          "net_available": 4067,
+          "cumulative_demand": 529,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -98033,15 +98077,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-06-01",
           "display_date": "2027-06-04",
           "buildable": 4595,
           "buildable_strict": 4188,
-          "cumulative_demand": 528,
-          "net_available": 4067,
+          "cumulative_demand": 536,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -98077,15 +98121,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-06-14",
           "display_date": "2027-06-17",
           "buildable": 4695,
           "buildable_strict": 4188,
-          "cumulative_demand": 628,
-          "net_available": 4067,
+          "cumulative_demand": 636,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -98121,15 +98165,15 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         },
         {
           "date": "2027-07-15",
           "display_date": "2027-07-18",
           "buildable": 4735,
           "buildable_strict": 4188,
-          "cumulative_demand": 668,
-          "net_available": 4067,
+          "cumulative_demand": 676,
+          "net_available": 4059,
           "limiting_components": [
             {
               "item_id": "477",
@@ -98165,7 +98209,7 @@
               "source": "PO"
             }
           ],
-          "atp": 4067
+          "atp": 4059
         }
       ],
       "avg_eur_per_unit": 64.3238,
@@ -99809,7 +99853,7 @@
         }
       ],
       "avg_eur_per_unit": 64.9011,
-      "avg_usd_per_unit": 120.1525,
+      "avg_usd_per_unit": 120.9456,
       "price": {
         "eur": {
           "realised": 64.9011,
@@ -99819,8 +99863,8 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 120.1525,
-          "realised_qty": 44.0,
+          "realised": 120.9456,
+          "realised_qty": 45.0,
           "book": 106.0568,
           "book_qty": 40.0,
           "used": "REAL"
@@ -100411,7 +100455,7 @@
         }
       ],
       "avg_eur_per_unit": 64.9011,
-      "avg_usd_per_unit": 120.1525,
+      "avg_usd_per_unit": 120.9456,
       "price": {
         "eur": {
           "realised": 64.9011,
@@ -100421,8 +100465,8 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 120.1525,
-          "realised_qty": 44.0,
+          "realised": 120.9456,
+          "realised_qty": 45.0,
           "book": 106.0568,
           "book_qty": 40.0,
           "used": "REAL"
@@ -106553,13 +106597,13 @@
       "embargoed": false,
       "embargo_date": null,
       "status": "in_stock",
-      "available_today": 1672,
-      "total_open_demand": 1049,
-      "committable": 3811,
+      "available_today": 1671,
+      "total_open_demand": 1060,
+      "committable": 3800,
       "max_buildable_today": 1877,
       "max_buildable_horizon": 4860,
       "next_available_date": "2027-01-11",
-      "next_available_qty": 2634,
+      "next_available_qty": 2623,
       "first_shortfall_date": null,
       "limiting_components": [
         {
@@ -106639,7 +106683,7 @@
               "source": "PO"
             }
           ],
-          "atp": 1672
+          "atp": 1671
         },
         {
           "date": "2026-12-24",
@@ -106683,15 +106727,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1672
+          "atp": 1671
         },
         {
           "date": "2026-12-25",
           "display_date": "2026-12-28",
           "buildable": 1877,
           "buildable_strict": 1877,
-          "cumulative_demand": 165,
-          "net_available": 1712,
+          "cumulative_demand": 166,
+          "net_available": 1711,
           "limiting_components": [
             {
               "item_id": "446",
@@ -106727,15 +106771,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1672
+          "atp": 1671
         },
         {
           "date": "2026-12-27",
           "display_date": "2026-12-30",
           "buildable": 1877,
           "buildable_strict": 1877,
-          "cumulative_demand": 194,
-          "net_available": 1683,
+          "cumulative_demand": 195,
+          "net_available": 1682,
           "limiting_components": [
             {
               "item_id": "446",
@@ -106771,15 +106815,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1672
+          "atp": 1671
         },
         {
           "date": "2026-12-30",
           "display_date": "2027-01-02",
           "buildable": 1877,
           "buildable_strict": 1877,
-          "cumulative_demand": 196,
-          "net_available": 1681,
+          "cumulative_demand": 197,
+          "net_available": 1680,
           "limiting_components": [
             {
               "item_id": "446",
@@ -106815,15 +106859,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1672
+          "atp": 1671
         },
         {
           "date": "2026-12-31",
           "display_date": "2027-01-03",
           "buildable": 1877,
           "buildable_strict": 1877,
-          "cumulative_demand": 200,
-          "net_available": 1677,
+          "cumulative_demand": 201,
+          "net_available": 1676,
           "limiting_components": [
             {
               "item_id": "446",
@@ -106859,15 +106903,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1672
+          "atp": 1671
         },
         {
           "date": "2027-01-05",
           "display_date": "2027-01-08",
           "buildable": 1877,
           "buildable_strict": 1877,
-          "cumulative_demand": 205,
-          "net_available": 1672,
+          "cumulative_demand": 206,
+          "net_available": 1671,
           "limiting_components": [
             {
               "item_id": "446",
@@ -106903,15 +106947,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1672
+          "atp": 1671
         },
         {
           "date": "2027-01-08",
           "display_date": "2027-01-11",
           "buildable": 2857,
           "buildable_strict": 2857,
-          "cumulative_demand": 205,
-          "net_available": 2652,
+          "cumulative_demand": 206,
+          "net_available": 2651,
           "limiting_components": [
             {
               "item_id": "428",
@@ -106947,15 +106991,59 @@
               "source": "PO"
             }
           ],
-          "atp": 2634
+          "atp": 2623
+        },
+        {
+          "date": "2027-01-11",
+          "display_date": "2027-01-14",
+          "buildable": 2857,
+          "buildable_strict": 2857,
+          "cumulative_demand": 216,
+          "net_available": 2641,
+          "limiting_components": [
+            {
+              "item_id": "428",
+              "item_name": "0CR101.74A",
+              "supportable_fg_units": 2857,
+              "next_po_date": "2027-02-09",
+              "next_po_original_date": null,
+              "next_po_qty": 5000.0,
+              "overdue": false,
+              "po_number": "PO-IT-2600543",
+              "source": "PO"
+            },
+            {
+              "item_id": "446",
+              "item_name": "0NRN05A10",
+              "supportable_fg_units": 3182,
+              "next_po_date": "2027-01-08",
+              "next_po_original_date": null,
+              "next_po_qty": 30000.0,
+              "overdue": false,
+              "po_number": "PO-IT-2600518",
+              "source": "PO"
+            },
+            {
+              "item_id": "7421",
+              "item_name": "0ARG12L.02",
+              "supportable_fg_units": 3429,
+              "next_po_date": "2026-12-30",
+              "next_po_original_date": "2026-11-02",
+              "next_po_qty": 500.0,
+              "overdue": true,
+              "po_number": "PO-IT-2600285",
+              "source": "PO"
+            }
+          ],
+          "atp": 2623
         },
         {
           "date": "2027-01-25",
           "display_date": "2027-01-28",
           "buildable": 2857,
           "buildable_strict": 2857,
-          "cumulative_demand": 208,
-          "net_available": 2649,
+          "cumulative_demand": 219,
+          "net_available": 2638,
           "limiting_components": [
             {
               "item_id": "428",
@@ -106991,15 +107079,15 @@
               "source": "PO"
             }
           ],
-          "atp": 2634
+          "atp": 2623
         },
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
           "buildable": 2857,
           "buildable_strict": 2857,
-          "cumulative_demand": 223,
-          "net_available": 2634,
+          "cumulative_demand": 234,
+          "net_available": 2623,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107035,15 +107123,15 @@
               "source": "PO"
             }
           ],
-          "atp": 2634
+          "atp": 2623
         },
         {
           "date": "2027-02-09",
           "display_date": "2027-02-12",
           "buildable": 3182,
           "buildable_strict": 3182,
-          "cumulative_demand": 223,
-          "net_available": 2959,
+          "cumulative_demand": 234,
+          "net_available": 2948,
           "limiting_components": [
             {
               "item_id": "446",
@@ -107079,15 +107167,15 @@
               "source": "PO"
             }
           ],
-          "atp": 2959
+          "atp": 2948
         },
         {
           "date": "2027-02-10",
           "display_date": "2027-02-13",
           "buildable": 3429,
           "buildable_strict": 3429,
-          "cumulative_demand": 223,
-          "net_available": 3206,
+          "cumulative_demand": 234,
+          "net_available": 3195,
           "limiting_components": [
             {
               "item_id": "7421",
@@ -107123,15 +107211,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3206
+          "atp": 3195
         },
         {
           "date": "2027-02-18",
           "display_date": "2027-02-21",
           "buildable": 3553,
           "buildable_strict": 3553,
-          "cumulative_demand": 223,
-          "net_available": 3330,
+          "cumulative_demand": 234,
+          "net_available": 3319,
           "limiting_components": [
             {
               "item_id": "7427",
@@ -107167,15 +107255,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3330
+          "atp": 3319
         },
         {
           "date": "2027-02-19",
           "display_date": "2027-02-22",
           "buildable": 3585,
           "buildable_strict": 3585,
-          "cumulative_demand": 223,
-          "net_available": 3362,
+          "cumulative_demand": 234,
+          "net_available": 3351,
           "limiting_components": [
             {
               "item_id": "7428",
@@ -107211,15 +107299,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3362
+          "atp": 3351
         },
         {
           "date": "2027-02-25",
           "display_date": "2027-02-28",
           "buildable": 4003,
           "buildable_strict": 4003,
-          "cumulative_demand": 223,
-          "net_available": 3780,
+          "cumulative_demand": 234,
+          "net_available": 3769,
           "limiting_components": [
             {
               "item_id": "7421",
@@ -107255,15 +107343,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3523
+          "atp": 3512
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 4003,
           "buildable_strict": 4003,
-          "cumulative_demand": 476,
-          "net_available": 3527,
+          "cumulative_demand": 487,
+          "net_available": 3516,
           "limiting_components": [
             {
               "item_id": "7421",
@@ -107299,15 +107387,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3523
+          "atp": 3512
         },
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
           "buildable": 4003,
           "buildable_strict": 4003,
-          "cumulative_demand": 480,
-          "net_available": 3523,
+          "cumulative_demand": 491,
+          "net_available": 3512,
           "limiting_components": [
             {
               "item_id": "7421",
@@ -107343,15 +107431,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3523
+          "atp": 3512
         },
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
           "buildable": 4037,
           "buildable_strict": 4003,
-          "cumulative_demand": 514,
-          "net_available": 3523,
+          "cumulative_demand": 525,
+          "net_available": 3512,
           "limiting_components": [
             {
               "item_id": "7421",
@@ -107387,15 +107475,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3523
+          "atp": 3512
         },
         {
           "date": "2027-03-15",
           "display_date": "2027-03-18",
           "buildable": 4052,
           "buildable_strict": 4003,
-          "cumulative_demand": 529,
-          "net_available": 3523,
+          "cumulative_demand": 540,
+          "net_available": 3512,
           "limiting_components": [
             {
               "item_id": "7421",
@@ -107431,15 +107519,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3523
+          "atp": 3512
         },
         {
           "date": "2027-03-23",
           "display_date": "2027-03-26",
           "buildable": 4338,
           "buildable_strict": 4034,
-          "cumulative_demand": 529,
-          "net_available": 3809,
+          "cumulative_demand": 540,
+          "net_available": 3798,
           "limiting_components": [
             {
               "item_id": "7421",
@@ -107475,15 +107563,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3809
+          "atp": 3798
         },
         {
           "date": "2027-04-01",
           "display_date": "2027-04-04",
           "buildable": 4341,
           "buildable_strict": 4034,
-          "cumulative_demand": 532,
-          "net_available": 3809,
+          "cumulative_demand": 543,
+          "net_available": 3798,
           "limiting_components": [
             {
               "item_id": "7421",
@@ -107519,15 +107607,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3809
+          "atp": 3798
         },
         {
           "date": "2027-04-05",
           "display_date": "2027-04-08",
           "buildable": 4343,
           "buildable_strict": 4034,
-          "cumulative_demand": 532,
-          "net_available": 3811,
+          "cumulative_demand": 543,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107563,15 +107651,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-04-09",
           "display_date": "2027-04-12",
           "buildable": 4346,
           "buildable_strict": 4034,
-          "cumulative_demand": 535,
-          "net_available": 3811,
+          "cumulative_demand": 546,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107607,15 +107695,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-04-12",
           "display_date": "2027-04-15",
           "buildable": 4356,
           "buildable_strict": 4034,
-          "cumulative_demand": 545,
-          "net_available": 3811,
+          "cumulative_demand": 556,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107651,15 +107739,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-04-13",
           "display_date": "2027-04-16",
           "buildable": 4386,
           "buildable_strict": 4034,
-          "cumulative_demand": 575,
-          "net_available": 3811,
+          "cumulative_demand": 586,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107695,15 +107783,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-04-26",
           "display_date": "2027-04-29",
           "buildable": 4431,
           "buildable_strict": 4034,
-          "cumulative_demand": 620,
-          "net_available": 3811,
+          "cumulative_demand": 631,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107739,15 +107827,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-04-27",
           "display_date": "2027-04-30",
           "buildable": 4531,
           "buildable_strict": 4034,
-          "cumulative_demand": 720,
-          "net_available": 3811,
+          "cumulative_demand": 731,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107783,15 +107871,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-05-01",
           "display_date": "2027-05-04",
           "buildable": 4551,
           "buildable_strict": 4034,
-          "cumulative_demand": 740,
-          "net_available": 3811,
+          "cumulative_demand": 751,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107827,15 +107915,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-05-03",
           "display_date": "2027-05-06",
           "buildable": 4554,
           "buildable_strict": 4034,
-          "cumulative_demand": 743,
-          "net_available": 3811,
+          "cumulative_demand": 754,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107871,15 +107959,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-05-07",
           "display_date": "2027-05-10",
           "buildable": 4557,
           "buildable_strict": 4034,
-          "cumulative_demand": 746,
-          "net_available": 3811,
+          "cumulative_demand": 757,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107915,15 +108003,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-05-15",
           "display_date": "2027-05-18",
           "buildable": 4607,
           "buildable_strict": 4034,
-          "cumulative_demand": 796,
-          "net_available": 3811,
+          "cumulative_demand": 807,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -107959,15 +108047,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-05-17",
           "display_date": "2027-05-20",
           "buildable": 4612,
           "buildable_strict": 4034,
-          "cumulative_demand": 801,
-          "net_available": 3811,
+          "cumulative_demand": 812,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -108003,15 +108091,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-05-25",
           "display_date": "2027-05-28",
           "buildable": 4615,
           "buildable_strict": 4034,
-          "cumulative_demand": 804,
-          "net_available": 3811,
+          "cumulative_demand": 815,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -108047,15 +108135,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-06-01",
           "display_date": "2027-06-04",
           "buildable": 4638,
           "buildable_strict": 4034,
-          "cumulative_demand": 827,
-          "net_available": 3811,
+          "cumulative_demand": 838,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -108091,15 +108179,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-06-14",
           "display_date": "2027-06-17",
           "buildable": 4838,
           "buildable_strict": 4034,
-          "cumulative_demand": 1027,
-          "net_available": 3811,
+          "cumulative_demand": 1038,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -108135,15 +108223,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-07-01",
           "display_date": "2027-07-04",
           "buildable": 4858,
           "buildable_strict": 4034,
-          "cumulative_demand": 1047,
-          "net_available": 3811,
+          "cumulative_demand": 1058,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -108179,15 +108267,15 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         },
         {
           "date": "2027-07-15",
           "display_date": "2027-07-18",
           "buildable": 4860,
           "buildable_strict": 4034,
-          "cumulative_demand": 1049,
-          "net_available": 3811,
+          "cumulative_demand": 1060,
+          "net_available": 3800,
           "limiting_components": [
             {
               "item_id": "428",
@@ -108223,17 +108311,17 @@
               "source": "PO"
             }
           ],
-          "atp": 3811
+          "atp": 3800
         }
       ],
-      "avg_eur_per_unit": 75.1739,
+      "avg_eur_per_unit": 75.4662,
       "avg_usd_per_unit": 134.068,
       "price": {
         "eur": {
-          "realised": 75.1739,
-          "realised_qty": 2591.0,
-          "book": 69.0514,
-          "book_qty": 1058.0,
+          "realised": 75.4662,
+          "realised_qty": 2532.0,
+          "book": 69.1587,
+          "book_qty": 1059.0,
           "used": "REAL"
         },
         "usd": {
@@ -108244,7 +108332,7 @@
           "used": "REAL"
         }
       },
-      "available_today_dtc": 1876,
+      "available_today_dtc": 1875,
       "overridden": false
     },
     {
@@ -108904,14 +108992,14 @@
           "atp": 442
         }
       ],
-      "avg_eur_per_unit": 75.1739,
+      "avg_eur_per_unit": 75.4662,
       "avg_usd_per_unit": 134.068,
       "price": {
         "eur": {
-          "realised": 75.1739,
-          "realised_qty": 2591.0,
-          "book": 69.0514,
-          "book_qty": 1058.0,
+          "realised": 75.4662,
+          "realised_qty": 2532.0,
+          "book": 69.1587,
+          "book_qty": 1059.0,
           "used": "REAL"
         },
         "usd": {
@@ -110042,8 +110130,8 @@
         "eur": {
           "realised": 72.5082,
           "realised_qty": 1055.0,
-          "book": 66.0998,
-          "book_qty": 314.0,
+          "book": 66.2662,
+          "book_qty": 317.0,
           "used": "REAL"
         },
         "usd": {
@@ -110682,8 +110770,8 @@
         "eur": {
           "realised": 72.5082,
           "realised_qty": 1055.0,
-          "book": 66.0998,
-          "book_qty": 314.0,
+          "book": 66.2662,
+          "book_qty": 317.0,
           "used": "REAL"
         },
         "usd": {
@@ -111588,12 +111676,12 @@
           "atp": 337
         }
       ],
-      "avg_eur_per_unit": 100.0025,
+      "avg_eur_per_unit": 100.0593,
       "avg_usd_per_unit": 174.2492,
       "price": {
         "eur": {
-          "realised": 100.0025,
-          "realised_qty": 1225.0,
+          "realised": 100.0593,
+          "realised_qty": 1230.0,
           "book": 95.6123,
           "book_qty": 180.0,
           "used": "REAL"
@@ -112418,12 +112506,12 @@
           "atp": 72
         }
       ],
-      "avg_eur_per_unit": 100.0025,
+      "avg_eur_per_unit": 100.0593,
       "avg_usd_per_unit": 174.2492,
       "price": {
         "eur": {
-          "realised": 100.0025,
-          "realised_qty": 1225.0,
+          "realised": 100.0593,
+          "realised_qty": 1230.0,
           "book": 95.6123,
           "book_qty": 180.0,
           "used": "REAL"
@@ -114318,12 +114406,12 @@
           "atp": 5809
         }
       ],
-      "avg_eur_per_unit": 8.0071,
+      "avg_eur_per_unit": 7.8679,
       "avg_usd_per_unit": 20.0084,
       "price": {
         "eur": {
-          "realised": 8.0071,
-          "realised_qty": 2431.0,
+          "realised": 7.8679,
+          "realised_qty": 2769.0,
           "book": 7.7524,
           "book_qty": 751.0,
           "used": "REAL"
@@ -114640,12 +114728,12 @@
           "atp": 235
         }
       ],
-      "avg_eur_per_unit": 8.0071,
+      "avg_eur_per_unit": 7.8679,
       "avg_usd_per_unit": 20.0084,
       "price": {
         "eur": {
-          "realised": 8.0071,
-          "realised_qty": 2431.0,
+          "realised": 7.8679,
+          "realised_qty": 2769.0,
           "book": 7.7524,
           "book_qty": 751.0,
           "used": "REAL"
@@ -116921,13 +117009,13 @@
       "embargoed": false,
       "embargo_date": null,
       "status": "in_stock",
-      "available_today": 545,
-      "total_open_demand": 202,
-      "committable": 1431,
+      "available_today": 535,
+      "total_open_demand": 212,
+      "committable": 1421,
       "max_buildable_today": 633,
       "max_buildable_horizon": 1633,
       "next_available_date": "2027-03-22",
-      "next_available_qty": 1431,
+      "next_available_qty": 1421,
       "first_shortfall_date": null,
       "limiting_components": [
         {
@@ -116963,7 +117051,7 @@
               "source": "PO"
             }
           ],
-          "atp": 545
+          "atp": 535
         },
         {
           "date": "2026-12-24",
@@ -116985,7 +117073,7 @@
               "source": "PO"
             }
           ],
-          "atp": 545
+          "atp": 535
         },
         {
           "date": "2026-12-31",
@@ -117007,15 +117095,37 @@
               "source": "PO"
             }
           ],
-          "atp": 545
+          "atp": 535
+        },
+        {
+          "date": "2027-01-11",
+          "display_date": "2027-01-14",
+          "buildable": 633,
+          "buildable_strict": 633,
+          "cumulative_demand": 44,
+          "net_available": 589,
+          "limiting_components": [
+            {
+              "item_id": "6921",
+              "item_name": "RBCRSFX",
+              "supportable_fg_units": 633,
+              "next_po_date": "2027-03-19",
+              "next_po_original_date": null,
+              "next_po_qty": 1000.0,
+              "overdue": false,
+              "po_number": "PO-IT-2600441",
+              "source": "PO"
+            }
+          ],
+          "atp": 535
         },
         {
           "date": "2027-01-15",
           "display_date": "2027-01-18",
           "buildable": 633,
           "buildable_strict": 633,
-          "cumulative_demand": 40,
-          "net_available": 593,
+          "cumulative_demand": 50,
+          "net_available": 583,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117029,15 +117139,15 @@
               "source": "PO"
             }
           ],
-          "atp": 545
+          "atp": 535
         },
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
           "buildable": 633,
           "buildable_strict": 633,
-          "cumulative_demand": 41,
-          "net_available": 592,
+          "cumulative_demand": 51,
+          "net_available": 582,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117051,15 +117161,15 @@
               "source": "PO"
             }
           ],
-          "atp": 545
+          "atp": 535
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 633,
           "buildable_strict": 633,
-          "cumulative_demand": 52,
-          "net_available": 581,
+          "cumulative_demand": 62,
+          "net_available": 571,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117073,15 +117183,15 @@
               "source": "PO"
             }
           ],
-          "atp": 545
+          "atp": 535
         },
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
           "buildable": 633,
           "buildable_strict": 633,
-          "cumulative_demand": 58,
-          "net_available": 575,
+          "cumulative_demand": 68,
+          "net_available": 565,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117095,15 +117205,15 @@
               "source": "PO"
             }
           ],
-          "atp": 545
+          "atp": 535
         },
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
           "buildable": 633,
           "buildable_strict": 633,
-          "cumulative_demand": 63,
-          "net_available": 570,
+          "cumulative_demand": 73,
+          "net_available": 560,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117117,15 +117227,15 @@
               "source": "PO"
             }
           ],
-          "atp": 545
+          "atp": 535
         },
         {
           "date": "2027-03-15",
           "display_date": "2027-03-18",
           "buildable": 633,
           "buildable_strict": 633,
-          "cumulative_demand": 88,
-          "net_available": 545,
+          "cumulative_demand": 98,
+          "net_available": 535,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117139,15 +117249,15 @@
               "source": "PO"
             }
           ],
-          "atp": 545
+          "atp": 535
         },
         {
           "date": "2027-03-19",
           "display_date": "2027-03-22",
           "buildable": 1633,
           "buildable_strict": 1633,
-          "cumulative_demand": 88,
-          "net_available": 1545,
+          "cumulative_demand": 98,
+          "net_available": 1535,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117161,15 +117271,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1431
+          "atp": 1421
         },
         {
           "date": "2027-04-09",
           "display_date": "2027-04-12",
           "buildable": 1633,
           "buildable_strict": 1633,
-          "cumulative_demand": 89,
-          "net_available": 1544,
+          "cumulative_demand": 99,
+          "net_available": 1534,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117183,15 +117293,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1431
+          "atp": 1421
         },
         {
           "date": "2027-04-26",
           "display_date": "2027-04-29",
           "buildable": 1633,
           "buildable_strict": 1633,
-          "cumulative_demand": 106,
-          "net_available": 1527,
+          "cumulative_demand": 116,
+          "net_available": 1517,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117205,15 +117315,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1431
+          "atp": 1421
         },
         {
           "date": "2027-04-27",
           "display_date": "2027-04-30",
           "buildable": 1633,
           "buildable_strict": 1633,
-          "cumulative_demand": 136,
-          "net_available": 1497,
+          "cumulative_demand": 146,
+          "net_available": 1487,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117227,15 +117337,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1431
+          "atp": 1421
         },
         {
           "date": "2027-05-01",
           "display_date": "2027-05-04",
           "buildable": 1633,
           "buildable_strict": 1633,
-          "cumulative_demand": 138,
-          "net_available": 1495,
+          "cumulative_demand": 148,
+          "net_available": 1485,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117249,15 +117359,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1431
+          "atp": 1421
         },
         {
           "date": "2027-05-15",
           "display_date": "2027-05-18",
           "buildable": 1633,
           "buildable_strict": 1633,
-          "cumulative_demand": 158,
-          "net_available": 1475,
+          "cumulative_demand": 168,
+          "net_available": 1465,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117271,15 +117381,15 @@
               "source": "PO"
             }
           ],
-          "atp": 1431
+          "atp": 1421
         },
         {
           "date": "2027-06-01",
           "display_date": "2027-06-04",
           "buildable": 1633,
           "buildable_strict": 1633,
-          "cumulative_demand": 172,
-          "net_available": 1461,
+          "cumulative_demand": 182,
+          "net_available": 1451,
           "limiting_components": [
             {
               "item_id": "6921",
@@ -117293,33 +117403,11 @@
               "source": "PO"
             }
           ],
-          "atp": 1431
+          "atp": 1421
         },
         {
           "date": "2027-06-11",
           "display_date": "2027-06-14",
-          "buildable": 1633,
-          "buildable_strict": 1633,
-          "cumulative_demand": 192,
-          "net_available": 1441,
-          "limiting_components": [
-            {
-              "item_id": "6921",
-              "item_name": "RBCRSFX",
-              "supportable_fg_units": 1633,
-              "next_po_date": "2027-03-19",
-              "next_po_original_date": null,
-              "next_po_qty": 1000.0,
-              "overdue": false,
-              "po_number": "PO-IT-2600441",
-              "source": "PO"
-            }
-          ],
-          "atp": 1431
-        },
-        {
-          "date": "2027-07-15",
-          "display_date": "2027-07-18",
           "buildable": 1633,
           "buildable_strict": 1633,
           "cumulative_demand": 202,
@@ -117337,7 +117425,29 @@
               "source": "PO"
             }
           ],
-          "atp": 1431
+          "atp": 1421
+        },
+        {
+          "date": "2027-07-15",
+          "display_date": "2027-07-18",
+          "buildable": 1633,
+          "buildable_strict": 1633,
+          "cumulative_demand": 212,
+          "net_available": 1421,
+          "limiting_components": [
+            {
+              "item_id": "6921",
+              "item_name": "RBCRSFX",
+              "supportable_fg_units": 1633,
+              "next_po_date": "2027-03-19",
+              "next_po_original_date": null,
+              "next_po_qty": 1000.0,
+              "overdue": false,
+              "po_number": "PO-IT-2600441",
+              "source": "PO"
+            }
+          ],
+          "atp": 1421
         }
       ],
       "avg_eur_per_unit": 16.1674,
@@ -120742,7 +120852,7 @@
         }
       ],
       "avg_eur_per_unit": 44.5635,
-      "avg_usd_per_unit": 84.6667,
+      "avg_usd_per_unit": 1692.0,
       "price": {
         "eur": {
           "realised": 44.5635,
@@ -120752,7 +120862,7 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 84.6667,
+          "realised": 1692.0,
           "realised_qty": 3.0,
           "book": null,
           "book_qty": null,
@@ -120834,7 +120944,7 @@
         }
       ],
       "avg_eur_per_unit": 44.5635,
-      "avg_usd_per_unit": 84.6667,
+      "avg_usd_per_unit": 1692.0,
       "price": {
         "eur": {
           "realised": 44.5635,
@@ -120844,7 +120954,7 @@
           "used": "REAL"
         },
         "usd": {
-          "realised": 84.6667,
+          "realised": 1692.0,
           "realised_qty": 3.0,
           "book": null,
           "book_qty": null,
@@ -128672,12 +128782,12 @@
           "atp": 261
         }
       ],
-      "avg_eur_per_unit": 20.3369,
+      "avg_eur_per_unit": 20.3182,
       "avg_usd_per_unit": 30.3375,
       "price": {
         "eur": {
-          "realised": 20.3369,
-          "realised_qty": 71.0,
+          "realised": 20.3182,
+          "realised_qty": 72.0,
           "book": 16.1043,
           "book_qty": 35.0,
           "used": "REAL"
@@ -128804,12 +128914,12 @@
           "atp": 43
         }
       ],
-      "avg_eur_per_unit": 20.3369,
+      "avg_eur_per_unit": 20.3182,
       "avg_usd_per_unit": 30.3375,
       "price": {
         "eur": {
-          "realised": 20.3369,
-          "realised_qty": 71.0,
+          "realised": 20.3182,
+          "realised_qty": 72.0,
           "book": 16.1043,
           "book_qty": 35.0,
           "used": "REAL"
@@ -133719,12 +133829,12 @@
           "atp": 125
         }
       ],
-      "avg_eur_per_unit": 18.3554,
+      "avg_eur_per_unit": 18.2405,
       "avg_usd_per_unit": 32.0545,
       "price": {
         "eur": {
-          "realised": 18.3554,
-          "realised_qty": 104.0,
+          "realised": 18.2405,
+          "realised_qty": 105.0,
           "book": 13.573,
           "book_qty": 23.0,
           "used": "REAL"
@@ -133811,12 +133921,12 @@
           "atp": 33
         }
       ],
-      "avg_eur_per_unit": 18.3554,
+      "avg_eur_per_unit": 18.2405,
       "avg_usd_per_unit": 32.0545,
       "price": {
         "eur": {
-          "realised": 18.3554,
-          "realised_qty": 104.0,
+          "realised": 18.2405,
+          "realised_qty": 105.0,
           "book": 13.573,
           "book_qty": 23.0,
           "used": "REAL"
@@ -142017,12 +142127,12 @@
           "atp": 432
         }
       ],
-      "avg_eur_per_unit": 25.5139,
+      "avg_eur_per_unit": 25.5027,
       "avg_usd_per_unit": 67.0,
       "price": {
         "eur": {
-          "realised": 25.5139,
-          "realised_qty": 553.0,
+          "realised": 25.5027,
+          "realised_qty": 524.0,
           "book": 23.0705,
           "book_qty": 64.0,
           "used": "REAL"
@@ -142310,12 +142420,12 @@
           "atp": 12
         }
       ],
-      "avg_eur_per_unit": 25.5139,
+      "avg_eur_per_unit": 25.5027,
       "avg_usd_per_unit": 67.0,
       "price": {
         "eur": {
-          "realised": 25.5139,
-          "realised_qty": 553.0,
+          "realised": 25.5027,
+          "realised_qty": 524.0,
           "book": 23.0705,
           "book_qty": 64.0,
           "used": "REAL"
@@ -147638,8 +147748,8 @@
         "eur": {
           "realised": 12.054,
           "realised_qty": 65.0,
-          "book": 11.8688,
-          "book_qty": 152.0,
+          "book": 11.6199,
+          "book_qty": 190.0,
           "used": "REAL"
         },
         "usd": {
@@ -147730,8 +147840,8 @@
         "eur": {
           "realised": 12.054,
           "realised_qty": 65.0,
-          "book": 11.8688,
-          "book_qty": 152.0,
+          "book": 11.6199,
+          "book_qty": 190.0,
           "used": "REAL"
         },
         "usd": {
@@ -149324,12 +149434,12 @@
       "embargo_date": null,
       "status": "incoming",
       "available_today": 0,
-      "total_open_demand": 292,
-      "committable": 759,
+      "total_open_demand": 295,
+      "committable": 756,
       "max_buildable_today": 0,
       "max_buildable_horizon": 1051,
       "next_available_date": "2027-01-04",
-      "next_available_qty": 225,
+      "next_available_qty": 222,
       "first_shortfall_date": "2026-12-31",
       "limiting_components": [
         {
@@ -149497,15 +149607,15 @@
               "source": "PO"
             }
           ],
-          "atp": 225
+          "atp": 222
         },
         {
           "date": "2027-01-11",
           "display_date": "2027-01-14",
           "buildable": 452,
           "buildable_strict": 452,
-          "cumulative_demand": 219,
-          "net_available": 233,
+          "cumulative_demand": 222,
+          "net_available": 230,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149541,15 +149651,15 @@
               "source": "PO"
             }
           ],
-          "atp": 225
+          "atp": 222
         },
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
           "buildable": 452,
           "buildable_strict": 452,
-          "cumulative_demand": 227,
-          "net_available": 225,
+          "cumulative_demand": 230,
+          "net_available": 222,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149585,15 +149695,15 @@
               "source": "PO"
             }
           ],
-          "atp": 225
+          "atp": 222
         },
         {
           "date": "2027-02-25",
           "display_date": "2027-02-28",
           "buildable": 905,
           "buildable_strict": 905,
-          "cumulative_demand": 227,
-          "net_available": 678,
+          "cumulative_demand": 230,
+          "net_available": 675,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149629,15 +149739,15 @@
               "source": "PO"
             }
           ],
-          "atp": 633
+          "atp": 630
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 905,
           "buildable_strict": 905,
-          "cumulative_demand": 239,
-          "net_available": 666,
+          "cumulative_demand": 242,
+          "net_available": 663,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149673,15 +149783,15 @@
               "source": "PO"
             }
           ],
-          "atp": 633
+          "atp": 630
         },
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
           "buildable": 905,
           "buildable_strict": 905,
-          "cumulative_demand": 240,
-          "net_available": 665,
+          "cumulative_demand": 243,
+          "net_available": 662,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149717,15 +149827,15 @@
               "source": "PO"
             }
           ],
-          "atp": 633
+          "atp": 630
         },
         {
           "date": "2027-03-07",
           "display_date": "2027-03-10",
           "buildable": 905,
           "buildable_strict": 905,
-          "cumulative_demand": 243,
-          "net_available": 662,
+          "cumulative_demand": 246,
+          "net_available": 659,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149761,15 +149871,15 @@
               "source": "PO"
             }
           ],
-          "atp": 633
+          "atp": 630
         },
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
           "buildable": 905,
           "buildable_strict": 905,
-          "cumulative_demand": 246,
-          "net_available": 659,
+          "cumulative_demand": 249,
+          "net_available": 656,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149805,15 +149915,15 @@
               "source": "PO"
             }
           ],
-          "atp": 633
+          "atp": 630
         },
         {
           "date": "2027-04-27",
           "display_date": "2027-04-30",
           "buildable": 905,
           "buildable_strict": 905,
-          "cumulative_demand": 258,
-          "net_available": 647,
+          "cumulative_demand": 261,
+          "net_available": 644,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149849,15 +149959,15 @@
               "source": "PO"
             }
           ],
-          "atp": 633
+          "atp": 630
         },
         {
           "date": "2027-05-01",
           "display_date": "2027-05-04",
           "buildable": 905,
           "buildable_strict": 905,
-          "cumulative_demand": 268,
-          "net_available": 637,
+          "cumulative_demand": 271,
+          "net_available": 634,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149893,15 +150003,15 @@
               "source": "PO"
             }
           ],
-          "atp": 633
+          "atp": 630
         },
         {
           "date": "2027-05-03",
           "display_date": "2027-05-06",
           "buildable": 905,
           "buildable_strict": 905,
-          "cumulative_demand": 272,
-          "net_available": 633,
+          "cumulative_demand": 275,
+          "net_available": 630,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -149937,15 +150047,15 @@
               "source": "PO"
             }
           ],
-          "atp": 633
+          "atp": 630
         },
         {
           "date": "2027-05-10",
           "display_date": "2027-05-13",
           "buildable": 1031,
           "buildable_strict": 999,
-          "cumulative_demand": 272,
-          "net_available": 759,
+          "cumulative_demand": 275,
+          "net_available": 756,
           "limiting_components": [
             {
               "item_id": "676",
@@ -149981,15 +150091,15 @@
               "source": "PO"
             }
           ],
-          "atp": 759
+          "atp": 756
         },
         {
           "date": "2027-05-15",
           "display_date": "2027-05-18",
           "buildable": 1051,
           "buildable_strict": 999,
-          "cumulative_demand": 292,
-          "net_available": 759,
+          "cumulative_demand": 295,
+          "net_available": 756,
           "limiting_components": [
             {
               "item_id": "676",
@@ -150025,7 +150135,7 @@
               "source": "PO"
             }
           ],
-          "atp": 759
+          "atp": 756
         }
       ],
       "avg_eur_per_unit": 18.3152,
@@ -150034,8 +150144,8 @@
         "eur": {
           "realised": 18.3152,
           "realised_qty": 175.0,
-          "book": 16.5979,
-          "book_qty": 278.0,
+          "book": 16.5369,
+          "book_qty": 281.0,
           "used": "REAL"
         },
         "usd": {
@@ -150269,8 +150379,8 @@
         "eur": {
           "realised": 18.3152,
           "realised_qty": 175.0,
-          "book": 16.5979,
-          "book_qty": 278.0,
+          "book": 16.5369,
+          "book_qty": 281.0,
           "used": "REAL"
         },
         "usd": {
@@ -150295,12 +150405,12 @@
       "embargo_date": null,
       "status": "incoming",
       "available_today": 0,
-      "total_open_demand": 170,
-      "committable": 439,
+      "total_open_demand": 172,
+      "committable": 437,
       "max_buildable_today": 0,
       "max_buildable_horizon": 609,
       "next_available_date": "2027-01-04",
-      "next_available_qty": 110,
+      "next_available_qty": 108,
       "first_shortfall_date": "2026-12-31",
       "limiting_components": [
         {
@@ -150468,15 +150578,15 @@
               "source": "PO"
             }
           ],
-          "atp": 110
+          "atp": 108
         },
         {
           "date": "2027-01-11",
           "display_date": "2027-01-14",
           "buildable": 261,
           "buildable_strict": 261,
-          "cumulative_demand": 151,
-          "net_available": 110,
+          "cumulative_demand": 153,
+          "net_available": 108,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -150512,15 +150622,15 @@
               "source": "PO"
             }
           ],
-          "atp": 110
+          "atp": 108
         },
         {
           "date": "2027-02-25",
           "display_date": "2027-02-28",
           "buildable": 522,
           "buildable_strict": 522,
-          "cumulative_demand": 151,
-          "net_available": 371,
+          "cumulative_demand": 153,
+          "net_available": 369,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -150556,15 +150666,15 @@
               "source": "PO"
             }
           ],
-          "atp": 352
+          "atp": 350
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 522,
           "buildable_strict": 522,
-          "cumulative_demand": 153,
-          "net_available": 369,
+          "cumulative_demand": 155,
+          "net_available": 367,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -150600,15 +150710,15 @@
               "source": "PO"
             }
           ],
-          "atp": 352
+          "atp": 350
         },
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
           "buildable": 522,
           "buildable_strict": 522,
-          "cumulative_demand": 154,
-          "net_available": 368,
+          "cumulative_demand": 156,
+          "net_available": 366,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -150644,15 +150754,15 @@
               "source": "PO"
             }
           ],
-          "atp": 352
+          "atp": 350
         },
         {
           "date": "2027-03-07",
           "display_date": "2027-03-10",
           "buildable": 522,
           "buildable_strict": 522,
-          "cumulative_demand": 155,
-          "net_available": 367,
+          "cumulative_demand": 157,
+          "net_available": 365,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -150688,15 +150798,15 @@
               "source": "PO"
             }
           ],
-          "atp": 352
+          "atp": 350
         },
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
           "buildable": 522,
           "buildable_strict": 522,
-          "cumulative_demand": 158,
-          "net_available": 364,
+          "cumulative_demand": 160,
+          "net_available": 362,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -150732,15 +150842,15 @@
               "source": "PO"
             }
           ],
-          "atp": 352
+          "atp": 350
         },
         {
           "date": "2027-04-27",
           "display_date": "2027-04-30",
           "buildable": 522,
           "buildable_strict": 522,
-          "cumulative_demand": 170,
-          "net_available": 352,
+          "cumulative_demand": 172,
+          "net_available": 350,
           "limiting_components": [
             {
               "item_id": "6759",
@@ -150776,15 +150886,15 @@
               "source": "PO"
             }
           ],
-          "atp": 352
+          "atp": 350
         },
         {
           "date": "2027-05-10",
           "display_date": "2027-05-13",
           "buildable": 609,
           "buildable_strict": 590,
-          "cumulative_demand": 170,
-          "net_available": 439,
+          "cumulative_demand": 172,
+          "net_available": 437,
           "limiting_components": [
             {
               "item_id": "7576",
@@ -150820,7 +150930,7 @@
               "source": "PO"
             }
           ],
-          "atp": 439
+          "atp": 437
         }
       ],
       "avg_eur_per_unit": 23.462,
@@ -150829,8 +150939,8 @@
         "eur": {
           "realised": 23.462,
           "realised_qty": 98.0,
-          "book": 19.1251,
-          "book_qty": 120.0,
+          "book": 19.0345,
+          "book_qty": 122.0,
           "used": "REAL"
         },
         "usd": {
@@ -150981,8 +151091,8 @@
         "eur": {
           "realised": 23.462,
           "realised_qty": 98.0,
-          "book": 19.1251,
-          "book_qty": 120.0,
+          "book": 19.0345,
+          "book_qty": 122.0,
           "used": "REAL"
         },
         "usd": {
@@ -155791,10 +155901,10 @@
       "embargo_date": null,
       "status": "in_stock",
       "available_today": 1860,
-      "total_open_demand": 837,
+      "total_open_demand": 836,
       "committable": 2382,
-      "max_buildable_today": 2632,
-      "max_buildable_horizon": 3219,
+      "max_buildable_today": 2631,
+      "max_buildable_horizon": 3218,
       "next_available_date": "2027-04-08",
       "next_available_qty": 2382,
       "first_shortfall_date": null,
@@ -155802,7 +155912,7 @@
         {
           "item_id": "8444",
           "item_name": "0RTADJ.VRTX",
-          "supportable_fg_units": 2632,
+          "supportable_fg_units": 2631,
           "next_po_date": "2027-04-05",
           "next_po_original_date": null,
           "next_po_qty": 3000.0,
@@ -155813,7 +155923,7 @@
         {
           "item_id": "8442",
           "item_name": "0PACK.VRTX",
-          "supportable_fg_units": 3132,
+          "supportable_fg_units": 3131,
           "next_po_date": null,
           "next_po_original_date": null,
           "next_po_qty": 0,
@@ -155826,15 +155936,15 @@
         {
           "date": "2026-12-23",
           "display_date": "2026-12-23",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 543,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 542,
           "net_available": 2089,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -155845,7 +155955,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3132,
+              "supportable_fg_units": 3131,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -155859,15 +155969,15 @@
         {
           "date": "2026-12-24",
           "display_date": "2026-12-27",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 558,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 557,
           "net_available": 2074,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -155878,7 +155988,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3132,
+              "supportable_fg_units": 3131,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -155892,15 +156002,15 @@
         {
           "date": "2026-12-27",
           "display_date": "2026-12-30",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 568,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 567,
           "net_available": 2064,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -155911,7 +156021,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3132,
+              "supportable_fg_units": 3131,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -155925,15 +156035,15 @@
         {
           "date": "2026-12-31",
           "display_date": "2027-01-03",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 717,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 716,
           "net_available": 1915,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -155944,7 +156054,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3132,
+              "supportable_fg_units": 3131,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -155958,15 +156068,15 @@
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 722,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 721,
           "net_available": 1910,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -155977,7 +156087,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3132,
+              "supportable_fg_units": 3131,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -155991,15 +156101,15 @@
         {
           "date": "2027-02-03",
           "display_date": "2027-02-06",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 723,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 722,
           "net_available": 1909,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156010,7 +156120,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3132,
+              "supportable_fg_units": 3131,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156024,15 +156134,15 @@
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 747,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 746,
           "net_available": 1885,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156043,7 +156153,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3132,
+              "supportable_fg_units": 3131,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156057,15 +156167,15 @@
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 750,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 749,
           "net_available": 1882,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156076,7 +156186,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3132,
+              "supportable_fg_units": 3131,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156090,15 +156200,15 @@
         {
           "date": "2027-03-10",
           "display_date": "2027-03-13",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 767,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 766,
           "net_available": 1865,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156109,7 +156219,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3149,
+              "supportable_fg_units": 3148,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156123,15 +156233,15 @@
         {
           "date": "2027-03-15",
           "display_date": "2027-03-18",
-          "buildable": 2632,
-          "buildable_strict": 2632,
-          "cumulative_demand": 772,
+          "buildable": 2631,
+          "buildable_strict": 2631,
+          "cumulative_demand": 771,
           "net_available": 1860,
           "limiting_components": [
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 2632,
+              "supportable_fg_units": 2631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156142,7 +156252,7 @@
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3154,
+              "supportable_fg_units": 3153,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156156,8 +156266,41 @@
         {
           "date": "2027-04-05",
           "display_date": "2027-04-08",
+          "buildable": 3153,
+          "buildable_strict": 3131,
+          "cumulative_demand": 771,
+          "net_available": 2382,
+          "limiting_components": [
+            {
+              "item_id": "8442",
+              "item_name": "0PACK.VRTX",
+              "supportable_fg_units": 3153,
+              "next_po_date": null,
+              "next_po_original_date": null,
+              "next_po_qty": 0,
+              "overdue": false,
+              "po_number": null,
+              "source": "PO"
+            },
+            {
+              "item_id": "8444",
+              "item_name": "0RTADJ.VRTX",
+              "supportable_fg_units": 5631,
+              "next_po_date": "2027-04-05",
+              "next_po_original_date": null,
+              "next_po_qty": 3000.0,
+              "overdue": false,
+              "po_number": "PO-IT-2600579",
+              "source": "PO"
+            }
+          ],
+          "atp": 2382
+        },
+        {
+          "date": "2027-04-09",
+          "display_date": "2027-04-12",
           "buildable": 3154,
-          "buildable_strict": 3132,
+          "buildable_strict": 3131,
           "cumulative_demand": 772,
           "net_available": 2382,
           "limiting_components": [
@@ -156175,40 +156318,7 @@
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
-              "next_po_date": "2027-04-05",
-              "next_po_original_date": null,
-              "next_po_qty": 3000.0,
-              "overdue": false,
-              "po_number": "PO-IT-2600579",
-              "source": "PO"
-            }
-          ],
-          "atp": 2382
-        },
-        {
-          "date": "2027-04-09",
-          "display_date": "2027-04-12",
-          "buildable": 3155,
-          "buildable_strict": 3132,
-          "cumulative_demand": 773,
-          "net_available": 2382,
-          "limiting_components": [
-            {
-              "item_id": "8442",
-              "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3155,
-              "next_po_date": null,
-              "next_po_original_date": null,
-              "next_po_qty": 0,
-              "overdue": false,
-              "po_number": null,
-              "source": "PO"
-            },
-            {
-              "item_id": "8444",
-              "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
+              "supportable_fg_units": 5631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156222,15 +156332,15 @@
         {
           "date": "2027-04-12",
           "display_date": "2027-04-15",
-          "buildable": 3160,
-          "buildable_strict": 3132,
-          "cumulative_demand": 778,
+          "buildable": 3159,
+          "buildable_strict": 3131,
+          "cumulative_demand": 777,
           "net_available": 2382,
           "limiting_components": [
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3160,
+              "supportable_fg_units": 3159,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156241,7 +156351,7 @@
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
+              "supportable_fg_units": 5631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156255,15 +156365,15 @@
         {
           "date": "2027-04-15",
           "display_date": "2027-04-18",
-          "buildable": 3165,
-          "buildable_strict": 3132,
-          "cumulative_demand": 783,
+          "buildable": 3164,
+          "buildable_strict": 3131,
+          "cumulative_demand": 782,
           "net_available": 2382,
           "limiting_components": [
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3165,
+              "supportable_fg_units": 3164,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156274,7 +156384,7 @@
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
+              "supportable_fg_units": 5631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156288,15 +156398,15 @@
         {
           "date": "2027-05-01",
           "display_date": "2027-05-04",
-          "buildable": 3167,
-          "buildable_strict": 3132,
-          "cumulative_demand": 785,
+          "buildable": 3166,
+          "buildable_strict": 3131,
+          "cumulative_demand": 784,
           "net_available": 2382,
           "limiting_components": [
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3167,
+              "supportable_fg_units": 3166,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156307,7 +156417,7 @@
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
+              "supportable_fg_units": 5631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156321,8 +156431,41 @@
         {
           "date": "2027-05-03",
           "display_date": "2027-05-06",
+          "buildable": 3170,
+          "buildable_strict": 3131,
+          "cumulative_demand": 788,
+          "net_available": 2382,
+          "limiting_components": [
+            {
+              "item_id": "8442",
+              "item_name": "0PACK.VRTX",
+              "supportable_fg_units": 3170,
+              "next_po_date": null,
+              "next_po_original_date": null,
+              "next_po_qty": 0,
+              "overdue": false,
+              "po_number": null,
+              "source": "PO"
+            },
+            {
+              "item_id": "8444",
+              "item_name": "0RTADJ.VRTX",
+              "supportable_fg_units": 5631,
+              "next_po_date": "2027-04-05",
+              "next_po_original_date": null,
+              "next_po_qty": 3000.0,
+              "overdue": false,
+              "po_number": "PO-IT-2600579",
+              "source": "PO"
+            }
+          ],
+          "atp": 2382
+        },
+        {
+          "date": "2027-05-07",
+          "display_date": "2027-05-10",
           "buildable": 3171,
-          "buildable_strict": 3132,
+          "buildable_strict": 3131,
           "cumulative_demand": 789,
           "net_available": 2382,
           "limiting_components": [
@@ -156340,40 +156483,7 @@
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
-              "next_po_date": "2027-04-05",
-              "next_po_original_date": null,
-              "next_po_qty": 3000.0,
-              "overdue": false,
-              "po_number": "PO-IT-2600579",
-              "source": "PO"
-            }
-          ],
-          "atp": 2382
-        },
-        {
-          "date": "2027-05-07",
-          "display_date": "2027-05-10",
-          "buildable": 3172,
-          "buildable_strict": 3132,
-          "cumulative_demand": 790,
-          "net_available": 2382,
-          "limiting_components": [
-            {
-              "item_id": "8442",
-              "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3172,
-              "next_po_date": null,
-              "next_po_original_date": null,
-              "next_po_qty": 0,
-              "overdue": false,
-              "po_number": null,
-              "source": "PO"
-            },
-            {
-              "item_id": "8444",
-              "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
+              "supportable_fg_units": 5631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156387,15 +156497,15 @@
         {
           "date": "2027-05-15",
           "display_date": "2027-05-18",
-          "buildable": 3192,
-          "buildable_strict": 3132,
-          "cumulative_demand": 810,
+          "buildable": 3191,
+          "buildable_strict": 3131,
+          "cumulative_demand": 809,
           "net_available": 2382,
           "limiting_components": [
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3192,
+              "supportable_fg_units": 3191,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156406,7 +156516,7 @@
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
+              "supportable_fg_units": 5631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156420,15 +156530,15 @@
         {
           "date": "2027-05-25",
           "display_date": "2027-05-28",
-          "buildable": 3195,
-          "buildable_strict": 3132,
-          "cumulative_demand": 813,
+          "buildable": 3194,
+          "buildable_strict": 3131,
+          "cumulative_demand": 812,
           "net_available": 2382,
           "limiting_components": [
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3195,
+              "supportable_fg_units": 3194,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156439,7 +156549,7 @@
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
+              "supportable_fg_units": 5631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156453,8 +156563,41 @@
         {
           "date": "2027-06-14",
           "display_date": "2027-06-17",
+          "buildable": 3214,
+          "buildable_strict": 3131,
+          "cumulative_demand": 832,
+          "net_available": 2382,
+          "limiting_components": [
+            {
+              "item_id": "8442",
+              "item_name": "0PACK.VRTX",
+              "supportable_fg_units": 3214,
+              "next_po_date": null,
+              "next_po_original_date": null,
+              "next_po_qty": 0,
+              "overdue": false,
+              "po_number": null,
+              "source": "PO"
+            },
+            {
+              "item_id": "8444",
+              "item_name": "0RTADJ.VRTX",
+              "supportable_fg_units": 5631,
+              "next_po_date": "2027-04-05",
+              "next_po_original_date": null,
+              "next_po_qty": 3000.0,
+              "overdue": false,
+              "po_number": "PO-IT-2600579",
+              "source": "PO"
+            }
+          ],
+          "atp": 2382
+        },
+        {
+          "date": "2027-07-01",
+          "display_date": "2027-07-04",
           "buildable": 3215,
-          "buildable_strict": 3132,
+          "buildable_strict": 3131,
           "cumulative_demand": 833,
           "net_available": 2382,
           "limiting_components": [
@@ -156472,40 +156615,7 @@
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
-              "next_po_date": "2027-04-05",
-              "next_po_original_date": null,
-              "next_po_qty": 3000.0,
-              "overdue": false,
-              "po_number": "PO-IT-2600579",
-              "source": "PO"
-            }
-          ],
-          "atp": 2382
-        },
-        {
-          "date": "2027-07-01",
-          "display_date": "2027-07-04",
-          "buildable": 3216,
-          "buildable_strict": 3132,
-          "cumulative_demand": 834,
-          "net_available": 2382,
-          "limiting_components": [
-            {
-              "item_id": "8442",
-              "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3216,
-              "next_po_date": null,
-              "next_po_original_date": null,
-              "next_po_qty": 0,
-              "overdue": false,
-              "po_number": null,
-              "source": "PO"
-            },
-            {
-              "item_id": "8444",
-              "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
+              "supportable_fg_units": 5631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156519,15 +156629,15 @@
         {
           "date": "2027-07-15",
           "display_date": "2027-07-18",
-          "buildable": 3219,
-          "buildable_strict": 3132,
-          "cumulative_demand": 837,
+          "buildable": 3218,
+          "buildable_strict": 3131,
+          "cumulative_demand": 836,
           "net_available": 2382,
           "limiting_components": [
             {
               "item_id": "8442",
               "item_name": "0PACK.VRTX",
-              "supportable_fg_units": 3219,
+              "supportable_fg_units": 3218,
               "next_po_date": null,
               "next_po_original_date": null,
               "next_po_qty": 0,
@@ -156538,7 +156648,7 @@
             {
               "item_id": "8444",
               "item_name": "0RTADJ.VRTX",
-              "supportable_fg_units": 5632,
+              "supportable_fg_units": 5631,
               "next_po_date": "2027-04-05",
               "next_po_original_date": null,
               "next_po_qty": 3000.0,
@@ -156550,14 +156660,14 @@
           "atp": 2382
         }
       ],
-      "avg_eur_per_unit": 31.4232,
+      "avg_eur_per_unit": 31.4465,
       "avg_usd_per_unit": 50.9229,
       "price": {
         "eur": {
-          "realised": 31.4232,
-          "realised_qty": 366.0,
-          "book": 31.7201,
-          "book_qty": 686.0,
+          "realised": 31.4465,
+          "realised_qty": 367.0,
+          "book": 31.708,
+          "book_qty": 685.0,
           "used": "REAL"
         },
         "usd": {
@@ -156568,7 +156678,7 @@
           "used": "BOOK"
         }
       },
-      "available_today_dtc": 2632,
+      "available_today_dtc": 2631,
       "overridden": false
     },
     {
@@ -156848,14 +156958,14 @@
           "atp": 149
         }
       ],
-      "avg_eur_per_unit": 31.4232,
+      "avg_eur_per_unit": 31.4465,
       "avg_usd_per_unit": 50.9229,
       "price": {
         "eur": {
-          "realised": 31.4232,
-          "realised_qty": 366.0,
-          "book": 31.7201,
-          "book_qty": 686.0,
+          "realised": 31.4465,
+          "realised_qty": 367.0,
+          "book": 31.708,
+          "book_qty": 685.0,
           "used": "REAL"
         },
         "usd": {
@@ -159019,12 +159129,12 @@
           "atp": 2
         }
       ],
-      "avg_eur_per_unit": 20.8874,
+      "avg_eur_per_unit": 20.5638,
       "avg_usd_per_unit": 29.69,
       "price": {
         "eur": {
-          "realised": 20.8874,
-          "realised_qty": 19.0,
+          "realised": 20.5638,
+          "realised_qty": 21.0,
           "book": 17.49,
           "book_qty": 10.0,
           "used": "REAL"
@@ -159071,12 +159181,12 @@
           "atp": 62
         }
       ],
-      "avg_eur_per_unit": 20.8874,
+      "avg_eur_per_unit": 20.5638,
       "avg_usd_per_unit": 29.69,
       "price": {
         "eur": {
-          "realised": 20.8874,
-          "realised_qty": 19.0,
+          "realised": 20.5638,
+          "realised_qty": 21.0,
           "book": 17.49,
           "book_qty": 10.0,
           "used": "REAL"
@@ -162999,12 +163109,12 @@
           "atp": 1258
         }
       ],
-      "avg_eur_per_unit": 42.251,
+      "avg_eur_per_unit": 42.6258,
       "avg_usd_per_unit": 98.9241,
       "price": {
         "eur": {
-          "realised": 42.251,
-          "realised_qty": 1092.0,
+          "realised": 42.6258,
+          "realised_qty": 1042.0,
           "book": 35.9522,
           "book_qty": 726.0,
           "used": "REAL"
@@ -163205,12 +163315,12 @@
           "atp": 121
         }
       ],
-      "avg_eur_per_unit": 42.251,
+      "avg_eur_per_unit": 42.6258,
       "avg_usd_per_unit": 98.9241,
       "price": {
         "eur": {
-          "realised": 42.251,
-          "realised_qty": 1092.0,
+          "realised": 42.6258,
+          "realised_qty": 1042.0,
           "book": 35.9522,
           "book_qty": 726.0,
           "used": "REAL"
@@ -166373,12 +166483,12 @@
           "atp": 633
         }
       ],
-      "avg_eur_per_unit": 44.2658,
+      "avg_eur_per_unit": 43.6439,
       "avg_usd_per_unit": 128.9279,
       "price": {
         "eur": {
-          "realised": 44.2658,
-          "realised_qty": 355.0,
+          "realised": 43.6439,
+          "realised_qty": 372.0,
           "book": 32.3796,
           "book_qty": 116.0,
           "used": "REAL"
@@ -166465,12 +166575,12 @@
           "atp": 10
         }
       ],
-      "avg_eur_per_unit": 44.2658,
+      "avg_eur_per_unit": 43.6439,
       "avg_usd_per_unit": 128.9279,
       "price": {
         "eur": {
-          "realised": 44.2658,
-          "realised_qty": 355.0,
+          "realised": 43.6439,
+          "realised_qty": 372.0,
           "book": 32.3796,
           "book_qty": 116.0,
           "used": "REAL"
@@ -185029,13 +185139,13 @@
       "embargoed": false,
       "embargo_date": null,
       "status": "in_stock",
-      "available_today": 175,
-      "total_open_demand": 227,
-      "committable": 626,
+      "available_today": 185,
+      "total_open_demand": 217,
+      "committable": 636,
       "max_buildable_today": 353,
       "max_buildable_horizon": 853,
       "next_available_date": "2027-03-22",
-      "next_available_qty": 626,
+      "next_available_qty": 636,
       "first_shortfall_date": null,
       "limiting_components": [
         {
@@ -185071,7 +185181,7 @@
               "source": "PO"
             }
           ],
-          "atp": 175
+          "atp": 185
         },
         {
           "date": "2026-12-27",
@@ -185093,15 +185203,15 @@
               "source": "PO"
             }
           ],
-          "atp": 175
+          "atp": 185
         },
         {
           "date": "2027-01-11",
           "display_date": "2027-01-14",
           "buildable": 353,
           "buildable_strict": 353,
-          "cumulative_demand": 107,
-          "net_available": 246,
+          "cumulative_demand": 97,
+          "net_available": 256,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185115,15 +185225,15 @@
               "source": "PO"
             }
           ],
-          "atp": 175
+          "atp": 185
         },
         {
           "date": "2027-02-01",
           "display_date": "2027-02-04",
           "buildable": 353,
           "buildable_strict": 353,
-          "cumulative_demand": 116,
-          "net_available": 237,
+          "cumulative_demand": 106,
+          "net_available": 247,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185137,15 +185247,15 @@
               "source": "PO"
             }
           ],
-          "atp": 175
+          "atp": 185
         },
         {
           "date": "2027-03-01",
           "display_date": "2027-03-04",
           "buildable": 353,
           "buildable_strict": 353,
-          "cumulative_demand": 146,
-          "net_available": 207,
+          "cumulative_demand": 136,
+          "net_available": 217,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185159,15 +185269,15 @@
               "source": "PO"
             }
           ],
-          "atp": 175
+          "atp": 185
         },
         {
           "date": "2027-03-05",
           "display_date": "2027-03-08",
           "buildable": 353,
           "buildable_strict": 353,
-          "cumulative_demand": 148,
-          "net_available": 205,
+          "cumulative_demand": 138,
+          "net_available": 215,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185181,15 +185291,15 @@
               "source": "PO"
             }
           ],
-          "atp": 175
+          "atp": 185
         },
         {
           "date": "2027-03-07",
           "display_date": "2027-03-10",
           "buildable": 353,
           "buildable_strict": 353,
-          "cumulative_demand": 171,
-          "net_available": 182,
+          "cumulative_demand": 161,
+          "net_available": 192,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185203,15 +185313,15 @@
               "source": "PO"
             }
           ],
-          "atp": 175
+          "atp": 185
         },
         {
           "date": "2027-03-15",
           "display_date": "2027-03-18",
           "buildable": 353,
           "buildable_strict": 353,
-          "cumulative_demand": 178,
-          "net_available": 175,
+          "cumulative_demand": 168,
+          "net_available": 185,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185225,15 +185335,15 @@
               "source": "PO"
             }
           ],
-          "atp": 175
+          "atp": 185
         },
         {
           "date": "2027-03-19",
           "display_date": "2027-03-22",
           "buildable": 853,
           "buildable_strict": 853,
-          "cumulative_demand": 178,
-          "net_available": 675,
+          "cumulative_demand": 168,
+          "net_available": 685,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185247,15 +185357,15 @@
               "source": "PO"
             }
           ],
-          "atp": 626
+          "atp": 636
         },
         {
           "date": "2027-04-01",
           "display_date": "2027-04-04",
           "buildable": 853,
           "buildable_strict": 853,
-          "cumulative_demand": 180,
-          "net_available": 673,
+          "cumulative_demand": 170,
+          "net_available": 683,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185269,15 +185379,15 @@
               "source": "PO"
             }
           ],
-          "atp": 626
+          "atp": 636
         },
         {
           "date": "2027-04-09",
           "display_date": "2027-04-12",
           "buildable": 853,
           "buildable_strict": 853,
-          "cumulative_demand": 182,
-          "net_available": 671,
+          "cumulative_demand": 172,
+          "net_available": 681,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185291,15 +185401,15 @@
               "source": "PO"
             }
           ],
-          "atp": 626
+          "atp": 636
         },
         {
           "date": "2027-04-15",
           "display_date": "2027-04-18",
           "buildable": 853,
           "buildable_strict": 853,
-          "cumulative_demand": 184,
-          "net_available": 669,
+          "cumulative_demand": 174,
+          "net_available": 679,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185313,15 +185423,15 @@
               "source": "PO"
             }
           ],
-          "atp": 626
+          "atp": 636
         },
         {
           "date": "2027-04-26",
           "display_date": "2027-04-29",
           "buildable": 853,
           "buildable_strict": 853,
-          "cumulative_demand": 196,
-          "net_available": 657,
+          "cumulative_demand": 186,
+          "net_available": 667,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185335,15 +185445,15 @@
               "source": "PO"
             }
           ],
-          "atp": 626
+          "atp": 636
         },
         {
           "date": "2027-05-01",
           "display_date": "2027-05-04",
           "buildable": 853,
           "buildable_strict": 853,
-          "cumulative_demand": 208,
-          "net_available": 645,
+          "cumulative_demand": 198,
+          "net_available": 655,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185357,15 +185467,15 @@
               "source": "PO"
             }
           ],
-          "atp": 626
+          "atp": 636
         },
         {
           "date": "2027-05-03",
           "display_date": "2027-05-06",
           "buildable": 853,
           "buildable_strict": 853,
-          "cumulative_demand": 210,
-          "net_available": 643,
+          "cumulative_demand": 200,
+          "net_available": 653,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185379,15 +185489,15 @@
               "source": "PO"
             }
           ],
-          "atp": 626
+          "atp": 636
         },
         {
           "date": "2027-05-07",
           "display_date": "2027-05-10",
           "buildable": 853,
           "buildable_strict": 853,
-          "cumulative_demand": 212,
-          "net_available": 641,
+          "cumulative_demand": 202,
+          "net_available": 651,
           "limiting_components": [
             {
               "item_id": "7100",
@@ -185401,11 +185511,33 @@
               "source": "PO"
             }
           ],
-          "atp": 626
+          "atp": 636
         },
         {
           "date": "2027-06-01",
           "display_date": "2027-06-04",
+          "buildable": 853,
+          "buildable_strict": 853,
+          "cumulative_demand": 207,
+          "net_available": 646,
+          "limiting_components": [
+            {
+              "item_id": "7100",
+              "item_name": "ZAALP.RPD.18",
+              "supportable_fg_units": 853,
+              "next_po_date": "2027-03-19",
+              "next_po_original_date": null,
+              "next_po_qty": 500.0,
+              "overdue": false,
+              "po_number": "PO-IT-2600441",
+              "source": "PO"
+            }
+          ],
+          "atp": 636
+        },
+        {
+          "date": "2027-07-01",
+          "display_date": "2027-07-04",
           "buildable": 853,
           "buildable_strict": 853,
           "cumulative_demand": 217,
@@ -185423,29 +185555,7 @@
               "source": "PO"
             }
           ],
-          "atp": 626
-        },
-        {
-          "date": "2027-07-01",
-          "display_date": "2027-07-04",
-          "buildable": 853,
-          "buildable_strict": 853,
-          "cumulative_demand": 227,
-          "net_available": 626,
-          "limiting_components": [
-            {
-              "item_id": "7100",
-              "item_name": "ZAALP.RPD.18",
-              "supportable_fg_units": 853,
-              "next_po_date": "2027-03-19",
-              "next_po_original_date": null,
-              "next_po_qty": 500.0,
-              "overdue": false,
-              "po_number": "PO-IT-2600441",
-              "source": "PO"
-            }
-          ],
-          "atp": 626
+          "atp": 636
         }
       ],
       "avg_eur_per_unit": 60.0424,
@@ -187102,12 +187212,12 @@
           "atp": 211
         }
       ],
-      "avg_eur_per_unit": 20.1503,
+      "avg_eur_per_unit": 19.825,
       "avg_usd_per_unit": 32.39,
       "price": {
         "eur": {
-          "realised": 20.1503,
-          "realised_qty": 59.0,
+          "realised": 19.825,
+          "realised_qty": 58.0,
           "book": 18.7921,
           "book_qty": 24.0,
           "used": "REAL"
@@ -187214,12 +187324,12 @@
           "atp": 13
         }
       ],
-      "avg_eur_per_unit": 20.1503,
+      "avg_eur_per_unit": 19.825,
       "avg_usd_per_unit": 32.39,
       "price": {
         "eur": {
-          "realised": 20.1503,
-          "realised_qty": 59.0,
+          "realised": 19.825,
+          "realised_qty": 58.0,
           "book": 18.7921,
           "book_qty": 24.0,
           "used": "REAL"
@@ -187356,12 +187466,12 @@
           "atp": 307
         }
       ],
-      "avg_eur_per_unit": 19.7905,
+      "avg_eur_per_unit": 21.0636,
       "avg_usd_per_unit": 10.0,
       "price": {
         "eur": {
-          "realised": 19.7905,
-          "realised_qty": 170.0,
+          "realised": 21.0636,
+          "realised_qty": 135.0,
           "book": 18.7721,
           "book_qty": 39.0,
           "used": "REAL"
@@ -187468,12 +187578,12 @@
           "atp": 15
         }
       ],
-      "avg_eur_per_unit": 19.7905,
+      "avg_eur_per_unit": 21.0636,
       "avg_usd_per_unit": 10.0,
       "price": {
         "eur": {
-          "realised": 19.7905,
-          "realised_qty": 170.0,
+          "realised": 21.0636,
+          "realised_qty": 135.0,
           "book": 18.7721,
           "book_qty": 39.0,
           "used": "REAL"
