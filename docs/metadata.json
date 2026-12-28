@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-28T11:37:52.194726",
+  "refreshed_at": "2026-12-28T11:52:07.103039",
   "refreshed_by": "scheduled",
   "sku_count_verrayes": 328,
   "sku_count_usa3pl": 328,
@@ -19,7 +19,7 @@
   "bom_fg_count": 526,
   "asp_coverage": {
     "sub1_realised": 310,
-    "sub1_book": 302,
+    "sub1_book": 301,
     "sub3_realised": 278,
     "sub3_book": 203
   },
