@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-28T09:45:06.778904",
+  "refreshed_at": "2026-12-28T10:16:05.606258",
   "refreshed_by": "scheduled",
   "sku_count_verrayes": 328,
   "sku_count_usa3pl": 328,
@@ -44,7 +44,7 @@
   "status": "ok",
   "warnings": [
     "2 intercompany PO(s) had computed in-transit exceeding the open PO quantity (clamped): PO-US-2600007, PO-US-2600008. Likely a receipt/quantity discrepancy \u2014 verify shipped vs received.",
-    "18 FG(s) have intercompany US PO quantity with no Verrayes coverage within the horizon (oversold ahead of the linked SO's queue position; residual supply not landed): PIDMX.IS.CX, PINXM.RS.CX, POANR.120, POANR.135, POCESV.1, POCESV.2, POSKT.115, POSKT.120 (+10 more). Procurement action at Verrayes likely needed.",
+    "17 FG(s) have intercompany US PO quantity with no Verrayes coverage within the horizon (oversold ahead of the linked SO's queue position; residual supply not landed): PIDMX.IS.CX, PINXM.RS.CX, POANR.120, POANR.135, POCESV.1, POCESV.2, POSKT.115, POSKT.120 (+9 more). Procurement action at Verrayes likely needed.",
     "6 intercompany PO(s) have no open/dated linked Italian SO in Q4 (closed or dateless); queue anchor fell back to the PO receipt date: PO-US-2600006, PO-US-2600007, PO-US-2600008, PO-US-2600010, PO-US-2600015, PO-US-2600016.",
     "BOM tab: 87 finished good(s) have no active BOM and are shown as single-node buyouts costed from their own purchase history (71 of them have any). Their COGS is a purchase price, not a build-up, so the category split reads as one line.",
     "BOM tab: 216 leaf component(s) have no cost in any source (192 packaging, 9 buyout, 7 other, 2 metal, 2 polymer, 2 adhesive, 2 service) \u2014 their contribution to COGS is understated as zero. See the Cost gap panel.",
